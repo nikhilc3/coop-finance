@@ -5575,8 +5575,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-11-05",
-"title": "Summer 2027 Intern- Patient Exp",
-"company": "Emergent Holdings",
+"title": "Summer 2027 - Operations Intern",
+"company": "AXA XL",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4461271713": {
@@ -12613,7 +12613,7 @@
 },
 "https://simplify.jobs/jobs/click/7c1ec7a6-d3a0-49fc-b00a-e9220b31bcea": {
 "first_seen": "2026-11-10",
-"title": "Equity Options Operations Analyst Co-op",
+"title": "Equity Options Operations Co-op",
 "company": "Susquehanna International Group",
 "desc": ""
 },
@@ -14047,7 +14047,7 @@
 },
 "https://simplify.jobs/jobs/click/8497b86f-8fc9-4468-816f-d829b99eabe9": {
 "first_seen": "2026-11-11",
-"title": "Audit & Assurance Intern",
+"title": "Audit and Assurance Intern",
 "company": "Deloitte",
 "desc": ""
 },
@@ -44847,6 +44847,828 @@
 "first_seen": "2026-12-01",
 "title": "Investment Summer Analyst (Summer 2027 Start Date- NYC)",
 "company": "LIHTC Leaders",
+"desc": ""
+},
+"https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812896": {
+"first_seen": "2026-12-01",
+"title": "2028 Global Investment Banking Summer Analyst Program - Los Angeles",
+"company": "JPMorgan Chase",
+"desc": ""
+},
+"https://careers.statestreet.com/global/en/job/R-801738/state-street-enterprise-risk-management-interest-rate-risk-internship-summer-202": {
+"first_seen": "2026-12-01",
+"title": "State Street Enterprise Risk Management - Interest Rate Risk Internship - Summer 2027",
+"company": "State Street",
+"desc": ""
+},
+"https://careers.statestreet.com/global/en/job/R-801739/state-street-enterprise-risk-management-market-risk-internship-summer-2027": {
+"first_seen": "2026-12-01",
+"title": "State Street Enterprise Risk Management - Market Risk Internship - Summer 2027",
+"company": "State Street",
+"desc": ""
+},
+"https://careers.statestreet.com/global/en/job/R-801735/state-street-enterprise-risk-management-centralized-modeling-analytics-and-opera": {
+"first_seen": "2026-12-01",
+"title": "State Street Enterprise Risk Management - Centralized Modeling, Analytics and Operations - Summer Internship 2027",
+"company": "State Street",
+"desc": ""
+},
+"https://careers.pnc.com/global/en/job/R243321/corporate-institutional-banking-undergraduate-intern-commercial-corporate-bankin": {
+"first_seen": "2026-12-01",
+"title": "Corporate & Institutional Banking Undergraduate Intern \u2013 Commercial & Corporate Banking",
+"company": "PNC",
+"desc": ""
+},
+"https://careers.geaerospace.com/global/en/job/R5044005/ge-aerospace-research-2027-internship-enterprise-optimization": {
+"first_seen": "2026-12-01",
+"title": "GE Aerospace Research - 2027 Internship: Enterprise Optimization",
+"company": "General Electric",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/1ce187ae-c250-4b22-8bee-28e3422d6cba": {
+"first_seen": "2026-12-01",
+"title": "Manufacturing Data & Analytics Co-op",
+"company": "Flex",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/d7834f8a-e258-47f6-893d-d5a925de4dba": {
+"first_seen": "2026-12-01",
+"title": "Corporate Affairs Summer Analyst Intern",
+"company": "Blackstone",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/52092696-b96b-480c-8a8e-0e936d8da183": {
+"first_seen": "2026-12-01",
+"title": "Global Markets Summer Analyst 2028 Intern",
+"company": "Bank of Montreal",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/6e7e5ce3-42f3-46ff-848e-45be0879ca1a": {
+"first_seen": "2026-12-01",
+"title": "Global Markets Technical Summer Analyst Intern",
+"company": "Bank of Montreal",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/a53b7c07-1831-4e40-a6eb-416a3cdada1b": {
+"first_seen": "2026-12-01",
+"title": "Intern",
+"company": "Ares Management",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/ef298c07-6417-4a83-b47b-c9c0a43784d8": {
+"first_seen": "2026-12-01",
+"title": "Data Analytics Product Management Intern",
+"company": "Metropolitan Transportation Authority",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/ea2d6178-c444-4370-b4a3-0d0a27e9f480": {
+"first_seen": "2026-12-01",
+"title": "Markets Analyst Intern",
+"company": "Santander",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/31031512-8f29-4634-84f9-b8b6e6ce6601": {
+"first_seen": "2026-12-01",
+"title": "Real Estate Advisory Intern",
+"company": "Kroll",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/35d32926-9991-4a9c-bc19-9de9c9c70538": {
+"first_seen": "2026-12-01",
+"title": "PX Project Management Intern",
+"company": "Sony",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/87cf9e05-08e8-4200-928e-9bc84d321d2b": {
+"first_seen": "2026-12-01",
+"title": "Investment Banking Summer Analyst Intern",
+"company": "Stifel",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/e3548fa7-cab9-487c-aa35-ba85c747a063": {
+"first_seen": "2026-12-01",
+"title": "Marketing Intern",
+"company": "Stifel",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/a4ffd85f-50c1-44cc-826c-19dc1c7b5f45": {
+"first_seen": "2026-12-01",
+"title": "Capital Structure Advisory Summer Analyst Intern",
+"company": "Stifel",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/09bde38e-3eec-4fb4-876d-d507c0976eaf": {
+"first_seen": "2026-12-01",
+"title": "Private Capital Advisory Summer Analyst Intern",
+"company": "Stifel",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/799f2a2f-fe76-4c4d-9a0c-3b063da41f58": {
+"first_seen": "2026-12-01",
+"title": "Summer Analyst Intern",
+"company": "General Atlantic",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/86212d2e-09d2-462c-bd8f-75de6b313c0d": {
+"first_seen": "2026-12-01",
+"title": "Marketing & Growth Intern",
+"company": "Stifel",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/b2c39a23-1244-429b-8f12-e86315746d1b": {
+"first_seen": "2026-12-01",
+"title": "Strategy and Research Department Intern",
+"company": "Bank of China USA",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/3ed17b5b-85bb-4ca0-9f24-a6ea4e997ecf": {
+"first_seen": "2026-12-01",
+"title": "Enterprise Risk Management Co-op Intern",
+"company": "Bank of Montreal",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/31d23b67-9bd8-40e9-97d4-b03a37035f6c": {
+"first_seen": "2026-12-01",
+"title": "Risk Analyst Co-op Intern",
+"company": "Bank of Montreal",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/57997047-b18f-4f2c-ba24-77a97d4b2cc7": {
+"first_seen": "2026-12-01",
+"title": "Investment Bank: Capital Markets Intern",
+"company": "Deutsche Bank",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/6574921b-65ed-40ec-98ed-e922b24aa558": {
+"first_seen": "2026-12-01",
+"title": "IBCM Coverage Intern",
+"company": "Deutsche Bank",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/02b559bb-f033-4b17-a6d2-1642da2f1ec8": {
+"first_seen": "2026-12-01",
+"title": "Investment Bank: Fixed Income & Currencies Intern",
+"company": "Deutsche Bank",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/38a3af95-05e7-4207-9cbf-fe4346116c89": {
+"first_seen": "2026-12-01",
+"title": "Aspire Origination Intern",
+"company": "ATLAS SP",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/0ae6bfdb-189b-4d68-bccf-75ecde000240": {
+"first_seen": "2026-12-01",
+"title": "Strategic Operations Intern",
+"company": "Clera",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/cb636c3e-2170-49ad-ac9d-dd65faaebda2": {
+"first_seen": "2026-12-01",
+"title": "Creator and Community Intern",
+"company": "Recruitics",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/e83e4112-0986-4ec3-8d9a-7b9a03daca1f": {
+"first_seen": "2026-12-01",
+"title": "Lucera Internship",
+"company": "Cantor Fitzgerald",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/e9f316e0-22e2-415a-8ed9-9bbb0e0f6873": {
+"first_seen": "2026-12-01",
+"title": "MBA Intern",
+"company": "BlackRock",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/58d08a3d-c625-4bab-9662-dd20e3096372": {
+"first_seen": "2026-12-01",
+"title": "Equity Research Analyst Intern",
+"company": "Barclays",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/cd1ce3e7-f4b4-4944-9849-5e2009eeb54c": {
+"first_seen": "2026-12-01",
+"title": "Markets Quantitative Analyst Intern",
+"company": "Barclays",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/dab01dd9-8d14-44b1-92ff-f6edd04d2ef4": {
+"first_seen": "2026-12-01",
+"title": "Credit Research Analyst Intern",
+"company": "Barclays",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/cde6d162-0d00-4ba1-a9f8-49ef66df064a": {
+"first_seen": "2026-12-01",
+"title": "Sales \u2013 Trading and Structuring Analyst Intern",
+"company": "Barclays",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/8fb2cf0a-2fe9-4d6f-8e27-6f7db5bea949": {
+"first_seen": "2026-12-01",
+"title": "Banking Analyst Intern",
+"company": "Barclays",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/7326a9b4-6b87-4e5f-8876-c354c6884621": {
+"first_seen": "2026-12-01",
+"title": "Public Finance Analyst Intern",
+"company": "Barclays",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/8c98d5b2-6209-47de-8a36-100e3f4bd9ee": {
+"first_seen": "2026-12-01",
+"title": "Logistics Intern",
+"company": "Brookfield Properties",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/91bd717f-3f5c-41d3-b079-282c739b1efa": {
+"first_seen": "2026-12-01",
+"title": "Wealth Management Intern",
+"company": "Morgan Stanley",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/ce1b0e04-e038-4e2e-a193-71645f402a8f": {
+"first_seen": "2026-12-01",
+"title": "Global Wealth Management Intern",
+"company": "Morgan Stanley",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/f00049a2-c818-4775-b78f-602ea10697e7": {
+"first_seen": "2026-12-01",
+"title": "Secondaries & Primaries Intern",
+"company": "Ardian",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/461242d6-7cc5-40d6-862c-0419ed478aa4": {
+"first_seen": "2026-12-01",
+"title": "Enterprise Risk Management Intern",
+"company": "The Clearing House",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/6db5d178-7bd6-44c8-91ef-41274a87e3cc": {
+"first_seen": "2026-12-01",
+"title": "Chief of Staff Office Intern",
+"company": "The Clearing House",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/4b3420ad-7060-4a7e-beb8-b8c6448fe7da": {
+"first_seen": "2026-12-01",
+"title": "Corporate Strategy & Planning Intern",
+"company": "TIAA",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/40b60f81-c724-47c0-bafa-569480fa098e": {
+"first_seen": "2026-12-01",
+"title": "U.S. Consumer Cards Leadership Associate Intern",
+"company": "Citi",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/edb7229a-bb6f-4514-94be-c2fb09be0803": {
+"first_seen": "2026-12-01",
+"title": "U.S. Consumer Cards Summer Analyst Intern",
+"company": "Citi",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/63df3b94-bcad-442f-92e6-c04d654f75bc": {
+"first_seen": "2026-12-01",
+"title": "Finance Summer Associate Intern",
+"company": "Marsh & McLennan",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/82ddbbdd-9611-4247-a62b-98453c7e328b": {
+"first_seen": "2026-12-01",
+"title": "Capital & Advisory Intern",
+"company": "Marsh & McLennan",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/d44b385e-399c-4ca5-9146-24da98d98e7e": {
+"first_seen": "2026-12-01",
+"title": "Securities Intern",
+"company": "Marsh & McLennan",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/10546d16-cd7b-42ec-a11f-de355706c621": {
+"first_seen": "2026-12-01",
+"title": "Fixed Income Sales and Trading Intern",
+"company": "Mizuho Securities USA",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/87ac9a5c-a7ac-4277-8056-7845a43a812e": {
+"first_seen": "2026-12-01",
+"title": "Investment Co-op Intern",
+"company": "Assurant",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/d6fa4269-224d-49eb-a553-060a59cd1e1b": {
+"first_seen": "2026-12-01",
+"title": "Summer Intern",
+"company": "S&P Global",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/2b40acf3-aeca-49e3-ac2d-49ae490c9f27": {
+"first_seen": "2026-12-01",
+"title": "Internal Audit Summer Program Intern",
+"company": "Santander",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/b4d5b550-9ba7-44e4-9165-8c48ac329a08": {
+"first_seen": "2026-12-01",
+"title": "Market Risk Intern",
+"company": "Santander",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/d2a0d85d-bd8e-42be-9dc3-5bc8595bdd9f": {
+"first_seen": "2026-12-01",
+"title": "Investment Banking Summer Analyst Intern",
+"company": "Santander",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/8a955011-154e-4118-9a45-0c2bacd07705": {
+"first_seen": "2026-12-01",
+"title": "Strategic Communications & Engagement Intern",
+"company": "Global Infrastructure",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/a04dc703-4ea2-4893-95bd-e283dc4a8f9a": {
+"first_seen": "2026-12-01",
+"title": "Venue Operations Intern",
+"company": "New York City Ballet",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/1d4d259b-59aa-4afd-ba3d-999f2e7f3430": {
+"first_seen": "2026-12-01",
+"title": "Utilities Consulting Intern",
+"company": "West Monroe",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/acba17da-99f6-44ad-a850-9839c1f1089c": {
+"first_seen": "2026-12-01",
+"title": "Trade Operations Intern",
+"company": "ICONIQ Capital",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/7617c748-9cce-453d-a4a3-c64f16cd4096": {
+"first_seen": "2026-12-01",
+"title": "Fund Operations Intern",
+"company": "ICONIQ Capital",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/aa457691-42ee-499f-bfee-6a71fb89fe3c": {
+"first_seen": "2026-12-01",
+"title": "Tax Intern",
+"company": "ICONIQ Capital",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/5e9b4ca5-d1e7-4b89-b155-6278b08e7c6e": {
+"first_seen": "2026-12-01",
+"title": "Fund Accounting Intern",
+"company": "ICONIQ Capital",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/1f2cd00a-45ee-42ca-ad4f-b9d595391714": {
+"first_seen": "2026-12-01",
+"title": "Data Operations Intern",
+"company": "ICONIQ Capital",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/3c4fdac3-4923-40eb-b690-521251c7ba61": {
+"first_seen": "2026-12-01",
+"title": "Energy Infrastructure Credit Intern",
+"company": "TIAA",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/d4cd2e46-a769-4222-a8d0-58f2411d49be": {
+"first_seen": "2026-12-01",
+"title": "Fraud & Risk Intern",
+"company": "Intuit",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496720455": {
+"first_seen": "2026-12-01",
+"title": "2028 Investment Banking Summer Internship \u2013 Early Careers (Chicago/DC)",
+"company": "Wells Fargo",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496639913": {
+"first_seen": "2026-12-01",
+"title": "Internship - Investment Banking Analyst, Chicago, IL and Milwaukee, WI (Summer 2028)",
+"company": "Baird",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496725164": {
+"first_seen": "2026-12-01",
+"title": "2028 Investment Banking Summer Internship \u2013 Early Careers (California)",
+"company": "Wells Fargo",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496643757": {
+"first_seen": "2026-12-01",
+"title": "Internship - Investment Banking Analyst, Chicago, IL and Milwaukee, WI (Summer 2028)",
+"company": "Baird",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497007511": {
+"first_seen": "2026-12-01",
+"title": "2028 Guggenheim Securities Investment Banking Summer Analyst \u2013 Atlanta Business Services",
+"company": "Guggenheim Securities",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497005565": {
+"first_seen": "2026-12-01",
+"title": "2028 Guggenheim Securities Investment Banking Summer Analyst - Richmond Healthcare",
+"company": "Guggenheim Securities",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4494885010": {
+"first_seen": "2026-12-01",
+"title": "Summer Intern - Trust",
+"company": "TowneBank",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4494834635": {
+"first_seen": "2026-12-01",
+"title": "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Charlotte, NC",
+"company": "Piper Sandler",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4494841253": {
+"first_seen": "2026-12-01",
+"title": "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Atlanta, GA",
+"company": "Piper Sandler",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496703804": {
+"first_seen": "2026-12-01",
+"title": "Corporate & Institutional Banking Undergraduate Intern \u2013 Treasury Management",
+"company": "PNC",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496758852": {
+"first_seen": "2026-12-01",
+"title": "Investment Banking Summer Intern",
+"company": "CSG Partners  |  ESOP Advisors",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497025773": {
+"first_seen": "2026-12-01",
+"title": "2027 Summer Intern Private Wealth Management Multi-Manager Investment Platform (MMIP) Boston",
+"company": "CIBC US",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496568185": {
+"first_seen": "2026-12-01",
+"title": "2028 Markets (Sales & Trading) Summer Analyst Program",
+"company": "Santander",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496705652": {
+"first_seen": "2026-12-01",
+"title": "Corporate & Institutional Banking Undergraduate Intern \u2013 Treasury Management",
+"company": "PNC",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4494834764": {
+"first_seen": "2026-12-01",
+"title": "2028 Capital Solutions Summer Analyst | New York",
+"company": "Harris Williams",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4494836544": {
+"first_seen": "2026-12-01",
+"title": "2028 M&A Summer Analyst | San Francisco",
+"company": "Harris Williams",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4494833470": {
+"first_seen": "2026-12-01",
+"title": "Capital Markets Intern (Summer 2027)",
+"company": "Robinhood",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496656266": {
+"first_seen": "2026-12-01",
+"title": "2027 Corporate Intern - Wealth Management",
+"company": "Associated Bank",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496654447": {
+"first_seen": "2026-12-01",
+"title": "2027 Corporate Intern - Wealth Management",
+"company": "Associated Bank",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496708514": {
+"first_seen": "2026-12-01",
+"title": "Intern - Mergers & Acquisitions Integration",
+"company": "Labcorp",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4494880757": {
+"first_seen": "2026-12-01",
+"title": "Industry & Financial Analysis Research Intern Summer 2027",
+"company": "Investment Company Institute",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497038379": {
+"first_seen": "2026-12-01",
+"title": "2028 Guggenheim Securities Investment Banking Summer Analyst \u2013 Chicago Technology & Services",
+"company": "Guggenheim Securities",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496656145": {
+"first_seen": "2026-12-01",
+"title": "Internship - Investment Banking Analyst, Charlotte, NC (Summer 2028)",
+"company": "Baird",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496709809": {
+"first_seen": "2026-12-01",
+"title": "2028 Investment Banking Summer Internship \u2013 Early Careers",
+"company": "Wells Fargo",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4494817367": {
+"first_seen": "2026-12-01",
+"title": "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Secondary Capital Advisory",
+"company": "Piper Sandler",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4494828009": {
+"first_seen": "2026-12-01",
+"title": "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Capital Solutions",
+"company": "Piper Sandler",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497038378": {
+"first_seen": "2026-12-01",
+"title": "2028 Guggenheim Securities Investment Banking Summer Analyst \u2013 Chicago Industrials",
+"company": "Guggenheim Securities",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496710722": {
+"first_seen": "2026-12-01",
+"title": "2028 Investment Banking Summer Internship \u2013 Early Careers",
+"company": "Wells Fargo",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4489139703": {
+"first_seen": "2026-12-01",
+"title": "Financial Analysis Spring Internship",
+"company": "U-Haul",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496570904": {
+"first_seen": "2026-12-01",
+"title": "Audit Internship- Summer 2028",
+"company": "Wipfli",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4454242022": {
+"first_seen": "2026-12-01",
+"title": "Audit Summer Internship 2027",
+"company": "Withum",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496772445": {
+"first_seen": "2026-12-01",
+"title": "Tax Intern - Summer 2027",
+"company": "RRD",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496779302": {
+"first_seen": "2026-12-01",
+"title": "Tax Intern, Summer 2027",
+"company": "RWE",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4494882138": {
+"first_seen": "2026-12-01",
+"title": "Tax Intern",
+"company": "RaceTrac",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4454241044": {
+"first_seen": "2026-12-01",
+"title": "Tax Summer Internship 2027",
+"company": "Withum",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496628595": {
+"first_seen": "2026-12-01",
+"title": "Legal Intern, Tax",
+"company": "Jobgether",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496660252": {
+"first_seen": "2026-12-01",
+"title": "Transfer Pricing Intern",
+"company": "Focus Loom",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496716276": {
+"first_seen": "2026-12-01",
+"title": "Legal Intern, Tax",
+"company": "Airbnb",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496620926": {
+"first_seen": "2026-12-01",
+"title": "Summer \u201827 Intern to join our Payroll/Tax Team",
+"company": "Kelly Benefits",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4466869238": {
+"first_seen": "2026-12-01",
+"title": "Tax Intern",
+"company": "Neogen Corporation",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4450874369": {
+"first_seen": "2026-12-01",
+"title": "Tax Intern Winter 2028",
+"company": "Crowe",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496723471": {
+"first_seen": "2026-12-01",
+"title": "2028 Investment Banking Summer Internship \u2013 Early Careers (California)",
+"company": "Wells Fargo",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497018117": {
+"first_seen": "2026-12-01",
+"title": "2028 Guggenheim Securities Investment Banking Summer Analyst \u2013 New York Capital Structure Advisory Group (Restructuring)",
+"company": "Guggenheim Securities",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496783291": {
+"first_seen": "2026-12-01",
+"title": "Portfolio and Asset Management Intern",
+"company": "Berkshire",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4480254820": {
+"first_seen": "2026-12-01",
+"title": "Private Wealth Summer Intern",
+"company": "AllianceBernstein",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496607905": {
+"first_seen": "2026-12-01",
+"title": "Aspiring CFP\u00ae - Wealth Management Summer 2027 Internship",
+"company": "Northwestern Mutual",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497049207": {
+"first_seen": "2026-12-01",
+"title": "Investments Summer Intern",
+"company": "Transwestern",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4480273102": {
+"first_seen": "2026-12-01",
+"title": "US Retail Sales Desk Intern",
+"company": "AllianceBernstein",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496776692": {
+"first_seen": "2026-12-01",
+"title": "Vermilion Analyst Intern - Winter",
+"company": "Mortenson",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4495985148": {
+"first_seen": "2026-12-01",
+"title": "Intern (Summer 2027)",
+"company": "Bleecker Partners",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496618506": {
+"first_seen": "2026-12-01",
+"title": "Leone Real Estate Partners - Analyst - Intern",
+"company": "Leone Real Estate Partners",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4494814406": {
+"first_seen": "2026-12-01",
+"title": "Advisory Intern - Summer 2027",
+"company": "Summitry",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496642291": {
+"first_seen": "2026-12-01",
+"title": "Intern",
+"company": "UBS",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497063542": {
+"first_seen": "2026-12-01",
+"title": "Financial Representative Intern",
+"company": "Northwestern Mutual - The South Florida Group",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496708972": {
+"first_seen": "2026-12-01",
+"title": "Business Analyst Intern",
+"company": "iHeartMedia",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497051163": {
+"first_seen": "2026-12-01",
+"title": "Analytics Consulting Services Corporate Internship \u2013 Summer 2027 (Undergraduate)",
+"company": "CVS Health",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496364871": {
+"first_seen": "2026-12-01",
+"title": "Analyst, Summer 2027 (Internship) - 10 Weeks",
+"company": "BMO U.S.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497046928": {
+"first_seen": "2026-12-01",
+"title": "Business Consulting Intern",
+"company": "Direct Agents",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496569791": {
+"first_seen": "2026-12-01",
+"title": "Summer 2027 Intern - Product Solutions & Strategy: Financial Services",
+"company": "Salesforce",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496615340": {
+"first_seen": "2026-12-01",
+"title": "Entertainment Partnerships and Business Management Intern",
+"company": "Wrenfield Staffing Group",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4487966530": {
+"first_seen": "2026-12-01",
+"title": "Summer Intern, Commercial Strategy",
+"company": "S&P Global",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496232908": {
+"first_seen": "2026-12-01",
+"title": "Solution Consultant Intern",
+"company": "Docusign",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496248319": {
+"first_seen": "2026-12-01",
+"title": "Solution Consultant Intern",
+"company": "Docusign",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496703799": {
+"first_seen": "2026-12-01",
+"title": "Corporate & Institutional Banking Undergraduate Intern \u2013 Treasury Management",
+"company": "PNC",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4494886031": {
+"first_seen": "2026-12-01",
+"title": "FY28 Business Risk Intern (Life Sciences) - Summer 2027",
+"company": "Baker Tilly US",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4494581310": {
+"first_seen": "2026-12-01",
+"title": "Business Transformation Consultant Intern - Data Services 2027",
+"company": "IBM",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497042722": {
+"first_seen": "2026-12-01",
+"title": "Commercial Construction Accounting Intern (Fall 2027)",
+"company": "MEC General Contractors",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496655244": {
+"first_seen": "2026-12-01",
+"title": "Finance Intern",
+"company": "CrossCountry Freight Solutions",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496769824": {
+"first_seen": "2026-12-01",
+"title": "Branch Operations Intern",
+"company": "Republic Finance",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496787033": {
+"first_seen": "2026-12-01",
+"title": "Branch Operations Intern",
+"company": "Republic Finance",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4494837168": {
+"first_seen": "2026-12-01",
+"title": "Finance and Strategy Intern",
+"company": "Robinhood",
 "desc": ""
 }
 }
