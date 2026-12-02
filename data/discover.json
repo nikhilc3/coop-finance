@@ -27,14 +27,14 @@
    {
     "ats": "phenom",
     "base": "https://careers.statestreet.com",
-    "n": 169
+    "n": 170
    }
   ],
   "tried": [
    {
     "ats": "phenom",
     "base": "https://careers.statestreet.com",
-    "n": 169
+    "n": 170
    }
   ]
  },
@@ -66,14 +66,14 @@
    {
     "ats": "phenom",
     "base": "https://careers.manulife.com",
-    "n": 97
+    "n": 100
    }
   ],
   "tried": [
    {
     "ats": "phenom",
     "base": "https://careers.manulife.com",
-    "n": 97
+    "n": 100
    }
   ]
  },
@@ -128,14 +128,14 @@
    {
     "ats": "eightfold",
     "host": "libertymutual.eightfold.ai",
-    "n": 33
+    "n": 28
    }
   ],
   "tried": [
    {
     "ats": "eightfold",
     "host": "libertymutual.eightfold.ai",
-    "n": 33
+    "n": 28
    }
   ]
  },
@@ -221,7 +221,7 @@
     "ats": "successfactors_csb",
     "tried": "https://careers.bankofamerica.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 500: Internal Server Error"
+    "err": "HTTPError: HTTP Error 404: Not Found"
    },
    {
     "ats": "eightfold",
@@ -353,19 +353,19 @@
     "ats": "phenom",
     "tried": "https://jobs.td.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 403: Forbidden"
+    "err": "HTTPError: HTTP Error 404: Not Found"
    },
    {
     "ats": "successfactors_csb",
     "tried": "https://jobs.td.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 403: Forbidden"
+    "err": "HTTPError: HTTP Error 404: Not Found"
    },
    {
     "ats": "eightfold",
     "tried": "https://jobs.td.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 403: Forbidden"
+    "err": "HTTPError: HTTP Error 404: Not Found"
    }
   ]
  },
@@ -374,14 +374,14 @@
    {
     "ats": "phenom",
     "base": "https://careers.pnc.com",
-    "n": 85
+    "n": 65
    }
   ],
   "tried": [
    {
     "ats": "phenom",
     "base": "https://careers.pnc.com",
-    "n": 85
+    "n": 65
    }
   ]
  },
@@ -438,19 +438,19 @@
     "ats": "phenom",
     "tried": "https://www.vanguardjobs.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 403: Forbidden"
+    "err": "HTTPError: HTTP Error 404: Not Found"
    },
    {
     "ats": "successfactors_csb",
     "tried": "https://www.vanguardjobs.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 403: Forbidden"
+    "err": "HTTPError: HTTP Error 404: Not Found"
    },
    {
     "ats": "eightfold",
     "tried": "https://www.vanguardjobs.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 403: Forbidden"
+    "err": "HTTPError: HTTP Error 404: Not Found"
    }
   ]
  },
@@ -484,19 +484,19 @@
     "ats": "phenom",
     "tried": "https://careers.invesco.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 403: Forbidden"
+    "err": "HTTPError: HTTP Error 404: Not Found"
    },
    {
     "ats": "successfactors_csb",
     "tried": "https://careers.invesco.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 403: Forbidden"
+    "err": "HTTPError: HTTP Error 404: Not Found"
    },
    {
     "ats": "eightfold",
     "tried": "https://careers.invesco.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 403: Forbidden"
+    "err": "HTTPError: HTTP Error 404: Not Found"
    }
   ]
  },
@@ -546,19 +546,19 @@
     "ats": "phenom",
     "tried": "https://jobs.prudential.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 404: Not Found"
+    "err": "HTTPError: HTTP Error 403: Forbidden"
    },
    {
     "ats": "successfactors_csb",
     "tried": "https://jobs.prudential.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 404: Not Found"
+    "err": "HTTPError: HTTP Error 403: Forbidden"
    },
    {
     "ats": "eightfold",
     "tried": "https://jobs.prudential.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 404: Not Found"
+    "err": "HTTPError: HTTP Error 403: Forbidden"
    }
   ]
  },
@@ -569,19 +569,19 @@
     "ats": "phenom",
     "tried": "https://careers.travelers.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 403: Forbidden"
+    "err": "HTTPError: HTTP Error 404: Not Found"
    },
    {
     "ats": "successfactors_csb",
     "tried": "https://careers.travelers.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 403: Forbidden"
+    "err": "HTTPError: HTTP Error 404: Not Found"
    },
    {
     "ats": "eightfold",
     "tried": "https://careers.travelers.com",
     "n": -1,
-    "err": "HTTPError: HTTP Error 403: Forbidden"
+    "err": "HTTPError: HTTP Error 404: Not Found"
    }
   ]
  },
@@ -629,14 +629,14 @@
    {
     "ats": "phenom",
     "base": "https://careers.mastercard.com",
-    "n": 361
+    "n": 194
    }
   ],
   "tried": [
    {
     "ats": "phenom",
     "base": "https://careers.mastercard.com",
-    "n": 361
+    "n": 194
    }
   ]
  },
@@ -716,19 +716,19 @@
     "ats": "phenom",
     "tried": "https://hl.wd1.myworkdayjobs.com",
     "n": -1,
-    "err": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "err": "HTTPError: HTTP Error 429: Too Many Requests"
    },
    {
     "ats": "successfactors_csb",
     "tried": "https://hl.wd1.myworkdayjobs.com",
     "n": -1,
-    "err": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "err": "HTTPError: HTTP Error 429: Too Many Requests"
    },
    {
     "ats": "eightfold",
     "tried": "https://hl.wd1.myworkdayjobs.com",
     "n": -1,
-    "err": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "err": "HTTPError: HTTP Error 429: Too Many Requests"
    }
   ]
  },
@@ -783,14 +783,14 @@
    {
     "ats": "greenhouse",
     "token": "point72",
-    "n": 197
+    "n": 203
    }
   ],
   "tried": [
    {
     "ats": "greenhouse",
     "token": "point72",
-    "n": 197
+    "n": 203
    }
   ]
  },
@@ -985,19 +985,19 @@
     "ats": "phenom",
     "tried": "https://www.bakertilly.com/careers",
     "n": -1,
-    "err": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "err": "HTTPError: HTTP Error 403: Forbidden"
    },
    {
     "ats": "successfactors_csb",
     "tried": "https://www.bakertilly.com/careers",
     "n": -1,
-    "err": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "err": "HTTPError: HTTP Error 403: Forbidden"
    },
    {
     "ats": "eightfold",
     "tried": "https://www.bakertilly.com/careers",
     "n": -1,
-    "err": "HTTPError: HTTP Error 404: Not Found"
+    "err": "HTTPError: HTTP Error 403: Forbidden"
    }
   ]
  },
@@ -1068,14 +1068,14 @@
    {
     "ats": "eightfold",
     "host": "bcg.eightfold.ai",
-    "n": 116
+    "n": 106
    }
   ],
   "tried": [
    {
     "ats": "eightfold",
     "host": "bcg.eightfold.ai",
-    "n": 116
+    "n": 106
    }
   ]
  },
@@ -1130,14 +1130,14 @@
    {
     "ats": "greenhouse",
     "token": "charlesriverassociates",
-    "n": 94
+    "n": 93
    }
   ],
   "tried": [
    {
     "ats": "greenhouse",
     "token": "charlesriverassociates",
-    "n": 94
+    "n": 93
    }
   ]
  },
@@ -1146,14 +1146,14 @@
    {
     "ats": "greenhouse",
     "token": "cornerstone",
-    "n": 4
+    "n": 2
    }
   ],
   "tried": [
    {
     "ats": "greenhouse",
     "token": "cornerstone",
-    "n": 4
+    "n": 2
    }
   ]
  },
@@ -1208,14 +1208,14 @@
    {
     "ats": "phenom",
     "base": "https://jobs.tjx.com",
-    "n": 153
+    "n": 123
    }
   ],
   "tried": [
    {
     "ats": "phenom",
     "base": "https://jobs.tjx.com",
-    "n": 153
+    "n": 123
    }
   ]
  },
@@ -1240,14 +1240,14 @@
    {
     "ats": "greenhouse",
     "token": "hubspotjobs",
-    "n": 108
+    "n": 88
    }
   ],
   "tried": [
    {
     "ats": "greenhouse",
     "token": "hubspotjobs",
-    "n": 108
+    "n": 88
    }
   ]
  },
@@ -1371,14 +1371,14 @@
    {
     "ats": "phenom",
     "base": "https://careers.geaerospace.com",
-    "n": 120
+    "n": 67
    }
   ],
   "tried": [
    {
     "ats": "phenom",
     "base": "https://careers.geaerospace.com",
-    "n": 120
+    "n": 67
    }
   ]
  },
@@ -1395,13 +1395,13 @@
     "ats": "successfactors_csb",
     "tried": "https://boseallaboutme.wd1.myworkdayjobs.com",
     "n": -1,
-    "err": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "err": "HTTPError: HTTP Error 429: Too Many Requests"
    },
    {
     "ats": "eightfold",
     "tried": "https://boseallaboutme.wd1.myworkdayjobs.com",
     "n": -1,
-    "err": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "err": "HTTPError: HTTP Error 429: Too Many Requests"
    }
   ]
  },
@@ -1412,13 +1412,13 @@
     "ats": "phenom",
     "tried": "https://jobs.dell.com",
     "n": -1,
-    "err": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "err": "HTTPError: HTTP Error 500: Internal Server Error"
    },
    {
     "ats": "successfactors_csb",
     "tried": "https://jobs.dell.com",
     "n": -1,
-    "err": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    "err": "TimeoutError: The read operation timed out"
    },
    {
     "ats": "eightfold",
@@ -1456,14 +1456,14 @@
    {
     "ats": "phenom",
     "base": "https://www.pgcareers.com",
-    "n": 260
+    "n": 247
    }
   ],
   "tried": [
    {
     "ats": "phenom",
     "base": "https://www.pgcareers.com",
-    "n": 260
+    "n": 247
    }
   ]
  },
