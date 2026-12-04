@@ -4,7 +4,7 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 1330
+  "last_n": 1329
  },
  "State Street": {
   "best": 217,
@@ -114,9 +114,9 @@
  "General Electric": {
   "best": 122,
   "zero_runs": 0,
-  "fail_runs": 0,
-  "err": "",
-  "last_n": 70
+  "fail_runs": 1,
+  "err": "HTTPError: HTTP Error 502: Bad Gateway",
+  "last_n": 0
  },
  "Procter & Gamble": {
   "best": 269,
