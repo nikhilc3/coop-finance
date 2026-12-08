@@ -2599,7 +2599,7 @@
 },
 "https://simplify.jobs/jobs/click/29262ac7-5334-4499-815e-8abb32a5f906": {
 "first_seen": "2026-11-05",
-"title": "Audit and Assurance Intern",
+"title": "Audit Intern",
 "company": "Crowe",
 "desc": ""
 },
@@ -5575,8 +5575,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-11-05",
-"title": "Summer Intern, Payroll Accounting",
-"company": "The Port Authority of New York and New Jersey",
+"title": "2027 Investment Banking Summer Analyst",
+"company": "WithumSmith+Brown",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4461271713": {
@@ -20761,7 +20761,7 @@
 },
 "https://www.linkedin.com/jobs/view/4483261880": {
 "first_seen": "2026-11-17",
-"title": "Internship- Scope Credit Analyst",
+"title": "Internship- Scope Aircraft Finance",
 "company": "Park National Bank",
 "desc": ""
 },
@@ -40567,7 +40567,7 @@
 },
 "https://www.mongodb.com/careers/job": {
 "first_seen": "2026-11-28",
-"title": "2027 - Finance Intern, San Francisco",
+"title": "2027 - Tax Intern, New York City",
 "company": "MongoDB",
 "desc": ""
 },
@@ -46261,7 +46261,7 @@
 },
 "https://www.ue.org/about-ue/careers/job-openings": {
 "first_seen": "2026-12-02",
-"title": "Resolutions (Claims) Operations Intern",
+"title": "Finance Intern",
 "company": "United Educators",
 "desc": ""
 },
@@ -47749,31 +47749,31 @@
 },
 "https://jobs.lever.co/Complex/5847fdbd-0863-4bd7-8e71-9e959405bf15": {
 "first_seen": "2026-12-04",
-"title": "Design Intern - College Credit 2027",
+"title": "Design Intern 2027 - College Credit",
 "company": "Complex",
 "desc": ""
 },
 "https://jobs.lever.co/Complex/15867bbe-1a12-4b61-9aea-4e65b93f1920": {
 "first_seen": "2026-12-04",
-"title": "Production Management Intern - College Credit 2027",
+"title": "Production Management Intern 2027 - College Credit",
 "company": "Complex",
 "desc": ""
 },
 "https://jobs.lever.co/Complex/4c3a35bb-dfc4-4291-9dc4-2c4e955119cf": {
 "first_seen": "2026-12-04",
-"title": "Social Media Analytics Intern (College Credit: Spring 2027)",
+"title": "Social Media Analytics Intern 2027 - College Credit",
 "company": "Complex",
 "desc": ""
 },
 "https://jobs.lever.co/Complex/564cc0a7-7f34-45b6-a301-bb99d6f09dc5": {
 "first_seen": "2026-12-04",
-"title": "Studio Operations Intern - College Credit 2027",
+"title": "Studio Operations Intern 2027 - College Credit",
 "company": "Complex",
 "desc": ""
 },
 "https://jobs.lever.co/Complex/9482847a-1957-44ac-af3a-77d738ab5f33": {
 "first_seen": "2026-12-04",
-"title": "Talent Relations Intern- COLLEGE CREDIT ONLY 2027",
+"title": "Talent Relations Intern 2027 - College Credit",
 "company": "Complex",
 "desc": ""
 },
@@ -49561,7 +49561,7 @@
 },
 "https://jobs.lever.co/Complex/db52f84a-cbaa-47a1-9255-6f8216faf31c": {
 "first_seen": "2026-12-08",
-"title": "Logistics & Fulfillment Intern (Los Angeles) COLLEGE CREDIT ONLY 2027",
+"title": "Logistics & Fulfillment Intern 2027 - College Credit",
 "company": "Complex",
 "desc": ""
 },
@@ -49989,6 +49989,426 @@
 "first_seen": "2026-12-08",
 "title": "Branch Operations Intern",
 "company": "Republic Finance",
+"desc": ""
+},
+"https://www.pgcareers.com/global/en/job/R000164168/cincinnati-state-associate-researcher-co-op": {
+"first_seen": "2026-12-08",
+"title": "Cincinnati State Associate Researcher Co-Op",
+"company": "Procter & Gamble",
+"desc": ""
+},
+"https://www.pgcareers.com/global/en/job/R000164170/university-of-cincinnati-associate-researcher-co-op": {
+"first_seen": "2026-12-08",
+"title": "University of Cincinnati Associate Researcher Co-Op",
+"company": "Procter & Gamble",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/16fec43c-4bee-4eea-991d-340af3a0cc55": {
+"first_seen": "2026-12-08",
+"title": "Accounting Advisory Intern",
+"company": "Crowe",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500064645": {
+"first_seen": "2026-12-08",
+"title": "2027 Truist Asset Finance - Real Estate Investment Banking - Summer Analyst Program (Internship)",
+"company": "Truist",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499893718": {
+"first_seen": "2026-12-08",
+"title": "2028 Investment Banking Summer Analyst - Nashville",
+"company": "MUFG",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500038845": {
+"first_seen": "2026-12-08",
+"title": "2028 Investment Banking Summer Analyst Program - Distribution Group - Tampa",
+"company": "Solomon Partners",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499802284": {
+"first_seen": "2026-12-08",
+"title": "Investment Banking Summer Internship Analyst - TripleTree - Summer 2028",
+"company": "Capital One",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500046357": {
+"first_seen": "2026-12-08",
+"title": "2027 - Finance Intern, San Francisco",
+"company": "MongoDB",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497467315": {
+"first_seen": "2026-12-08",
+"title": "Finance Leadership Development Program Intern",
+"company": "Siemens Healthineers",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500052171": {
+"first_seen": "2026-12-08",
+"title": "Summer 2027 Internship - Strategic Finance Intern",
+"company": "Fanatics",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499030565": {
+"first_seen": "2026-12-08",
+"title": "Finance Analyst Intern - Southeast District (Summer 2027)",
+"company": "Kiewit",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499021972": {
+"first_seen": "2026-12-08",
+"title": "Finance Analyst Intern - Southeast District (Summer 2027)",
+"company": "Kiewit",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497483042": {
+"first_seen": "2026-12-08",
+"title": "Finance - Internship",
+"company": "Synerga Partners",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499048683": {
+"first_seen": "2026-12-08",
+"title": "Accounting Intern (THTBC) - Summer 2027",
+"company": "Sealaska",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497485365": {
+"first_seen": "2026-12-08",
+"title": "Assurance Intern (Reno, NV)",
+"company": "Eide Bailly",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499055346": {
+"first_seen": "2026-12-08",
+"title": "Finance Intern (SEARHC) - Summer 2027",
+"company": "Sealaska",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499042017": {
+"first_seen": "2026-12-08",
+"title": "Accounting Intern",
+"company": "Cleveland Metroparks",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500042577": {
+"first_seen": "2026-12-08",
+"title": "Summer 2027 Internship - Accounting & Controllership Intern",
+"company": "Fanatics",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499836898": {
+"first_seen": "2026-12-08",
+"title": "Accounting Intern (Summer 2027)",
+"company": "BMW Group",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499022953": {
+"first_seen": "2026-12-08",
+"title": "Fund Administration Intern - Summer 2027 - Minneapolis, MN",
+"company": "CLA (CliftonLarsonAllen)",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499045631": {
+"first_seen": "2026-12-08",
+"title": "Accounting Internship",
+"company": "West Central Equipment",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497477171": {
+"first_seen": "2026-12-08",
+"title": "Tax Intern, International Tax Services - Summer 2028 (Dallas)",
+"company": "BDO USA",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496837127": {
+"first_seen": "2026-12-08",
+"title": "Summer Intern, Revenue Accounting",
+"company": "The Port Authority of New York & New Jersey",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497472013": {
+"first_seen": "2026-12-08",
+"title": "Tax Analyst  Co-Op",
+"company": "Cencora",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4491111673": {
+"first_seen": "2026-12-08",
+"title": "Intern, Revenue Accounting (PCL)",
+"company": "Princess Cruises",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4490949532": {
+"first_seen": "2026-12-08",
+"title": "Accounting Internship - Summer 2027",
+"company": "TransUnion",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4465228962": {
+"first_seen": "2026-12-08",
+"title": "Plant Accounting Intern",
+"company": "Cleveland-Cliffs",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500051169": {
+"first_seen": "2026-12-08",
+"title": "Summer 2027 Intern - Accounting & Finance Automation Intern",
+"company": "Fanatics",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496493472": {
+"first_seen": "2026-12-08",
+"title": "Accounting Intern",
+"company": "Troon",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499465116": {
+"first_seen": "2026-12-08",
+"title": "Accounting Intern",
+"company": "Proofpoint",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500037621": {
+"first_seen": "2026-12-08",
+"title": "2027 - Tax Intern, New York City",
+"company": "MongoDB",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497465309": {
+"first_seen": "2026-12-08",
+"title": "Tax Analyst  Co-Op",
+"company": "Cencora",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499045017": {
+"first_seen": "2026-12-08",
+"title": "Tax Intern - Winter 2028 - Bloomington/Champaign/Peoria, IL",
+"company": "CLA (CliftonLarsonAllen)",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499810000": {
+"first_seen": "2026-12-08",
+"title": "Tax Intern",
+"company": "CAPTRUST",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500008376": {
+"first_seen": "2026-12-08",
+"title": "Accounting Internship - 2028",
+"company": "Christianson CPAs & Consultants",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499482025": {
+"first_seen": "2026-12-08",
+"title": "Multifamily Intern",
+"company": "LIHTC Leaders",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4456253709": {
+"first_seen": "2026-12-08",
+"title": "Tax Spring Internship 2027",
+"company": "Withum",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4445007394": {
+"first_seen": "2026-12-08",
+"title": "Tax Season Intern",
+"company": "KWC CPAs",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500003402": {
+"first_seen": "2026-12-08",
+"title": "2028 Investment Banking Summer Analyst - Los Angeles",
+"company": "MUFG",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500001647": {
+"first_seen": "2026-12-08",
+"title": "2028 Investment Banking Summer Analyst - Charlotte",
+"company": "MUFG",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499033593": {
+"first_seen": "2026-12-08",
+"title": "2027 Investment Banking Summer Analyst",
+"company": "Withum",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4498694769": {
+"first_seen": "2026-12-08",
+"title": "Summer 2028: Buy-Side Investment Research Analyst Internship",
+"company": "Valeo Financial Advisors LLC",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497465163": {
+"first_seen": "2026-12-08",
+"title": "Investment Intern",
+"company": "Kentucky Farm Bureau Insurance",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500035741": {
+"first_seen": "2026-12-08",
+"title": "Intern, Residential Analyst",
+"company": "RMR Group",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500019059": {
+"first_seen": "2026-12-08",
+"title": "2027 Summer Intern - KBRA Credit Profile (PA)",
+"company": "KBRA",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500075600": {
+"first_seen": "2026-12-08",
+"title": "2027 Summer Intern - Corporate Credit Funds (Chicago)",
+"company": "KBRA",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4498491890": {
+"first_seen": "2026-12-08",
+"title": "Portfolio Strategy Intern",
+"company": "Orion",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499049711": {
+"first_seen": "2026-12-08",
+"title": "Intern, AI Strategy and Value Realization, Summer 2027",
+"company": "Lucid Motors",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4490958933": {
+"first_seen": "2026-12-08",
+"title": "INTERNSHIP: Industry Process Consultant",
+"company": "Dassault Syst\u00e8mes",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4483769932": {
+"first_seen": "2026-12-08",
+"title": "Retail Operations Strategy Corporate Internship (Graduate) - Summer 2027",
+"company": "CVS Health",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4490929806": {
+"first_seen": "2026-12-08",
+"title": "F&A Cash Management Spring 2027 Intern",
+"company": "UPS",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499028806": {
+"first_seen": "2026-12-08",
+"title": "Corporate Reporting and Accounting Internship",
+"company": "PHINIA",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4490151513": {
+"first_seen": "2026-12-08",
+"title": "Treasury Intern, Spring 2027",
+"company": "Inspire",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497426508": {
+"first_seen": "2026-12-08",
+"title": "Finance Operations, Automation and AI Intern - Summer 2027",
+"company": "CACI International Inc",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4496816382": {
+"first_seen": "2026-12-08",
+"title": "Finance Operations Intern",
+"company": "Mouser",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500090045": {
+"first_seen": "2026-12-08",
+"title": "Branch Operations Intern (Bilingual - Spanish)",
+"company": "Republic Finance",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500079108": {
+"first_seen": "2026-12-08",
+"title": "Summer 2027 Strategic Business development Undergraduate Internship",
+"company": "United Concordia Dental",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500025692": {
+"first_seen": "2026-12-08",
+"title": "Business Development Operations SIG Intern (Summer 2027)",
+"company": "Sammons Financial Group Companies",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4498662719": {
+"first_seen": "2026-12-08",
+"title": "Intern, Revenue Growth Management",
+"company": "Swire Coca-Cola, USA",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4498476711": {
+"first_seen": "2026-12-08",
+"title": "Intern, Advisory",
+"company": "Corcentric",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4468830612": {
+"first_seen": "2026-12-08",
+"title": "SAP SD Functional Analyst Co-Op",
+"company": "Lennox",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4497426224": {
+"first_seen": "2026-12-08",
+"title": "Branch Operations Intern",
+"company": "Republic Finance",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/dvtrading/jobs/4761840005": {
+"first_seen": "2026-12-08",
+"title": "Accounting Intern - Summer 2027",
+"company": "DV Trading",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/financialtechnologypartners/jobs/8975523002": {
+"first_seen": "2026-12-08",
+"title": "2027 Special Executions Group Summer Analyst",
+"company": "FT Partners",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/krollbondratingagency/jobs/8971580002": {
+"first_seen": "2026-12-08",
+"title": "2027 Summer Intern - Corporate Credit Funds (Chicago)",
+"company": "KBRA",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/krollbondratingagency/jobs/8971611002": {
+"first_seen": "2026-12-08",
+"title": "2027 Summer Intern - KBRA Credit Profile (PA)",
+"company": "KBRA",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/strongpointpartners/jobs/5503896008": {
+"first_seen": "2026-12-08",
+"title": "Accounting Intern",
+"company": "Strongpoint Partners",
+"desc": ""
+},
+"https://jobs.smartrecruiters.com/AbbVie/3743990017318196": {
+"first_seen": "2026-12-08",
+"title": "2027 Audit & Inspection Intern",
+"company": "AbbVie",
+"desc": ""
+},
+"https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Business-Operations-Intern_R017423": {
+"first_seen": "2026-12-08",
+"title": "2027 Business Operations Intern",
+"company": "The Aerospace Corporation",
+"desc": ""
+},
+"https://archgroup.wd1.myworkdayjobs.com/Careers/job/Farmington-CT-United-States-of-America/Data-and-Analytics-Intern_R26_845": {
+"first_seen": "2026-12-08",
+"title": "Data and Analytics Intern",
+"company": "Arch Capital Group Ltd.",
 "desc": ""
 }
 }
