@@ -24,32 +24,26 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + ALKU                         Sales Internship Program
   + ALKU                         Sales Internship Program
   + African Leadership Universit Centre for Entrepreneurship (C4E) - Marketing and Communications Inter
-  + American Institute           Student Finance Representative
-  + American Institute           Student Finance Representative
   + ARCO/Murray National Constru Controls Project Management Intern (Summer 2027)
+  + American Institute           Student Finance Representative
+  + American Institute           Student Finance Representative
   + Amorepacific                 Amazon Content Operations Intern
   + AMEND Consulting             Analyst - Co-op/Internship
   + AMEND Consulting             Quality Assurance Analyst - Co-op/Internship
   + AMEND Consulting             Sales Analyst - Co-op/Internship
   + Apercen Partners             Summer 2028 Tax Intern
   + Apercen Partners             Winter 2028 Tax Intern
-  + Anduril Industries           2027 Business Operations Intern - Connected Warfare
-  + Anduril Industries           2027 Deployment Operations Intern
-  + Anduril Industries           2027 Division Operations Intern
-  + Anduril Industries           2027 Finance Data Analyst Intern
+  + ARCO Companies               Controls Project Management Intern (Summer 2027)
   + Arcesium                     Corporate Strategy Intern
   + Arcesium                     Finance Intern
-  + ARCO Companies               Controls Project Management Intern (Summer 2027)
   + Artisan Partners             MBA Summer 2027 Internship - Sustainable Emerging Markets (SEM)
-  + AtriCure                     Accounting Co-op
   + Atoms                        MBA Technical Strategy and Operations Intern
-  + Attain Partners              Summer 2027 Consulting Intern
-  + Attain Partners              Summer 2027 Data Analytics Intern
+  + AtriCure                     Accounting Co-op
   + Attain Sports                Aberdeen IronBirds Event Operations Intern
   + Attain Sports                Stadium Operations Intern - Frederick Keys
+  + Attain Partners              Summer 2027 Consulting Intern
+  + Attain Partners              Summer 2027 Data Analytics Intern
   + Auld & White Constructors    Project Management Intern
-  + Battery                      Portfolio Services Operations & Marketing Co-Op
-  + Metrea                       Global Trade Compliance Intern
   + BGBx Consulting              Consultant, Life Sciences Strategy (PhD Campus Hire)
   + BioMed Realty                Internship - Asset Management & Investments, Cambridge (Summer 2027)
   + BioMed Realty                Internship - Asset Management & Investments, San Diego (Summer 2027)
@@ -73,8 +67,12 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + Bessemer Venture Partners -  Summer Analyst 2028
   + CannonDesign                 Service Desk Analyst Intern
   + CannonDesign                 Service Desk Analyst Intern
+  + Capital Technology Group     Summer Internship - Business Development
   + CASE Agency                  Intern, Strategy & Account Management
-  ... 1000/20235 boards, 75 postings, 42s
+  + Carvana                      Team Lead, Market Operations - University Park, IL 
+  + Carvana                      Team Lead, Market Operations - University Park, IL 
+  + Carvana                      Team Lead, Market Operations - University Park, IL 
+  ... 1000/20235 boards, 73 postings, 19s
   + Cell Signaling Technology    Business Development Internship
   + Cell Signaling Technology    Commercial Internship
   + Climate First Bank           Business Strategy and Analytics Intern
@@ -92,9 +90,11 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + Coinbase                     Tax Operations Intern
   + Datacor                      Summer 2027 Technical Internship Program
   + DeciBio Consulting           Life Science Summer Analyst (2027)
-  + DLR Group                    Campus Planner, Strategy & Analytics
   + Divergent                    Summer 2027 Business Intelligence Intern
   + Divergent                    Summer 2027 Data & Process Analytics Intern
+  + DLR Group                    Campus Planner, Strategy & Analytics
+  + DoorDash USA                 Drone Operations, Intern - Labs (Summer 2027)
+  + DoorDash USA                 Operations Research Intern (PhD), Summer 2027
   + DRW                          Quantitative Trading Analyst Intern
   + DRW                          University Talent Acquisition Analyst
   + Ducera Partners              2028 Investment Banking Summer Analyst - Los Angeles
@@ -116,20 +116,27 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + EQT Corporation              Finance Intern
   + EQT Corporation              Strategic Execution Intern
   + Faraday Future               Finance & AI Automation Intern
-  + FC Cincinnati                Data Analyst Intern- Soccer Analytics
-  + EquipmentShare               Intern: Accounting
-  + EquipmentShare               Intern: Accounting
-  + EquipmentShare               Intern: Accounting
-  + EquipmentShare               Intern: Accounting
-  + EquipmentShare               Intern: Human Resources Rotational
+  + FGS Global                   Intern, Social Media & Digital Strategy
+  + Fanatics Collectibles        Summer 2027 Intern - Accounting & Finance Automation Intern
+  + Fanatics Collectibles        Summer 2027 Intern - Growth Operations Intern - Fanatics Collect
+  + Fanatics Collectibles        Summer 2027 Intern - Pre-Press & Business Operations
+  + Fanatics Collectibles        Summer 2027 Internship - Accounting & Controllership Intern
+  + Fanatics Collectibles        Summer 2027 Internship - Manufacturing and Business Operations Summer 
+  + Fanatics Collectibles        Summer 2027 Internship - Manufacturing Planning & Analytics Intern
+  + Fanatics Collectibles        Summer 2027 Internship - Strategic Finance Intern
+  + Fanatics Collectibles        Summer 2027 MBA Internship - Strategy Intern
+  + Figure                       Commercial Operations Intern [Winter 2027]
+  + FT Partners                  2027 Special Executions Group Summer Analyst
+  + FT Partners                  2028 Summer Analyst, Investment Banking (New York)
+  + FT Partners                  2028 Summer Analyst, Investment Banking (San Francisco)
   + Zipline                      Commercial Marketplace Strategy and Operations Intern (Summer 2027)
   + Zipline                      Data Analytics Intern (Summer 2027)
   + Zipline                      Strategic Finance Intern (Spring 2027)
+  ... 2000/20235 boards, 132 postings, 94s
+  + Fortitude Re                 Program Management Office Intern
   + Formlabs                     Global Operations MBA Intern (Summer 2027)
   + Formlabs                     Marketing Strategy MBA Intern (Summer 2027)
   + Formlabs                     Technology Operations Intern (Summer 2027)
-  ... 2000/20235 boards, 128 postings, 103s
-  + Fortitude Re                 Program Management Office Intern
   + Four Hands                   Accounting Intern
   + Four Hands                   Business Operations Analyst Intern
   + Four Hands                   Digital Asset Management Intern
@@ -141,38 +148,21 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + G2VP                         Summer Venture Capital Intern
   + Galaxy                       2027 Finance (Internal Audit) Intern - NYC
   + Galaxy                       2027 Finance (Treasury) Intern - NYC
+  + Galaxy                       2027 Risk Intern - NYC
   + Galaxy                       2027 Sales and Trading Internships - NYC
-  + Fanatics Collectibles        Summer 2027 Intern - Accounting & Finance Automation Intern
-  + Fanatics Collectibles        Summer 2027 Intern - Growth Operations Intern - Fanatics Collect
-  + Fanatics Collectibles        Summer 2027 Intern - Pre-Press & Business Operations
-  + Fanatics Collectibles        Summer 2027 Internship - Accounting & Controllership Intern
-  + Fanatics Collectibles        Summer 2027 Internship - Manufacturing and Business Operations Summer 
-  + Fanatics Collectibles        Summer 2027 Internship - Manufacturing Planning & Analytics Intern
-  + Fanatics Collectibles        Summer 2027 Internship - Strategic Finance Intern
-  + Fanatics Collectibles        Summer 2027 MBA Internship - Strategy Intern
-  + General Atlantic             2027 Summer Analyst, Class of 2028, Wavebreak
+  + General Atlantic             Summer Analyst, Class of 2028, Wavebreak
   + General Matter               Summer 2027 Internship - Business Development
   + Geneva Trading               Systems Support Analyst Intern
   + GenScript                    Payroll Tax Intern
-  + GCM Grosvenor                2027 Credit Summer Intern
-  + GCM Grosvenor                2027 Fund Accounting Summer Intern
-  + GCM Grosvenor                2027 Investor Operations Summer Intern
-  + GCM Grosvenor                2027 IT Operations Summer Intern
-  + GCM Grosvenor                2027 IT-Product & Strategy Summer Intern
-  + GCM Grosvenor                2027 Treasury Summer Intern
-  + GCM Grosvenor                2027 Valuation Summer Intern
   + GG Advisors                  Client Accounting Services Internship
   + GG Advisors                  Tax Internship
   + GITAI                        Field Test Operations Intern (January 2027 Start)
   + Ginkgo Bioworks              Automation Scientist Graduate Intern, RAC Operations
   + Ginkgo Bioworks              Automation Scientist Intern, RAC Operations
-  + Golden Hippo                 Social Media Intern, Financial Brand - Spring 2027
   + GoFundMe                     Finance Intern, Summer 2027
   + GoFundMe                     MBA Business Operations Intern, Summer 2027
   + GoFundMe                     Revenue Enablement Intern, Summer 2027
-  + Grassroots Analytics         Campaigns Fundraising Strategy Intern | Spring 2027
-  + Groma                        Spring 2027 Finance Systems Co-op
-  + Groma                        Spring 2027 Property Operations Co-op
+  + Golden Hippo                 Social Media Intern, Financial Brand - Spring 2027
   + Hasbro                       2027 Summer Finance Internships
   + Heartflow                    Information Security Analyst Intern (Summer 2027)
   + Hive Financial Systems       Analytics Internship 2027 
@@ -200,7 +190,6 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + IMA Financial Group          Commercial Lines Intern - Summer 2027
   + IMA Financial Group          Commercial Lines Specialties Intern - Summer 2027
   + IMA Financial Group          Employee Benefits Private Equity M&A Intern - Summer 2027
-  + IMA Financial Group          Finance Intern - Summer 2027
   + IMA Financial Group          Risk Control Intern - Summer 2027
   + Indie Campers                Tourism & Operations Intern
   + Indie Campers                Tourism & Operations Intern - Las Vegas
@@ -218,28 +207,36 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + Jencap                       2027 Summer Insurance Internship - New York, NY
   + Jencap                       2027 Summer Insurance Internship - Red Bank, NJ
   + Jencap                       2027 Summer Insurance Internship - Worcester, MA
-  + Jackie Robinson Training Cen Intern, Event Operations
   + Jomboy Media                 Business Intelligence Intern - Spring 2027
   + Jomboy Media                 Business Intelligence Intern - Summer 2027
   + Jomboy Media                 E-commerce Strategy Internship- Spring 2027
+  + Jackie Robinson Training Cen Intern, Event Operations
+  + Jackie Robinson Training Cen Intern, Operations
   + Jump Trading                 Campus Quantitative Researcher | Trading Team PhD/Postdoc (Full-Time)
-  + DoorDash USA                 Drone Operations, Intern - Labs (Summer 2027)
-  + DoorDash USA                 Operations Research Intern (PhD), Summer 2027
-  + Carvana                      Team Lead, Market Operations - University Park, IL 
-  + Carvana                      Team Lead, Market Operations - University Park, IL 
-  + Carvana                      Team Lead, Market Operations - University Park, IL 
   + KBRA                         2027 Summer Intern - Corporate Credit Funds (Chicago)
   + KBRA                         2027 Summer Intern - Financial Institutions (Chicago)
   + KBRA                         2027 Summer Intern - KBRA Credit Profile (PA)
+  + LA Clippers                  2027 Business Operations Intern
+  + LA Clippers                  2027 Business Operations Intern - Sustainability
+  + Lakefront Biotherapeutics    Intern, Commercial Strategy
+  + Lakefront Biotherapeutics    Intern, Corporate Strategy
+  + Langan                       Intern/Co-op – Environmental Permitting & Compliance (Summer 2027)
+  + Lexington Partners           2027 CIP Summer Internship Program 
+  + Legend Biotech               Accounting Intern
+  + Legend Biotech               Commercial Intern
+  + Legend Biotech               Process Data Analyst Intern
+  + Legend Biotech               Security Operations Center (SOC) Intern
+  + Legend Biotech               Site Project Management Office Intern 
+  + LG Electronics               Vanderbilt University x LG Electronics Summer Internship Program
   + LILA                         Co-Op, Finance
   + LILA                         Co-Op, IT/OT Security Analyst
+  + LionTree                     LionTree - 2028 US Advisory Summer Analyst - NY
+  + LionTree                     LionTree - 2028 US Advisory Summer Analyst - SF
   + Lincoln International        2027 M&A Summer Associate Intern
   + Lincoln International        2028 Summer Analyst Intern | CAG
   + Lincoln International        2028 Summer Analyst Intern | M&A
   + Lincoln International        2028 Summer Analyst Intern | PFA
-  + LionTree                     LionTree - 2028 US Advisory Summer Analyst - NY
-  + LionTree                     LionTree - 2028 US Advisory Summer Analyst - SF
-  ... 3000/20235 boards, 238 postings, 162s
+  ... 3000/20235 boards, 235 postings, 141s
   + LLR Partners                 2027 LLR Case Competition - Summer 2028 Investment Team Internship
   + LLR Partners                 2027 LLR Diversity Collaborate - Summer 2028 Investment Team Internshi
   + Loenbro                      Finance Intern
@@ -250,6 +247,7 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + Lucid Motors                 Financial Planning & Analysis Intern
   + Lucid Motors                 Financial Services Operations Intern
   + Lucid Motors                 Fleet Operations Intern
+  + Lucid Motors                 Intern, ADAS Product Benchmarking & Analytics, Summer 2027
   + Lucid Motors                 Intern, AI Strategy and Governance, Summer 2027
   + Lucid Motors                 Intern, AI Strategy and Value Realization, Summer 2027
   + Lucid Motors                 Marketing Operations, Retail & Experiential Intern
@@ -260,16 +258,14 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + Lucid Motors                 Supply Chain Intern - Business Operations, Summer 2027
   + MATTE Projects               Operations Intern - Winter/Spring 2027 (On-Site)
   + MegaCorp Logistics           Sales & Operations Intern
+  + Anduril Industries           2027 Business Operations Intern - Connected Warfare
+  + Anduril Industries           2027 Deployment Operations Intern
+  + Anduril Industries           2027 Division Operations Intern
+  + Anduril Industries           2027 Finance Data Analyst Intern
   + Method                       Residency Internship Program - Design 
   + Method                       Residency Internship Program - Product Management 
   + Method                       Residency Internship Program - Program Management 
-  + Minitab                      Accounting (Accounts Receivables) Intern
-  + Minitab                      Business Development Intern
-  + Minitab                      Sales Operations Analyst Intern
-  + Moment Energy                Accounting Co-op
   + Moneco Advisors              Wealth Management Internship
-  + MongoDB                      2027 - Finance Intern, San Francisco
-  + MongoDB                      2027 - Tax Intern, New York City
   + Motive                       Strategy Intern
   + Muon Space                   People Operations Intern (Summer 2027)
   + Marshall Wace                2027 Summer Legal & Compliance Intern
@@ -285,9 +281,7 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + National Life Group          Financial Reporting Intern – Summer 2027
   + National Life Group          Law & Compliance Intern – Summer 2027
   + National Life Group          Operations Intern – Summer 2027
-  + National Life Group          Strategic Operations Analyst Intern - Summer 2027
   + NewsBreak                    Business Development Intern (MBA), Home Services
-  + NewsBreak                    Nearby AI Internship Program - Marketing & Operation Track
   + National Information Solutio Intern - Customer Care & Billing Support (Energy)
   + National Information Solutio Intern - Operations Support
   + Northmarq                    Insurance Intern, Summer 2027
@@ -303,16 +297,22 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + Orion Group                  CI Operations Intern - 2027 
   + Oscar Health                 Mergers and Acquisitions Intern
   + ParetoHealth                 Cost Containment Summer Intern
+  + Pediatrics Plus Website      ABA Student Analyst - Little Rock
+  + Perpay                       Analytics Internship, Summer 2027
+  + Perpay                       Finance Internship, Summer 2027
   + Pzena Investment Management  Summer 2027 MBA Research Analyst Intern
   + Pinterest                    Sales Analytics Intern 2027 (USA)
   + Pinterest                    Strategy & Operations Intern 2027 (USA)
+  + Planet Labs                  Intern, Finance & Accounting
+  + Planet Labs                  Intern, Financial Planning & Analysis
   + Planet Labs                  Intern, Inventory and Procurement Operations
-  ... 4000/20235 boards, 305 postings, 222s
+  ... 4000/20235 boards, 304 postings, 215s
   + Precision AQ                 Summer 2027 Internship, Market Access Consulting
   + Precision Medicine Group     Summer 2027 Internship, Market Access Consulting
-  + Readystate Asset Management  Investment Intern (Summer 2028)
+  + QuinStreet                   Performance Marketing & Analytics Internship Program (Undergraduate - 
   + RCLCO                        2027 Summer Intern, Investments & Portfolio Management
   + RCLCO                        2027 Summer Intern, Real Estate Economics & Consulting
+  + Readystate Asset Management  Investment Intern (Summer 2028)
   + RELEX Solutions              Technical Analyst Intern
   + Revance                      Medical Affairs Operations Intern
   + RF-SMART                     Product Strategy Intern - Summer 2027
@@ -370,12 +370,24 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + Sphere Entertainment Group,  Corporate Development - Summer 2027 Graduate Student Associate
   + Sphere Entertainment Group,  Strategic Operations & Alliances - Summer 2027 Graduate Student Associ
   + Sphere Entertainment Group,  Strategy & Consumer Insights - Summer 2027 Graduate Student Associate
+  + Sphere Entertainment Group,  Technology Operations - Summer 2027 Graduate Student Associate
   + Stoke Space                  Summer 2027 Internship - Operations
   + Strata Information Group     Ellucian Colleague Student Consultant 
   + Stratolaunch                 Business Intelligence & Systems Analyst Intern 2027
   + Stripe                       Data Analyst, Intern
+  + Strongpoint Partners         Accounting Intern
+  + Synaptrix Labs               Internship Program
+  + Tactile Medical              Accounting Intern
+  + Tactile Medical              Business Process Analyst Intern
+  + Tactile Medical              Data Analytics & Enablement Intern
+  + Tactile Medical              Finance Intern
   + Technergetics                SkillBridge Project Management Internship
-  ... 5000/20235 boards, 372 postings, 292s
+  + EquipmentShare               Intern: Accounting
+  + EquipmentShare               Intern: Accounting
+  + EquipmentShare               Intern: Accounting
+  + EquipmentShare               Intern: Accounting
+  + EquipmentShare               Intern: Human Resources Rotational
+  ... 5000/20235 boards, 384 postings, 261s
   + Tenstorrent University Jobs  Business Operations & Program Management Intern
   + TerraPower                   Business Development and Strategy Intern
   + TerraPower                   Operations Readiness Intern 
@@ -398,17 +410,14 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + Trade Republic               Accounting Intern
   + Trade Republic               Brand Strategy Intern - Italian Speaker 
   + Trade Republic               Financial Accounting Intern
-  + Trade Republic               Intern- Executive Office (Strategy & Ops) Q4/26 & Q1/27
-  + Two Six Technologies         Security Operations Intern
-  + Two Roads Consulting         Management Consultant - Campus
-  + Uber Freight                 TM Operations Intern - Summer 2027
-  + Uber Freight                 TM Operations Intern - Summer 2027
+  + MongoDB                      2027 - Finance Intern, San Francisco
+  + MongoDB                      2027 - Tax Intern, New York City
   + Unison                       Marketing Operations Intern
   + USAFacts                     Graduate Research & Data Analyst Intern
+  + UVIMCO                       2028 Summer Investment Intern
   + Ursa Major                   2027 Summer Ballistics Analyst Intern
   + Ursa Major                   2027 Summer IT Operations & Asset Management Intern 
   + Ursa Major                   2027 Summer People Operations Intern
-  + UVIMCO                       2028 Summer Investment Intern
   + Van Metre Companies          New Homes Rotational Internship - Summer 2027
   + Varda Space Industries       Mission Operations Internship - Summer 2027
   + Vertical Bridge              2027 Summer Internship Program
@@ -418,12 +427,12 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + Voyager Technologies         2027 Accounting / Finance Intern 
   + Voyager Technologies         2027 Growth & Business Development Intern 
   + Waverly Advisors             Tax Intern
-  + Hudson River Trading         Algorithm Development (Quant Research & Trading) PhD Internship – Summ
-  + Hudson River Trading         Internship Program Manager
   + Waymo                        2027 Summer Intern, MBA, Operations Planning
   + Waymo                        2027 Summer Intern, MBA, Strategic Finance
   + Waymo                        2027 Summer Intern, PhD, Safety Research, Human Behavior Analytics
   + Wellnest Fertility           Wellnest Business Development Intern
+  + Hudson River Trading         Algorithm Development (Quant Research & Trading) PhD Internship – Summ
+  + Hudson River Trading         Internship Program Manager
   + Wildlife Studios             Creative Strategy Intern 
   + William Blair                2028 Investment Banking Summer Analyst
   + William Blair                2028 Investment Banking Summer Analyst, Enterprise Value Debt Advisory
@@ -434,26 +443,19 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + William Blair                2028 Investment Banking Summer Analyst, Life Sciences
   + William Blair                2028 Investment Banking Summer Analyst, Private Capital Markets
   + William Blair                2028 Investment Banking Summer Analyst, Secondary Advisory
+  + WPP Media                    Media Operations, Intern
   + Xometry                      Corporate Development Intern
   + Xometry                      Marketing Analytics Intern
   + Xometry                      SEC Reporting & Technical Accounting Intern
   + Xometry                      Talent Operations Intern
-  + WPP Media                    Media Operations, Intern
-  + Synaptrix Labs               Internship Program
+  + Two Six Technologies         Security Operations Intern
   + SpaceX                       Spring 2027 Business Operations Internship/Co-op
   + SpaceX                       Summer 2027 Business Operations Internship/Co-op
-  + Tactile Medical              Accounting Intern
-  + Tactile Medical              Business Process Analyst Intern
-  + Tactile Medical              Data Analytics & Enablement Intern
-  + Tactile Medical              Finance Intern
+  + Uber Freight                 TM Operations Intern - Summer 2027
+  + Uber Freight                 TM Operations Intern - Summer 2027
+  + Two Roads Consulting         Management Consultant - Campus
   + Alice & Bob                  Business Development Intern (US) M/F
-  ... 6000/20235 boards, 443 postings, 323s
-  + Brighton Jones               Private Wealth Management Summer Internship (DC - June 2027 Start)
-  + Brighton Jones               Private Wealth Management Summer Internship (San Francisco - June 2027
-  + Brighton Jones               Private Wealth Management Summer Internship (Scottsdale - June 2027 St
-  + Brighton Jones               Private Wealth Management Summer Internship (Seattle - June 2027 Start
-  + Brighton Jones               Winter Tax Internship: January - March 2027 (Dallas)
-  + Brighton Jones               Winter Tax Internship: January - March 2027 (Seattle)
+  ... 6000/20235 boards, 451 postings, 356s
   + Commonwealth Fusion Systems  Intern - Business Strategy - Summer 2027
   + Clozd                        Part-Time Operations Analyst - Outreach & Scheduling (Student Role)
   + Complex                      Complex News Intern 2027- College Credit
@@ -461,6 +463,7 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + Complex                      Logistics & Fulfillment Intern 2027 - College Credit
   + Complex                      Production Management Intern 2027 - College Credit
   + Complex                      Social Media Analytics Intern 2027 - College Credit
+  + Complex                      Studio Operations (XR FOCUSED)  Intern 2027 - College Credit
   + Complex                      Studio Operations Intern 2027 - College Credit
   + Complex                      Talent Relations Intern 2027 - College Credit
   + Craftwater                   Watershed Analyst Intern
@@ -474,6 +477,8 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + Dynamic Catholic             Internship - Project Management
   + Ekimetrics                   6 months Internship in Strategy & Data Science | New York
   + Endpoint Clinical            Business Development Intern
+  + Empire State Realty Trust    Project Management Office Intern
+  + Energy and Environmental Eco 2027 Consulting Internship
   + EP Wealth Advisors           M&A Partnerships Intern
   + EP Wealth Advisors           Wealth Management Intern
   + EP Wealth Advisors           Wealth Management Intern
@@ -484,9 +489,8 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + EP Wealth Advisors           Wealth Management Intern
   + EP Wealth Advisors           Wealth Management Intern
   + EP Wealth Advisors           Wealth Management Intern
-  + Empire State Realty Trust    Project Management Office Intern
+  + Elk Valley Resources         May 2027 Finance and Accounting Co-op
   + Fanatee                      Internship Program 2027
-  + Energy and Environmental Eco 2027 Consulting Internship
   + Gopuff                       Operations Associate, Starbucks Barista, University Park, #602
   + Gopuff                       Operations Associate, University District, #13
   + Gopuff                       Operations Associate, University Hills, #478
@@ -508,13 +512,13 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + Lane Gorman Trubitt          Spring 2028 - Audit Internship
   + Lane Gorman Trubitt          Spring 2028 - Tax Internship
   + Match Group                  Technical Program Management Intern
-  + Mom's Meals                  Finance Intern
-  + Mom's Meals                  Regulatory, Compliance & Privacy Intern
-  + Mulhalls                     Roots Internship Program
   + Moore Colson                 Assurance Intern (Spring 2028)
   + Moore Colson                 Assurance Intern (Summer 2028)
   + Moore Colson                 Risk Advisory Summer 2028  Internship
   + Moore Colson                 Tax Intern (Spring 2028)
+  + Mulhalls                     Roots Internship Program
+  + Mom's Meals                  Finance Intern
+  + Mom's Meals                  Regulatory, Compliance & Privacy Intern
   + NAI Northern California      NAI NorCal - Commercial Real Estate -  DoD Skillbridge Internship
   + NAI Northern California      NAI NorCal - Commercial Real Estate - DoD Skillbridge Internship
   + NAI Northern California      NAI NorCal - Commercial Real Estate - DoD Skillbridge Internship
@@ -522,16 +526,13 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + Neighbor                     Local Growth Intern – Marketing Operations (Part-Time, Full-Time in Su
   + One Impression               Business Development & GTM Intern (Remote)
   + Palantir                     Finance Operator Intern
-  ... 7000/20235 boards, 517 postings, 393s
+  ... 7000/20235 boards, 521 postings, 445s
   + Pivotal                      Internship, Supply Chain Analyst (Summer 2027)
   + Protective                   2027 Sales Summer Internship Program
   + Service Wire                 Accounting Internship
   + Service Wire                 Cost Accounting Internship
   + Simbe Robotics               Data Analytics & Data Science Intern — Spring & Summer 2027
-  + SingerLewak                  Audit Intern - Japanese Bilingual
-  + SingerLewak                  Tax Intern
-  + SingerLewak                  Tax Intern
-  + SingerLewak                  Tax Intern
+  + SpawGlass                    Accounting Intern
   + Spruce Street Compliance     Winter 2026–2027 Campaign Finance and Operations Intern
   + Spruce Street Compliance     Winter 2026–2027 Campaign Finance and Operations Intern
   + Stand Together               KIP Spring 2027 - Analytics Intern - Illinois Policy Institute
@@ -545,6 +546,10 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + Stand Together               KIP Spring 2027 - Strategic Leadership Intern - Fair For All
   + Strada Education Foundation  Strada Education Foundation Internship: Impact Investments Intern
   + Strada Education Foundation  Strada Education Foundation Internship: Strategic Partnership & Corpor
+  + SingerLewak                  Audit Intern - Japanese Bilingual
+  + SingerLewak                  Tax Intern
+  + SingerLewak                  Tax Intern
+  + SingerLewak                  Tax Intern
   + Syntax Data                  Index Analyst Intern (Summer 2027)
   + Syntax Data                  Product Marketing Intern, Private Markets Data
   + Tevora                       Cybersecurity Internship Summer 2027 - Enterprise Risk Management
@@ -553,10 +558,15 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + Toyota Research Institute    Robotics Intern, Research Transfer and Operations
   + Wahed                        Join Our Internship Program
   + Xepelin                      Trainee/Intern Banking New Product
-  + SpawGlass                    Accounting Intern
   + Amplify                      Summer 2027: Finance Intern
   + Arcturus                     Executive and Operations Assistant Internship
-  ... 8000/20235 boards, 550 postings, 444s
+  + Brighton Jones               Private Wealth Management Summer Internship (DC - June 2027 Start)
+  + Brighton Jones               Private Wealth Management Summer Internship (San Francisco - June 2027
+  + Brighton Jones               Private Wealth Management Summer Internship (Scottsdale - June 2027 St
+  + Brighton Jones               Private Wealth Management Summer Internship (Seattle - June 2027 Start
+  + Brighton Jones               Winter Tax Internship: January - March 2027 (Dallas)
+  + Brighton Jones               Winter Tax Internship: January - March 2027 (Seattle)
+  ... 8000/20235 boards, 560 postings, 511s
   + Base Power Company           Accounting Intern
   + Base Power Company           Deployments Operations Intern
   + Base Power Company           Finance & Business Operations, MBA Intern
@@ -567,7 +577,7 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + Etched                       Lab Operations Intern
   + Etched                       People Operations Intern
   + Focused Energy               Working Student – Laser Lab & Cleanroom Operations (f/m/d)
-  ... 9000/20235 boards, 560 postings, 459s
+  ... 9000/20235 boards, 570 postings, 521s
   + GoLinks                      Operations & HR Intern
   + Ibotta                       Business Development Intern
   + Ibotta                       Accounting Intern
@@ -576,35 +586,34 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + Illumio                      Product Management Intern, Solution Economics
   + Julius AI                    AI Finance Researcher (MBA Student)
   + Julius AI                    Investment Banking - AI Research (MBA Intern)
-  + Juniper Square               Associate I, Fund Administration (Intern)
   + Kunin Technologies           Summer Intern - Commercial
   + Leavitt Group                Seasonal Operations Intern
   + LightTable AI                Operations Internship (MBA / Upperclassman)
   + NORY                         Program Development & Operations Intern (Boston)
-  ... 10000/20235 boards, 573 postings, 473s
+  ... 10000/20235 boards, 582 postings, 532s
   + Parspec                      Intern, Enterprise Growth & Strategic Accounts
   + Ramp                         Risk Strategy Intern
   + REGENT                       Commercial Business Development, Data Intern (Spring Co-Op/Summer)
   + REGENT                       Cybersecurity & IT Operations Intern (Summer)
   + REGENT                       Program Management Intern
   + REGENT                       Product Strategy Intern
-  + Reframe Systems              Business Operations Associate (January 2027 Co-op)
   + Relling                      Business Operations Intern
   + Remilia Corporation          Creative Operations Intern
+  + Reframe Systems              Business Operations Associate (January 2027 Co-op)
   + Rivian and Volkswagen Group  Technical Program Management Intern (Summer 2027)
   + Simular                      GTM Intern, Strategy & Operations
   + Simular                      GTM Intern, Growth Operations
   + Spherecast                   Business Development Intern
   + Starfish Space               Finance Intern
   + Steadily                     Future Graduate Internship Program
-  ... 11000/20235 boards, 588 postings, 486s
+  ... 11000/20235 boards, 597 postings, 542s
   + TELUS Digital                Product Analyst Intern (US) - Summer 2027
   + UHP                          Groundskeeper (Campus Operations)
   + The Voleon Group             Operations Associate (University Hire) 
   + WebFX                        Digital Marketing Strategy & Analytics Internship
   + Adventist Helath             Business Intelligence and Analytics Intern
   + Arista Networks              Data Analytics Intern
-  ... 12000/20235 boards, 594 postings, 577s
+  ... 12000/20235 boards, 603 postings, 617s
   + Avery Dennison               Operations Co-Op (Spring 2027 and Fall 2027)
   + Avery Dennison               Accounting Co-op ( part time) - Spring 2027
   + Avery Dennison               Operations Intern - Summer 2027
@@ -626,7 +635,7 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + Covista                      Student Finance Specialist
   + Covista                      Student Finance Analyst I
   + Dacha Prime LLC              San Francisco Based Start Up Private Equity Firm seeks Local Interns f
-  ... 13000/20235 boards, 615 postings, 757s
+  ... 13000/20235 boards, 624 postings, 774s
   + ELIXIR MULTINATIONAL         Strategy & Business Development Intern
   + Forest Hills Capital Managem Financial Analyst / Private Equity Internship (Spring 2017)
   + Fresh Digital Group          Strategy Intern
@@ -639,11 +648,10 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + iBlack                       Business Development Intern
   + Inbulks Corp                 Junior Front End Development Analyst/Intern - 4DS Corp
   + Indiana University Foundatio Summer 2027 Daniel C. Smith Philanthropy and Fundraising Internship Pr
-  + Intuitive                    Health Economics & Outcomes Research (HEOR) Intern
   + Iraq Afghanistan Veterans of Operations Intern
   + JB Kline Landscaping         Business Development Intern
   + Jean Martin, Inc.            Market Research and Business Development Intern
-  ... 14000/20235 boards, 631 postings, 936s
+  ... 14000/20235 boards, 639 postings, 931s
   + Jungle Communications        Marketing & Business Development Intern
   + Kronospan                    Commercial / Technical Internship
   + LLNL                         Procurement Analyst Undergraduate Intern - 2027
@@ -658,14 +666,10 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + Luxe Media, LLC              Research Analyst / Business strategist intern
   + Margie Korshak Inc.          Margie Korshak, Inc. Fashion, Hospitality & Lifestyle Winter/Spring 20
   + Mob Society                  Fashion Ecommerce Internship - Business Analysis & Process Operations
-  + NBCUniversal                 Coordinator, Internship Program Experience
-  + NBCUniversal                 Universal Studios Hollywood, Operations, Environmental Health & Safety
-  + NBCUniversal                 Universal Studios Hollywood, Global Brand and Commercial, Owned Channe
-  + NBCUniversal                 Universal Studios Hollywood, Finance & Strategy Internship – Summer 20
   + NGIN Workplace               Business Development Internship
   + NGIN Workplace               Entrepreneurship Intern
   + Office of the Nassau County  2020 Summer Internship Program
-  ... 15000/20235 boards, 652 postings, 1115s
+  ... 15000/20235 boards, 656 postings, 1085s
   + Pilot Company                Program Intern, Leadership Development
   + Pilot Company                Program Intern, Network Operations
   + Pilot Company                Program Intern, Enterprise Risk Management
@@ -687,7 +691,7 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + The Aparecio Foundation, NFP Intern/Volunteer: Finance
   + The Aparecio Foundation, NFP Research Analyst / Business strategist intern
   + The Aparecio Foundation, NFP Volunteer/Intern: Board Compliance Director
-  ... 16000/20235 boards, 673 postings, 1300s
+  ... 16000/20235 boards, 677 postings, 1238s
   + The Wonderful Company        Wonderful Scholar Summer Internship, Operations
   + The Wonderful Company        Wonderful Scholar Summer Internship, Finance
   + The Wonderful Company        Wonderful Scholar Summer Internship, Commercial Strategy
@@ -702,79 +706,45 @@ career-ops registry: 20235 boards {'greenhouse': 5791, 'lever': 1928, 'ashby': 3
   + Western Digital              Summer 2027 Intern - Financial Analyst - Undergraduate & MBA
   + Wilshire Advisors LLC        Internship: Investment Solutions (Summer 2027)
   + Winsupply                    Accounting Intern
+  + NBCUniversal                 Coordinator, Internship Program Experience
+  + NBCUniversal                 Universal Studios Hollywood, Operations, Environmental Health & Safety
+  + NBCUniversal                 Universal Studios Hollywood, Global Brand and Commercial, Owned Channe
+  + NBCUniversal                 Universal Studios Hollywood, Finance & Strategy Internship – Summer 20
+  + Advocate Health              Financial Analyst Student Intern - Dean's Office - Wake Forest Univers
+  + Abercrombie & Fitch Co.      2026-2027 Leadership Development Program - Full Time and Summer Intern
   + AbbVie                       2027 Technical Operations Intern - Drug Product Pilot Plant
   + AbbVie                       2027 Health Economics and Outcomes Research (HEOR) Intern (PhD)
   + AbbVie                       2027 Audit & Inspection Intern
-  + Abercrombie & Fitch Co.      2026-2027 Leadership Development Program - Full Time and Summer Intern
-  + Advocate Health              Financial Analyst Student Intern - Dean's Office - Wake Forest Univers
+  + American Electric Power      Finance & Structuring Intern- Summer 2027
   + 3M                           Internship - 2027 Undergraduate Finance Intern
   + 3M                           Internship - 2027 Undergraduate Logistics Analyst Intern
   + 3M                           Internship - 2027 Undergraduate Global Strategic Procurement Intern
   + 3M                           Internship - 2027 Undergraduate Business Analytics Intern – Consumer B
   + 3M                           Internship – 2027 Undergraduate Sales Enablement, Operations & Analyti
   + 3M                           Internship – 2027 Undergraduate Sales Enablement, Analytics & Operatio
-  + ACCIONA                      O&M Regulatory Compliance Internship
+  + Amadeus                      Internship - Marketing strategy
+  + Amadeus                      Internship - Business strategy
+  + Amadeus                      Internship - Project management
+  + Amadeus                      Internship - Product Definition Analyst
+  + Ames Construction            Accounting Intern
   + Allied Solutions             Underwriting Intern
   + Allied Solutions             Product Management Intern - Risk Management
   + Allied Solutions             Strategic Sourcing & Enterprise Contracts Intern
-  + The Aerospace Corporation    2027 Business Operations Intern
-  + The Aerospace Corporation    2027 Defensive Cyber Operations Undergrad Intern
-  + The Aerospace Corporation    2027 Risk and Reliability Graduate Intern
-  + The Aerospace Corporation    2027 Defensive Cyber Operations Grad Intern
-  + AB InBev                     Finance Intern
-  + AB InBev                     Legal and Compliance Intern
-  + Air Products                 Summer Intern - Accounting (Internal Audit) FY27
-  + Air Products                 Spring Intern-Accounting (Internal Audit) - FY 2027
-  + Air Products                 Summer Intern- IT & Cyber Audit (2027)
-  + Ames Construction            Accounting Intern
-  + Allegion                     Summer Intern - Global Supply Strategy
-  + Allegion                     2027 Summer Intern - Multi-Family Sales & Business Development
-  + Ameren                       Strategic Sourcing Intern-1
-  + Auto-Owners Insurance Group  Personal Lines Underwriting Internship - Summer 2027
-  + Auto-Owners Insurance Group  Commercial Lines Underwriting Internship - Summer 2027
-  + Auto-Owners Insurance Group  Home Office Underwriting/Audit Internship - Summer 2027
-  + Auto-Owners Insurance Group  Underwriting Internship - Summer 2027
-  + Auto-Owners Insurance Group  Personal Lines Underwriting Internship - Summer 2027
-  + Auto-Owners Insurance Group  Underwriting Internship - Summer 2027
-  + Auto-Owners Insurance Group  Commercial Lines Underwriting Internship - Summer 2027
-  + Auto-Owners Insurance Group  Underwriting Internship - Summer 2027
-  + Auto-Owners Insurance Group  Underwriting Internship - Summer 2027
-  + Auto-Owners Insurance Group  Business/Quality Analyst Internship - Summer 2027
-  + Arch Capital Group Ltd.      Data and Analytics Intern
-  + Arkansas Blue Cross and Blue Health Economics Intern
-  + Arkansas Blue Cross and Blue Strategic Account Intern
-  + Arkansas Blue Cross and Blue Well-Being and Engagement Strategy Intern
-  ... 17000/20235 boards, 729 postings, 2067s
-  + Baker Hughes                 Intern – Finance – 2027
-  + Baker Hughes                 Intern – Project Management Specialist – 2027
-  + Baker Hughes                 Intern – Product Analyst – 2027 (M/F/D)
-  + Axalta                       2027 Business Intern Talent Pool (Finance, Marketing, Accounting, HR)
-  + Bain Capital                 2028 Credit Summer Analyst
-  + Bain Capital                 2028 Special Situations Summer Analyst
-  + Bain Capital                 2028 Summer Analyst, Path into Private Equity
-  + Bain Capital                 2028 Real Estate Summer Analyst
+  ... 17000/20235 boards, 715 postings, 1948s
+  + Barnard College              Senior Director of Student Financial Services
+  + Barnard College              Student Financial Services Specialist
+  + BDR Thermea Group            HR Intern - Talent & Leadership Development
   + Bose Corporation             Supply Chain & Data Analytics - Analyst Co-op
-  + Berklee                      Assistant Director, Student Aid Operations
-  + Berklee                      Workday Student Analyst
-  + BlackRock                    2027 Quantitative Masters Internship Program - Sales & Relationship Ma
-  + Bloom Energy                 Service Operations Intern
-  + Bloom Energy                 Sales Operations Intern
-  + Bloom Energy                 Program Management Intern
-  + Bloom Energy                 Commercial Business Intelligence Intern
-  + BorgWarner                   Program Management Intern
-  + BorgWarner                   Technical Business Development Intern (Year-Round)
-  + BorgWarner                   Accounting Intern (January 2027 Start Date)
-  time budget (2400s) reached: skipped 3023 boards not started yet
-  ... 18000/20235 boards, 748 postings, 2405s
-  ... 19000/20235 boards, 748 postings, 2405s
-  ... 20000/20235 boards, 748 postings, 2405s
-  + Bristol Myers Squibb         Technology Rotational Development Program Intern-Summer 2027
-  + Broward College              Adjunct Faculty, Economics (Pooled Position - Central Campus)
-  + Broward College              Adjunct Faculty, Finance (Pooled Position, South Campus)
-  + Burlington Stores            Security Operations Intern - Summer 2027
-  + Burlington Stores            Merchandise Planning Analyst Intern - Summer 2027
-  + Burlington Stores            Business Analyst Intern - Store Operations —Summer 2027
-  + Burlington Stores            Financial Planning Analyst Intern - Store Operations —Summer 2027
-  kept 1549 postings from the previous sweep for boards not read this time
-registry sweep: 2304 postings from 20235 boards in 2645s; failed boards {'greenhouse': 343, 'lever': 24, 'ashby': 34, 'workday': 3323}
-errors by host/status: {'myworkdayjobs 429': 1310, 'boards-api.greenhouse.io 429': 309, 'boards-api.greenhouse.io 404': 45, 'api.ashbyhq.com 404': 34, 'api.lever.co 404': 24}
+  + Bracco Group                 Marketing & Strategy Intern
+  + BWE                          Summer 2027 Internship - Agency Analytics - Birmingham
+  + Capital One                  Investment Banking Summer Internship Analyst - KippsDeSanto - Summer 2
+  + Capital One                  Investment Banking Summer Internship Analyst - Capital Markets, Deriva
+  + Capital One                  Investment Banking Summer Internship Analyst - Capital Markets, Financ
+  + Capital One                  Investment Banking Summer Internship Analyst - TripleTree - Summer 202
+  time budget (2400s) reached: skipped 2950 boards not started yet
+  ... 18000/20235 boards, 725 postings, 2402s
+  ... 19000/20235 boards, 725 postings, 2402s
+  ... 20000/20235 boards, 725 postings, 2402s
+  kept 1578 postings from the previous sweep for boards not read this time
+registry sweep: 2303 postings from 20235 boards in 2621s; failed boards {'greenhouse': 339, 'lever': 24, 'ashby': 39, 'workday': 3346}
+errors by host/status: {'myworkdayjobs 429': 1525, 'boards-api.greenhouse.io 429': 305, 'boards-api.greenhouse.io 404': 45, 'api.ashbyhq.com 404': 39, 'api.lever.co 404': 24}
