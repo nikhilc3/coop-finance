@@ -1,60 +1,45 @@
 # New postings — 2026-12-19
 
-50 new of 3203 tracked. Rank A = summer/fall 2027 stated, B = co-op with term unstated, C = intern with no term stated.
+36 new of 3219 tracked. Rank A = summer/fall 2027 stated, B = co-op with term unstated, C = intern with no term stated.
 
 | Rank | Term | Company | Role | Location | Posted | Link |
 |---|---|---|---|---|---|---|
-| C | unspecified | JPMorgan Chase | Private Client Banker - University and Johnson - Pembroke Pines, FL | Pembroke Pines, FL, United States | 2026-12-17 | [apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815637) |
-| C | unspecified | JPMorgan Chase | Private Client Banker - I 35 and University Branch - Round Rock, TX | Round Rock, TX, United States | 2026-12-16 | [apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817256) |
-| A | summer | TJX | Distribution Loss Prevention Internship (Summer 2027) - Woburn, MA | Woburn, Massachusetts, 01801 | 2026-12-18 | [apply](https://jobs.tjx.com/global/en/job/REQ183145/distribution-loss-prevention-internship-summer-2027-woburn-ma) |
-| A | summer | TJX | Distribution Loss Prevention Internship (Summer 2027) - Tucson, AZ | Tucson, Arizona, 85756 | 2026-12-18 | [apply](https://jobs.tjx.com/global/en/job/REQ183156/distribution-loss-prevention-internship-summer-2027-tucson-az) |
-| A | summer | TJX | Distribution Loss Prevention Internship (Summer 2027) - Jefferson, GA | Jefferson, Georgia, 30549 | 2026-12-18 | [apply](https://jobs.tjx.com/global/en/job/REQ183153/distribution-loss-prevention-internship-summer-2027-jefferson-ga) |
-| A | summer | TJX | Loss Prevention Internship (Summer 2027) - Houston, TX | Houston, Texas, 77056 | 2026-12-18 | [apply](https://jobs.tjx.com/global/en/job/REQ183133/loss-prevention-internship-summer-2027-houston-tx) |
-| A | summer | TJX | Loss Prevention Internship (Summer 2027) - Sunrise, FL | Sunrise, Florida, 33323 | 2026-12-18 | [apply](https://jobs.tjx.com/global/en/job/REQ183118/loss-prevention-internship-summer-2027-sunrise-fl) |
-| A | summer | TJX | Loss Prevention Internship (Summer 2027) - Newton/Cambridge, MA | Newton, Massachusetts, 02464 | 2026-12-18 | [apply](https://jobs.tjx.com/global/en/job/REQ183138/loss-prevention-internship-summer-2027-newton-cambridge-ma) |
-| A | summer | TJX | Loss Prevention Internship (Summer 2027) - Paramus, NJ | Paramus, New Jersey, 07652 | 2026-12-18 | [apply](https://jobs.tjx.com/global/en/job/REQ183137/loss-prevention-internship-summer-2027-paramus-nj) |
-| A | summer | TJX | Loss Prevention Internship (Summer 2027) - Kennesaw, GA | Kennesaw, Georgia, 30144 | 2026-12-18 | [apply](https://jobs.tjx.com/global/en/job/REQ183123/loss-prevention-internship-summer-2027-kennesaw-ga) |
-| A | summer | TJX | Loss Prevention Internship (Summer 2027) - Seattle, WA | Seattle, Washington, 98126 | 2026-12-18 | [apply](https://jobs.tjx.com/global/en/job/REQ183135/loss-prevention-internship-summer-2027-seattle-wa) |
-| A | summer | TJX | Loss Prevention Internship (Summer 2027) - Chicago, IL | Chicago, Illinois, 60618 | 2026-12-18 | [apply](https://jobs.tjx.com/global/en/job/REQ183124/loss-prevention-internship-summer-2027-chicago-il) |
-| A | summer | TJX | Supply Chain Loss Prevention Internship (Summer 2027) - Worcester, MA | Worcester, Massachusetts, 01603 | 2026-12-18 | [apply](https://jobs.tjx.com/global/en/job/REQ183140/supply-chain-loss-prevention-internship-summer-2027-worcester-ma) |
-| A | summer | TJX | Distribution Loss Prevention Internship (Summer 2027) - Las Vegas, NV | North Las Vegas, Nevada, 89081 | 2026-12-18 | [apply](https://jobs.tjx.com/global/en/job/REQ183151/distribution-loss-prevention-internship-summer-2027-las-vegas-nv) |
-| A | summer | TJX | Loss Prevention Internship (Summer 2027) - Irving/Fort Worth, TX | Fort Worth, Texas, 76109 | 2026-12-18 | [apply](https://jobs.tjx.com/global/en/job/REQ183132/loss-prevention-internship-summer-2027-irving-fort-worth-tx) |
-| A | summer | TJX | Loss Prevention Internship (Summer 2027) - Los Angeles/Pasadena, CA | Los Angeles, California, 90064 | 2026-12-18 | [apply](https://jobs.tjx.com/global/en/job/REQ183134/loss-prevention-internship-summer-2027-los-angeles-pasadena-ca) |
-| A | summer | TJX | Loss Prevention Internship (Summer 2027) - Peachtree City, GA | Peachtree City, Georgia, 30269 | 2026-12-18 | [apply](https://jobs.tjx.com/global/en/job/REQ183131/loss-prevention-internship-summer-2027-peachtree-city-ga) |
-| A | summer | PJT Partners | 2028 Summer Analyst Intern | New York, NY, USA | 2026-12-17 | [apply](https://simplify.jobs/jobs/click/f86a5496-8fc0-48b1-bf6b-e8613caaeeca) |
-| A | summer | PJT Partners | Summer Analyst Intern | New York, NY, USA | 2026-12-17 | [apply](https://simplify.jobs/jobs/click/5eb766d4-0a25-4f60-9d94-686727f37bd4) |
-| A | summer | PJT Partners | Private Capital Solutions Analyst Intern | New York, NY, USA | 2026-12-17 | [apply](https://simplify.jobs/jobs/click/82706bd6-ae60-42d2-8341-2695265a8e5f) |
-| A | summer | Stripe | Finance & Strategy Intern | San Francisco, CA, USA; New York, NY, USA | 2026-12-17 | [apply](https://simplify.jobs/jobs/click/06c51ca7-0b90-4237-9793-4345d1205333) |
-| C | unspecified | Obra Capital | Operations Analyst Intern | New York, NY, USA | 2026-12-17 | [apply](https://simplify.jobs/jobs/click/ebf6020b-33c3-4b75-abfb-5b38f7da8e30) |
-| A | summer | Piper Sandler | Investment Banking Summer Associate Intern | San Francisco, CA, USA; Chicago, IL, USA; New York, NY, USA | 2026-12-18 | [apply](https://simplify.jobs/jobs/click/b4ec6874-c209-4073-bf3a-dc70d08b698e) |
-| A | summer | BellAveGo | 2028 Investment Banking Summer Analyst - Sports & Entertainment | New York, NY, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4504322656) |
-| A | summer | State Street Investment Management | State Street Investment Management - Index Strategy Analyst - 2027 Summer Internship | Boston, MA, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4503350436) |
-| C | unspecified | Niterra North America, Inc. | Venture Capital Analyst Intern | Irvine, CA, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4503352192) |
-| C | unspecified | PT Indorama Petrochemical | Financial Analyst Intern 2027 | Hilton Head Island, South Carolina Area | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4504308552) |
-| C | unspecified | Palantir Technologies | Finance Operator Intern | New York, NY, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4485164887) |
-| A | summer | Hudson Pacific Properties | 2027 NextGen Summer Internship - Investments | Los Angeles, CA, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4503317354) |
-| C | unspecified | Valley Bank | Intern - Financial Analysis - Structured Products | Paramus, NJ, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504179089) |
-| A | fall | Tanimura & Antle | Finance Intern | Salinas, CA, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504156471) |
-| C | unspecified | Meditology Services | ITRM Intern | Atlanta, GA, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4503328757) |
-| A | summer | Goldman Sachs | 2027 | Americas | Returnship Program | New York City Area | Internal Audit, Technology Audit | Seasonal Intern | New York, NY, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4503307514) |
-| A | summer | Goldman Sachs | 2027 | Americas | Returnship Program | Dallas | Internal Audit, Technology Audit | Seasonal Intern | Dallas, TX, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4503318137) |
-| C | unspecified | Valley Bank | Intern - Internal Audit | Morristown, NJ, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504181044) |
-| A | summer | Landmark Credit Union | Intern, Consumer Lending
-Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503773522) |
-| C | unspecified | Goldman Sachs | 2027 | Americas | Returnship Program | Dallas | Asset & Wealth Management | Seasonal Intern | Dallas, TX, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4503315212) |
-| C | unspecified | Energy Transfer | Intern - Power Opt | Houston, TX, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504172985) |
-| A | summer | Schonfeld | 2027 Equity Middle Office Operations Intern | Greenwich, CT, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503793173) |
-| C | unspecified | The Church of Jesus Christ of Latter-day Saints | Business and Data Analyst (Full time, Paid Intern) - Special Projects Department | Salt Lake City, UT, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4504313583) |
-| A | summer | CGI | Business Analyst Intern – Summer Internship Program | Henderson, NV, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4504307781) |
-| A | summer | CGI | Technical Analyst Intern -- Summer Internship Program | Phoenix, AZ, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4504320199) |
-| C | unspecified | Bastion Technologies, Inc. | Business Innovation Intern (Part Time) | Huntsville, AL, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4502919212) |
-| C | unspecified | Corsair | AI Solution Sales and Strategy Analyst Intern | Milpitas, CA, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4502085865) |
-| C | unspecified | Cincinnati Children's Office of Academic Affairs and Career Development | Patient Services Finance Student II | Cincinnati, OH, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4504309171) |
-| C | unspecified | Valley Bank | Intern - Commercial Banking - Alabama | Birmingham, AL, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504160815) |
-| A | summer | Hudson Pacific Properties | 2027 NextGen Summer Internship - Leasing Analysis | Los Angeles, CA, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4503313501) |
-| A | summer | CIBC US | 2028 Investment Banking Summer Analyst - Energy & Infrastructure (Houston) | Houston, TX, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4503976800) |
-| A | summer | Target | Inventory Analyst Intern - Minneapolis, MN (Starting Summer, 2027) | Minneapolis, MN, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503433247) |
-| A | summer | Omterra | Finance/Accounting Intern - Summer 2027 | Orlando, FL, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4502455484) |
+| C | unspecified | State Street | Index Strategy Intern | Boston, MA, USA | 2026-12-19 | [apply](https://simplify.jobs/jobs/click/6e93a229-91cb-410d-b6ba-132cd0596d86) |
+| A | summer | Wall Street Oasis | Private Equity Intern | USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4502587547) |
+| C | unspecified | Hollister Incorporated | Global Operations FP&A Intern (2027) | Libertyville, IL, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4504301301) |
+| A | summer | Driven Brands Inc. | FP&A Summer Intern | Charlotte, NC, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4504188787) |
+| C | unspecified | Mercedes-Benz Vans USA | Finance Intern - Plant Controlling | Charleston, SC, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4503328655) |
+| C | unspecified | Mass. Electric Construction Co. | Mass Electric Industrial - Finance Analyst Intern | McHenry, IL, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4463196732) |
+| A | fall | Energy Transfer | Intern - Finance / Houston | Houston, TX, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504181622) |
+| A | summer | SAIC | Business Management Summer Intern | Virginia, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503722875) |
+| C | unspecified | Plante Moran | 2028 Audit or Tax Intern | Cleveland, OH, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4479636457) |
+| C | unspecified | DaVita Kidney Care | SOX Intern (Non-Exempt) | Auburn, WA, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503239433) |
+| A | summer | Federal Reserve Board | Summer 2027 Graduate Intern, Front Office - Monetary Affairs | Washington, DC, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503216506) |
+| A | summer | State Street | State Street Product Team - Data Intelligence - Summer Internship 2027 | Boston, MA, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4503748577) |
+| C | unspecified | GM Financial | Intern - Economic Analysis | Fort Worth, TX, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4467141087) |
+| A | summer | Highland Ventures | Rotational Internship - Summer 2027 | Brentwood, TN, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503787126) |
+| C | unspecified | CloudHQ, LLC | Development Intern (Mixed-Use Development) | Washington, DC, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4493434865) |
+| A | summer | Talentrift | Business Analyst Intern | New York, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4502598059) |
+| A | summer | HUB International | AI Product Analyst Intern | Chicago, IL, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4502563729) |
+| A | summer | Anduril Industries | 2027 Division Operations Intern | Costa Mesa, CA, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503253499) |
+| A | summer | Samsung Research America (SRA) | 2027 Summer Intern, Tech Incubation & Acceleration | Mountain View, CA, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4502318179) |
+| A | summer | Vulcan Elements | MBA Intern | Durham, NC, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4502186543) |
+| C | unspecified | Xtalks | Tax Intern | Portsmouth, NH, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4504340263) |
+| C | unspecified | Valley Bank | Intern - Accounting | Morristown, NJ, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504164636) |
+| C | unspecified | Corsair | Accounting Automation & AI Intern | Milpitas, CA, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4502096575) |
+| C | unspecified | IBM | IBM Quantum Sales Intern 2027 | Yorktown Heights, NY, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4468147693) |
+| A | summer | Faropoint | Fund Finance Internship - Summer 2027 | Hoboken, New Jersey | 2026-12-18 | [apply](https://job-boards.greenhouse.io/faropoint/jobs/5327216007) |
+| A | summer | M Booth | Summer 2027 Intern, Strategic Partnerships | New York, NY | 2026-12-18 | [apply](https://job-boards.greenhouse.io/mbooth/jobs/8987775002) |
+| A | summer | Revolution Medicines | Intern, R&D Information Operations, Research Informatics | Redwood City, California, United States | 2026-12-18 | [apply](https://www.revmed.com/careers-list/?gh_jid=8238215003) |
+| A | spring | Success Academy Charter Schools | Intern, Athletics Operations | Success Academy Charter Schools | 2026-12-18 | [apply](https://job-boards.greenhouse.io/successacademycharterschool/jobs/5515180008) |
+| C | unspecified | Unanet | AI Data Strategy Intern | Remote | 2026-12-18 | [apply](https://job-boards.greenhouse.io/unanet/jobs/8234884003) |
+| A | summer | Unanet | Marketing Operations Intern | Remote | 2026-12-18 | [apply](https://job-boards.greenhouse.io/unanet/jobs/8236321003) |
+| A | summer | Crusoe | Procurement / Strategic Sourcing Intern, Summer 2027 | Denver, CO - US | 2026-12-18 | [apply](https://jobs.ashbyhq.com/Crusoe/e8033569-9faa-4432-9668-6d8e11d6b23e) |
+| A | summer | Hudson Pacific Properties | 2027 NextGen Summer Internship - Property Management and Operations | Seattle, WA | 2026-12-18 | [apply](https://jobs.ashbyhq.com/hudson-pacific-properties/fa880d7a-66d7-4fc2-afd6-a1e0a8d3c81d) |
+| A | summer | Hudson Pacific Properties | 2027 NextGen Summer Internship - Tax | Los Angeles CA | 2026-12-18 | [apply](https://jobs.ashbyhq.com/hudson-pacific-properties/8fb679ab-ff07-4260-828f-8ffdcdbfb39f) |
+| A | summer | Sunset Studios | 2027 NextGen Summer Internship - Studio Finance | Hollywood CA | 2026-12-18 | [apply](https://jobs.ashbyhq.com/sunset-studios/a252003c-1c56-4fc6-98e6-4cc453f4b74a) |
+| C | unspecified | A.N. Publishing | Business and Finance Journalist (Intern) | New York, NY, United States | 2026-12-19 | [apply](https://jobs.smartrecruiters.com/anpublishing1/744000167977479) |
+| C | unspecified | University of Notre Dame | Undergraduate & Operations Coordinator | Notre Dame, IN, United States | 2026-12-18 | [apply](https://jobs.smartrecruiters.com/universityofnotredame/3743990017543586) |
 
 ## All tracked
 
@@ -79,7 +64,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Addepar | Product Analyst Intern | New York, NY, USA | 2026-11-13 | [apply](https://simplify.jobs/jobs/click/da18a6f1-1675-4ee9-addf-e819685c6b7e) |
 | A | fall | Adobe | Digital Strategy Analyst Intern | New York, NY, USA | 2026-09-10 | [apply](https://simplify.jobs/jobs/click/9ab22c6e-8c4f-437e-b76b-322660ee2d82) |
 | A | fall | Adobe | Sales Velocity Analyst Intern | New York, NY, USA | 2026-09-14 | [apply](https://simplify.jobs/jobs/click/8d9c8a64-8d4f-4d77-a8e2-57761e5f7446) |
-| A | summer | Advantage Capital | Investment Summer Analyst (Summer 2027 Start Date- NYC) | New York, NY, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4494690341) |
+| A | fall | Advantage Capital | Investment Summer Analyst (Summer 2027 Start Date- NYC) | New York, NY, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4494690341) |
 | A | summer | Aflac | Global Investments Credit Research Intern | New York, NY, USA | 2026-11-16 | [apply](https://simplify.jobs/jobs/click/d19f8022-a496-484d-89d9-c00cc49770d3) |
 | A | summer | Aflac | Global Investments – Business & Analytics Intern | New York, NY, USA | 2026-10-23 | [apply](https://simplify.jobs/jobs/click/ffe5badf-2551-41db-ad1f-03434997176d) |
 | A | summer | Aflac | Global Investments – Information Technology Intern | New York, NY, USA | 2026-10-23 | [apply](https://simplify.jobs/jobs/click/3ba7028f-8e05-4b29-ac9d-f7b5ac90e548) |
@@ -87,9 +72,9 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | spring | Air Products | Spring Intern-Accounting (Internal Audit) - FY 2027 | Allentown, Pennsylvania | Posted 30+ Days Ago | [apply](https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Allentown-Pennsylvania/Spring-Intern-Accounting--Internal-Audit----FY-2027_JR-2026-21957) |
 | A | summer | Air Products | Summer Intern - Accounting (Internal Audit) FY27 | Allentown, Pennsylvania | Posted 30+ Days Ago | [apply](https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Allentown-Pennsylvania/Summer-Intern---Accounting--Internal-Audit--FY27_JR-2026-21958) |
 | A | summer | Air Products | Summer Intern- IT & Cyber Audit (2027) | Allentown, Pennsylvania | Posted 30+ Days Ago | [apply](https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Allentown-Pennsylvania/Summer-Intern--IT---Cyber-Audit--2027-_JR-2026-21954) |
-| A | summer | Airbnb | Legal Intern, Tax | United States | 2026-12-09 | [apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
+| A | summer | Airbnb | Legal Intern, Tax | United States | 2026-12-18 | [apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
 | A | summer | Akuna Capital | Quantitative Development & Strategy Intern, Summer 2027 | Chicago, IL | 2026-12-11 | [apply](https://www.akunacapital.com/careers/job/8021481/?gh_jid=8021481) |
-| A | summer | Allegion | 2027 Summer Intern - Multi-Family Sales & Business Development | 2 Locations | Posted 9 Days Ago | [apply](https://allegion.wd5.myworkdayjobs.com/careers/job/Wilmington-DE/Summer-Intern---Multi-Family-Business-Development_JR37713-1) |
+| A | summer | Allegion | 2027 Summer Intern - Multi-Family Sales & Business Development | 2 Locations | Posted 19 Days Ago | [apply](https://allegion.wd5.myworkdayjobs.com/careers/job/Wilmington-DE/Summer-Intern---Multi-Family-Business-Development_JR37713-1) |
 | A | summer | Allegion | Summer Intern - Global Supply Strategy | Carmel, IN | Posted 30+ Days Ago | [apply](https://allegion.wd5.myworkdayjobs.com/careers/job/Carmel-IN/Summer-Intern---Global-Supply-Strategy_JR37424-1) |
 | A | summer | Allied Solutions | Product Management Intern - Risk Management | St. Paul, MN | Posted 30+ Days Ago | [apply](https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/St-Paul-MN/Product-Management-Intern---Risk-Management_R-011083) |
 | A | summer | Allied Solutions | Underwriting Intern | Carmel, IN | Posted 30+ Days Ago | [apply](https://alliedsolutions.wd501.myworkdayjobs.com/Allied_External/job/Carmel-IN/Underwriting-Intern_R-011092) |
@@ -121,22 +106,22 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Amgen | Graduate Intern – R&D Execution, Operations & Strategy (R&D EOS) (Summer 2027) | United States - Remote | Posted 30+ Days Ago | [apply](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Graduate-Intern---R-D-Execution--Operations---Strategy--R-D-EOS---Summer-2027-_R-259574) |
 | A | summer | Amgen | Undergrad Intern - Operations - New Albany, OH (Summer 2027) | US - Ohio - New Albany | Posted 5 Days Ago | [apply](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---Ohio---New-Albany/Undergrad-Intern---Operations---New-Albany--OH--Summer-2027-_R-254609) |
 | A | summer | Amgen | Undergrad Intern - Operations – Cambridge, MA (Summer 2027) | US - Massachusetts - Cambridge | Posted 6 Days Ago | [apply](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---Massachusetts---Cambridge/Undergrad-Intern---Operations---Cambridge--MA--Summer-2027-_R-254515) |
-| A | summer | Analog Devices | Corporate Development Intern (M&A) | Wilmington, MA, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4501626518) |
 | A | summer | Analysis Group | Summer Analyst Intern | Boston, MA, USA; Los Angeles, CA, USA; New York, NY, USA | 2026-11-17 | [apply](https://simplify.jobs/jobs/click/0ecf7446-f5c3-436c-bacd-2c7cc46a8990) |
 | A | summer | Anduril | Deployment Operations Intern | Quincy, MA, USA | 2026-11-16 | [apply](https://simplify.jobs/jobs/click/affc1820-3264-4ebd-b0a8-f78e5df54a75) |
 | A | summer | Anduril | Supply Chain Intern | Santa Ana, CA, USA; Ashville, OH, USA; Waltham, MA, USA | 2026-10-02 | [apply](https://simplify.jobs/jobs/click/35e0874d-7d9f-4e4f-9362-bb464d571e4d) |
+| A | summer | Anduril Industries | 2027 Business Operations Intern - Connected Warfare | Washington, DC, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503246898) |
 | A | summer | Anduril Industries | 2027 Business Operations Intern - Connected Warfare | Costa Mesa, California, United States; Seattle, Washington,  | 2026-12-11 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5271826007?gh_jid=5271826007) |
 | A | summer | Anduril Industries | 2027 Deployment Operations Intern | Quincy, Massachusetts, United States | 2026-12-11 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5296825007?gh_jid=5296825007) |
-| A | summer | Anduril Industries | 2027 Division Operations Intern | Costa Mesa, California, United States | 2026-12-11 | [apply](https://boards.greenhouse.io/andurilindustries/jobs/5312278007?gh_jid=5312278007) |
+| A | summer | Anduril Industries | 2027 Division Operations Intern | Costa Mesa, CA, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503253499) |
 | A | spring | Ankura | University Associate, Disputes & Economics - Intellectual Property (Ann Arbor - Jan 2027) | Ann Arbor, MI | Posted 8 Days Ago | [apply](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Ann-Arbor-MI/University-Associate--Disputes---Economics---Intellectual-Property--Ann-Arbor---Jan-2027-_R105201) |
-| A | summer | Apex Tool Group, LLC | Financial Analyst Intern - North American Hand Tools FP&A | Huntersville, NC, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503785880) |
-| A | summer | Applied Materials | Summer 2027 Data Analyst Intern- Bachelor's (Santa Clara, CA) | Santa Clara,CA | Posted 22 Days Ago | [apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652) |
+| A | summer | Applied Materials | Summer 2027 Data Analyst Intern- Bachelor's (Santa Clara, CA) | Santa Clara,CA | Posted 30 Days Ago | [apply](https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652) |
 | A | summer | Applied Materials | Summer 2027 Materials Project Management Intern- Bachelor's (Austin, TX) | 2 Locations | Posted 30+ Days Ago | [apply](https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/Summer-2027-Materials-Project-Management-Intern--Bachelor-s--Austin--TX-_R2627302) |
 | A | summer | Applied Materials | Summer 2027 Revenue Operations Intern- Bachelor's (Chandler, AZ) | Chandler,AZ | Posted 30+ Days Ago | [apply](https://amat.wd1.myworkdayjobs.com/External/job/ChandlerAZ/Summer-2027-Revenue-Operations-Intern--Bachelor-s--Chandler--AZ-_R2627539) |
 | A | spring | Aquatech | Commercial & Financial Analyst Intern - Spring 2027 | Canonsburg, PA, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503282898) |
 | A | summer | Aquatech | Commercial & Financial Analyst Intern - Summer 2027 | Canonsburg, PA, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503401056) |
 | A | spring | Ardian | Corporate Finance Intern - January 2027 | NYC | New York | Posted 3 Days Ago | [apply](https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Corporate-Finance-Intern_JR1002367) |
 | A | summer | Arkansas Children’s | Supply Chain Operations Intern- Summer 2027 |  |  | [apply](https://archildrens.wd1.myworkdayjobs.com/External_Career_Site/job/Little-Rock/Supply-Chain-Operations-Intern--Summer-2027_R0024792) |
+| A | spring | Armanino | Winter 2027 - Tax Intern (Duluth) | Duluth, GA, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4502077715) |
 | A | summer | Associated Bank | 2027 Corporate Intern - Risk (BSA/AML) | Milwaukee 111 Kilbourn | Posted 4 Days Ago | [apply](https://associatedbank.wd1.myworkdayjobs.com/external_careers/job/Milwaukee-111-Kilbourn/XMLNAME-2027-Corporate-Intern---Risk--BSA-AML-_JR106574) |
 | A | summer | Assurant | Global Finance Intern | Miami, FL, USA; New York, NY, USA; Atlanta, GA, USA | 2026-09-22 | [apply](https://simplify.jobs/jobs/click/cd95ddfc-79e2-408a-8612-922004efb8e3) |
 | A | summer | Assurant | Summer 2027 Intern: Data Support Analyst | Illinois Virtual | Posted 30+ Days Ago | [apply](https://assurant.wd1.myworkdayjobs.com/Assurant_Careers/job/Illinois-Virtual/Summer-2027-Intern--Data-Support-Analyst_R-115717) |
@@ -166,17 +151,12 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Avis Budget Group | Americas FP&A Intern Summer 2027 | 379 Interpace Pkwy, Parsippany, 07054 | Posted 27 Days Ago | [apply](https://avisbudget.wd1.myworkdayjobs.com/ABG_Careers/job/379-Interpace-Pkwy-Parsippany-07054/Americas-Financial-Planning---Analysis-Summer-2027-Intern_R0190457) |
 | A | fall | Aviva | Underwriting Intern | New York, NY, USA | 2026-12-04 | [apply](https://simplify.jobs/jobs/click/d4e9087f-40de-4dca-8872-17a61cd456fe) |
 | A | summer | Aviva | Underwriting Intern - Summer 2027 | US - New York | Posted 11 Days Ago | [apply](https://aviva.wd1.myworkdayjobs.com/External/job/US---New-York/Underwriting-Intern---Summer-2027_R-176220) |
-| A | summer | Axos Financial | Commercial Banking Intern - Digital Product | HQ - San Diego, CA | Posted 30+ Days Ago | [apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Commercial-Banking-Intern---Digital-Product_JR5646) |
+| A | summer | Axos Financial | Audit Analyst Intern | HQ - San Diego, CA | Posted 30+ Days Ago | [apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Audit-Analyst-Intern_JR5569) |
 | A | summer | B.F. Saul Company | Investment Intern (Summer 2027) | Bethesda, Maryland | 2026-12-15 | [apply](https://jobs.lever.co/bfsaul/4b833ebc-24a2-4366-b8af-7fda425414ac) |
-| A | summer | BDO USA | Tax Intern, Business Incentives Group - Summer 2027 (Boston) | Boston, MA, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4501646629) |
 | A | summer | BJ’s Wholesale Club | Summer Intern - Club Operations (Retail) | BJ's Club Support Center Marlborough, MA #5997 | Posted 30+ Days Ago | [apply](https://bjswholesaleclub.wd1.myworkdayjobs.com/BJsCareers/job/BJs-Club-Support-Center-Marlborough-MA-5997/Summer-Intern---Club-Operations--Retail-_R253252) |
 | A | summer | BMO Financial Group | Global Markets Summer Analyst 2028 Internship - New York | New York, NY, USA | Posted 11 Days Ago | [apply](https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Global-Markets-Summer-Analyst-2028-Internship---New-York_R260032927) |
 | A | summer | BMO Financial Group | Global Markets Technical Summer Analyst 2028 Internship - New York | New York, NY, USA | Posted 11 Days Ago | [apply](https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Global-Markets-Technical-Summer-Analyst-2028-Internship---New-York_R260032926-1) |
 | A | summer | BMW Group | Intern, Treasury Reporting - Spring 2027 - Summer 2027 | Woodcliff Lake, NJ, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4503924779) |
-| A | summer | BNP Paribas | 2028 - Summer Analyst Internship - Global Markets, Equity Research | New York, NY, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4484625360) |
-| A | summer | BNP Paribas | 2028 - Summer Analyst Internship - Global Markets, Sales | Miami, FL, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4484619559) |
-| A | summer | BNP Paribas | 2028 - Summer Analyst Internship – Global Banking, Global Capital Markets | New York, NY, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4484616728) |
-| A | summer | BNP Paribas | 2028 - Summer Analyst Internship – Global Banking, Transaction Banking | New York, NY, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4484616727) |
 | A | summer | BNY | 2027 BNY Summer Internship Program – BNY Investments (Pittsburgh, PA) | Pittsburgh, PA, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4488047579) |
 | A | spring | BPM | Tax Intern (Winter 2027) - Full Time | San Jose, CA | 2026-12-11 | [apply](https://jobs.lever.co/bpmcpa/36c847d2-fd65-48d3-9e8b-17a251b617a9) |
 | A | spring | BPM | Tax Intern (Winter 2027)- Part Time | San Jose, CA | 2026-12-11 | [apply](https://jobs.lever.co/bpmcpa/3dbc6eca-234c-44c6-8dfb-6930e35869b8) |
@@ -189,8 +169,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Bain Capital | Real Estate Summer Analyst Intern | Boston, MA, USA | 2026-11-20 | [apply](https://simplify.jobs/jobs/click/1d8af9d8-2777-49bf-9739-db2b7c7caf6c) |
 | A | summer | Bain Capital | Special Situations Summer Analyst Intern | Boston, MA, USA | 2026-11-20 | [apply](https://simplify.jobs/jobs/click/c6f4a3cf-89ef-46c9-8841-7ef522f02d6e) |
 | A | summer | Bain Capital | Summer Analyst Intern | Boston, MA, USA | 2026-11-20 | [apply](https://simplify.jobs/jobs/click/6887a818-c34b-439d-881e-22e9e57def59) |
-| A | summer | Baird | Internship - PWM Investment Solutions (Year-Round) | Milwaukee, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4494958048) |
-| A | summer | Baird | Internship – Private Wealth Management (Owensboro, KY Summer 2027) | Owensboro, KY, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4468773469) |
 | A | summer | Banco Santander, S.A. | 2027 Market Risk Summer Intern | Madison Ave Corp | Posted 5 Days Ago | [apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madison-Ave-Corp/XMLNAME-2027-Market-Risk-Summer-Intern_Req1636216) |
 | A | summer | Banco Santander, S.A. | 2028 Investment Banking Summer Analyst - Los Angeles | UCM - Los Angeles | Posted Today | [apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/UCM---Los-Angeles/XMLNAME-2028-Investment-Banking-Summer-Analyst---Los-Angeles_Req1636509) |
 | A | summer | Banco Santander, S.A. | 2028 Investment Banking Summer Analyst Program – San Francisco | UCM - San Francisco | Posted Today | [apply](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/UCM---San-Francisco/XMLNAME-2028-Investment-Banking-Summer-Analyst-Program---San-Francisco_Req1636519) |
@@ -218,11 +196,13 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Barclays | Markets Quantitative Analyst Summer Internship Program 2028 New York | New York, 745 7th Avenue | Posted 13 Days Ago | [apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Markets-Quantitative-Analyst-Summer-Internship-Program-2028-New-York_JR-0000139049) |
 | A | summer | Barclays | Public Finance Analyst Summer Internship Program 2028 New York | New York, 745 7th Avenue | Posted 13 Days Ago | [apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Public-Finance-Analyst-Summer-Internship-Program-2028-New-York_JR-0000139048) |
 | A | summer | Barclays | Sales, Trading and Structuring Analyst Summer Internship Program 2028 New York | New York, 745 7th Avenue | Posted 13 Days Ago | [apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Sales--Trading-and-Structuring-Analyst-Summer-Internship-Program-2028-New-York_JR-0000139050) |
-| A | summer | Barracuda | Tax Intern | Campbell, CA, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503900425) |
+| A | summer | Barracuda | FP&A Intern | Campbell, CA, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503793737) |
 | A | summer | Beal Bank USA | Investment Analyst - Summer 2027 Internship | Plano, TX, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4503307179) |
 | A | summer | Bell Partners | Operations Internship | Alpharetta, GA | Posted 30+ Days Ago | [apply](https://bellpartnersinc.wd5.myworkdayjobs.com/Careers/job/Alpharetta-GA/Operations-Internship_R16883) |
 | A | summer | BellAveGo | 2028 Investment Banking Summer Analyst - Sports & Entertainment | New York, NY, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4504322656) |
 | A | summer | Bessemer Venture Partners | Summer Analyst Intern | New York, NY, USA | 2026-11-02 | [apply](https://simplify.jobs/jobs/click/ae2eb112-c8c7-4644-80e1-b993a62a188f) |
+| A | summer | Bessemer Venture Partners - Analyst Program | Summer Analyst 2028 | New York, New York, United States | 2026-12-18 | [apply](https://job-boards.greenhouse.io/bvpanalyst/jobs/4748559005) |
+| A | summer | BioMarin Pharmaceutical Inc. | Intern, Financial Planning & Analysis | San Rafael, CA, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504130616) |
 | A | fall | BioMed Realty | Internship - Asset Management & Investments, Cambridge (Summer 2027) | Cambridge, Massachusetts | 2026-12-07 | [apply](https://job-boards.greenhouse.io/biomedrealty/jobs/4734102006) |
 | A | fall | BioMed Realty | Internship - Asset Management & Investments, San Diego (Summer 2027) | San Diego, CA | 2026-12-07 | [apply](https://job-boards.greenhouse.io/biomedrealty/jobs/4734120006) |
 | A | fall | BioMed Realty | Internship - Corporate Accounting, San Diego (Summer 2027) | San Diego, CA | 2026-12-07 | [apply](https://job-boards.greenhouse.io/biomedrealty/jobs/4734084006) |
@@ -239,9 +219,9 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | fall | Bloom Energy | Program Management Intern | San Jose, California | Posted Yesterday | [apply](https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/Program-Management-Intern_JR-25722) |
 | A | summer | Bloom Energy | Service Operations Intern | San Jose, California | Posted 28 Days Ago | [apply](https://bloomenergy.wd1.myworkdayjobs.com/BloomEnergyCareers/job/San-Jose-California/Service-Operations-Intern_JR-25368) |
 | A | summer | Blue Cross & Blue Shield of Mississippi | Actuarial Internship | Flowood, MS | Posted 30+ Days Ago | [apply](https://bcbsms.wd5.myworkdayjobs.com/BCBSMS/job/Flowood-MS/Actuarial-Internship_JR100379) |
-| A | summer | Bolton | Health & Welfare Financial Intern | Towson, MD, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4497991756) |
+| A | spring | Booz Allen Hamilton | University - Defense Strategy Intern | San Diego, CA, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4495223026) |
 | A | summer | Booz Allen Hamilton | University - Summer 27, Pricing Intern | McLean, VA | Posted 30+ Days Ago | [apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University---Summer-27--Pricing-Intern_R0250410) |
-| A | summer | Booz Allen Hamilton | University, Digital Transformation Analyst - Spring Intern | Arlington, VA, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4487794003) |
+| A | spring | Booz Allen Hamilton | University, Digital Transformation Analyst - Spring Intern | Arlington, VA, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4487794003) |
 | A | summer | Booz Allen Hamilton | University, Digital Transformation Analyst - Summer Intern | Arlington, VA | Posted 30+ Days Ago | [apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Arlington-VA/University--Digital-Transformation-Analyst---Summer-Intern_R0252403) |
 | A | summer | Booz Allen Hamilton | University, Summer 2027 - Accounting Intern | McLean, VA | Posted 30+ Days Ago | [apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/McLean-VA/University--Summer-2027---Accounting-Intern_R0250271) |
 | A | spring | BorgWarner | Accounting Intern (January 2027 Start Date) | Auburn Hills - Michigan - USA | Posted 22 Days Ago | [apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Accounting-Intern--January-2027-Start-Date-_R2026-4552) |
@@ -258,7 +238,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Bristol Myers Squibb | Technology Rotational Development Program Intern-Summer 2027 | Princeton - NJ - US | Posted 23 Days Ago | [apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Princeton---NJ---US/Technology-Rotational-Development-Program-Intern-Summer-2027_R1608752) |
 | A | summer | Broadridge | Legal Consultant Summer Intern | New York, NY, USA | 2026-12-16 | [apply](https://simplify.jobs/jobs/click/3b8fb361-e66c-41e2-a5b2-2d18a5342e01) |
 | A | fall | Brown & Brown | 2027 Summer Internship Program | Minneapolis, MN, USA | Posted 30 Days Ago | [apply](https://bbinsurance.wd1.myworkdayjobs.com/Careers/job/Minneapolis-MN-USA/XMLNAME-2027-Summer-Internship-Program_R26_0000004023) |
-| A | summer | Burford Capital | 2027 Summer Analyst | New York, NY, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503477752) |
 | A | summer | Burlington Stores | Business Analyst Intern - Store Operations —Summer 2027 | 00000 - Burlington Corporate Office | Posted 22 Days Ago | [apply](https://burlington.wd5.myworkdayjobs.com/BurlingtonCareers/job/00000---Burlington-Corporate-Office/Business-Analyst-Intern---Store-Operations--Summer-2027_R105138) |
 | A | summer | Burlington Stores | Financial Planning Analyst Intern - Store Operations —Summer 2027 | 00000 - Burlington Corporate Office | Posted 22 Days Ago | [apply](https://burlington.wd5.myworkdayjobs.com/BurlingtonCareers/job/00000---Burlington-Corporate-Office/Financial-Planning-Analyst-Intern---Store-Operations--Summer-2027_R105140) |
 | A | summer | Burlington Stores | Merchandise Planning Analyst Intern - Summer 2027 | 99000 - Kingsbury Corporate Office | Posted 30+ Days Ago | [apply](https://burlington.wd5.myworkdayjobs.com/BurlingtonCareers/job/99000---Kingsbury-Corporate-Office/Merchandise-Planning-Analyst-Intern---Summer-2027_R105107) |
@@ -283,8 +262,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | C.H. Robinson | Intern - Capacity Portfolio Representative Summer 2027 | Sartell, MN United States of America | Posted 30+ Days Ago | [apply](https://chrobinson.wd5.myworkdayjobs.com/CHRobinson/job/Sartell-MN-United-States-of-America/Intern---Capacity-Portfolio-Representative-Summer-2027_R49992-1) |
 | A | summer | C.H. Robinson | Intern -Associate Portfolio Executive - Summer 2027 | Kansas City, MO United States of America | Posted 30+ Days Ago | [apply](https://chrobinson.wd5.myworkdayjobs.com/CHRobinson/job/Kansas-City-MO-United-States-of-America/Intern--Associate-Portfolio-Executive---Summer-2027_R49511-1) |
 | A | summer | C.H. Robinson | Intern Associate Portfolio Executive- Summer 2027 | Chicago, IL United States of America | Posted 10 Days Ago | [apply](https://chrobinson.wd5.myworkdayjobs.com/CHRobinson/job/Chicago-IL-United-States-of-America/Associate-Portfolio-Executive-Intern---Summer-2027_R49770) |
-| A | summer | CCK Strategies | Tax Intern - Summer 2028 | Frisco, TX, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4471159285) |
-| A | summer | CCK Strategies | Tax Intern - Summer 2028 | Tulsa, OK, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4471159287) |
 | A | summer | CGI | Business Analyst Intern – Summer Internship Program | Henderson, NV, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4504307781) |
 | A | summer | CGI | Technical Analyst Intern -- Summer Internship Program | Phoenix, AZ, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4504320199) |
 | A | summer | CIBC | 2027 Summer Intern - Commercial Banking | Atlanta, GA | Posted 13 Days Ago | [apply](https://cibc.wd3.myworkdayjobs.com/search/job/Atlanta-GA/XMLNAME-2027-Summer-Intern---Commercial-Banking_2620111-1) |
@@ -292,7 +269,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | CIBC US | 2028 Investment Banking Summer Analyst - Energy & Infrastructure (Houston) | Houston, TX, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4503976800) |
 | A | summer | CIBC US | 2028 Investment Banking Summer Analyst - Industrials | New York, NY, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4503935772) |
 | A | summer | CIBC US | 2028 Investment Banking Summer Analyst - Industrials (Chicago) | Chicago, IL, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504124893) |
-| A | summer | CIBC US | 2028 Investment Banking Summer Analyst - Sports & Entertainment | New York, NY, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4503944354) |
 | A | spring | CLA (CliftonLarsonAllen LLP) | Internal Operations Intern - Winter 2027 - Carmel, CA | Carmel, CA | Posted 30+ Days Ago | [apply](https://cliftonlarsonallen.wd115.myworkdayjobs.com/CLA/job/Carmel-CA/Internal-Operations-Intern---Winter-2027---Carmel--CA_R17975) |
 | A | spring | CLA (CliftonLarsonAllen LLP) | Internal Operations Intern - Winter 2027 - Central Illinois | 4 Locations | Posted 30+ Days Ago | [apply](https://cliftonlarsonallen.wd115.myworkdayjobs.com/CLA/job/Bloomington-IL/Internal-Operations-Intern---Winter-2027---Central-Illinois_R17932) |
 | A | spring | CLA (CliftonLarsonAllen LLP) | Internal Operations Intern - Winter 2027 - Moses Lake, WA | Moses Lake, WA | Posted 30+ Days Ago | [apply](https://cliftonlarsonallen.wd115.myworkdayjobs.com/CLA/job/Moses-Lake-WA/Internal-Operations-Intern---Winter-2027---Moses-Lake--WA_R17956) |
@@ -308,7 +284,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | fall | CLA (CliftonLarsonAllen LLP) | Tax/Audit Interns - Summer 2027 - Albuquerque, NM | Albuquerque, NM | Posted 30+ Days Ago | [apply](https://cliftonlarsonallen.wd115.myworkdayjobs.com/CLA/job/Albuquerque-NM/Tax-Audit-Interns---Summer-2027---Albuquerque--NM_R14895) |
 | A | summer | CME Group | IT Asset Management Intern - Summer 2027 | Chicago - 20 S. Wacker | Posted 17 Days Ago | [apply](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/IT-Asset-Management-Intern---Summer-2027_34985-1) |
 | A | summer | CNO Financial Group | Internal Audit Intern 2027 - REMOTE | Carmel, IN | Posted 18 Days Ago | [apply](https://cnoinc.wd5.myworkdayjobs.com/Careers/job/Carmel-IN/Internal-Audit-Intern-2027---REMOTE_JR170431) |
-| A | summer | Cadillac | 2027 Summer Intern – Business Operations & Cost Optimization, Cadillac Racing Program Management | Milford, MI, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4494439401) |
 | A | summer | Cambridge Investment Research | Accounting Intern | Fairfield, IA | Posted 30+ Days Ago | [apply](https://cir.wd108.myworkdayjobs.com/CIR_External_Career_Site/job/Fairfield-IA/Accounting-Intern_R-2025-239) |
 | A | summer | Cambridge Investment Research | Business Operations Intern | Fairfield, IA | Posted 30+ Days Ago | [apply](https://cir.wd108.myworkdayjobs.com/CIR_External_Career_Site/job/Fairfield-IA/Business-Operations-Intern_R-2025-224) |
 | A | summer | Cambridge Investment Research | Compliance Intern | Fairfield, IA | Posted 30+ Days Ago | [apply](https://cir.wd108.myworkdayjobs.com/CIR_External_Career_Site/job/Fairfield-IA/Compliance-Intern_R-2025-230) |
@@ -334,6 +309,8 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | CareSource | 2027 Summer Internship Program - Compliance Analyst | Remote | Posted Today | [apply](https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Compliance-Analyst_R14109) |
 | A | summer | Carnegie Mellon University | Undergraduate Investment Analyst Intern (Summer 2027) - Investment Office | Pittsburgh, PA | Posted 30+ Days Ago | [apply](https://cmu.wd115.myworkdayjobs.com/CMU/job/Pittsburgh-PA/Undergraduate-Investment-Analyst-Intern--Summer-2026----Investment-Office_2023906) |
 | A | summer | Carpenter Technology Corporation | Business Continuity Data Analyst & Reporting Intern | Reading, PA | Posted 18 Days Ago | [apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Business-Continuity-Data-Analyst---Reporting-Intern_27047) |
+| A | summer | Cboe Global Markets | Enterprise Strategy & Corporate Development Intern | New York, NY, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4487556576) |
+| A | summer | Cboe Global Markets | Enterprise Strategy & Corporate Development Intern | Chicago, IL, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4487570159) |
 | A | summer | Cboe Global Markets | Enterprise Strategy & Corporate Development Intern | 2 Locations | Posted 26 Days Ago | [apply](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Chicago-IL/Enterprise-Strategy---Corporate-Development-Intern_R-4805) |
 | A | summer | Cboe Global Markets | Quant & Data Analytics Intern | Chicago, IL | Posted 30+ Days Ago | [apply](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Chicago-IL/Quant---Data-Analytics-Intern_R-4708) |
 | A | summer | Cboe Global Markets | Surveillance Analyst Intern | 3 Locations | Posted 30+ Days Ago | [apply](https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Chicago-IL/Surveillance-Analyst-Intern_R-4660) |
@@ -342,9 +319,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Cell Signaling Technology | Commercial Internship | DANVERS, MA  | 2026-12-04 | [apply](https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4731457006) |
 | A | summer | Cemstone | Finance Internship - Summer 2027 | Mendota Heights, MN | Posted 26 Days Ago | [apply](https://cemstone.wd1.myworkdayjobs.com/CemstoneCareers/job/Mendota-Heights-MN/Finance-Internship---Summer-2027_R-102068) |
 | A | summer | Cemstone | Operations Internship - Summer 2027 | New Richmond, WI | Posted 5 Days Ago | [apply](https://cemstone.wd1.myworkdayjobs.com/CemstoneCareers/job/New-Richmond-WI/Operations-Internship---Summer-2027_R-102088) |
-| A | summer | Cencora | Portfolio Operations Intern | Texas, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4502013366) |
-| A | fall | Cenovus Energy | Student Co-Op - Lima, Toledo, OR Dublin, OH (Fall 2027) | Columbus, OH, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4478715201) |
-| A | fall | Cenovus Energy | Student Co-Op - Lima, Toledo, OR Dublin, OH (Fall 2027) | Lima, OH, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4478715200) |
 | A | summer | Centene | Business Operations/Project Management Summer 2027 Intern (Undergraduate) | Remote-MO | Posted Today | [apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Business-Operations-Summer-2027-Intern--Undergraduate-_1660516) |
 | A | summer | Centene | Data and Analytics Summer 2027 Intern (Undergraduate) | Remote-MO | Posted Today | [apply](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Data-and-Analytics-Summer-2027-Intern--Undergraduate-_1660515) |
 | A | summer | Central Bank | Business Solutions Intern - Summer 2027 | Lees Summit, MO, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4494473566) |
@@ -363,6 +337,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Charles River Associates | (2028 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate Intern (Summer 2027) | Boston, MA, United States; Chicago, IL, United States; New Y | 2026-12-09 | [apply](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8120300) |
 | A | summer | Charles River Associates | Cyber and Forensic Technology Analyst/Associate Intern | Boston, MA, USA; Washington, DC, USA; Dallas, TX, USA | 2026-08-28 | [apply](https://simplify.jobs/jobs/click/3ada16a2-2d8a-4d4e-a0ae-7495968db7e9) |
 | A | summer | Charles River Associates | Economics Consulting Analyst Intern | Salt Lake City, UT, USA; Boston, MA, USA; Washington, DC, US | 2026-08-28 | [apply](https://simplify.jobs/jobs/click/fb67062d-4728-4b80-b283-8d40d4baad06) |
+| A | summer | Charles Schwab | 2027 Treasury Modeling Intern | Lone Tree, CO, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4493444236) |
 | A | spring | Cherry Bekaert | Spring 2027 Audit Intern - Coral Gables | Coral Gables, FL | Posted 30+ Days Ago | [apply](https://cbh.wd12.myworkdayjobs.com/CherryBekaertEarlyCareers/job/Coral-Gables-FL/Spring-2027-Audit-Intern---Coral-Gables_SPRIN006457-1) |
 | A | spring | Cherry Bekaert | Spring 2027 Audit Intern - Ft. Lauderdale | Ft. Lauderdale, FL | Posted 30+ Days Ago | [apply](https://cbh.wd12.myworkdayjobs.com/CherryBekaertEarlyCareers/job/Ft-Lauderdale-FL/Spring-2027-Audit-Intern---Ft-Lauderdale_SPRIN006461-1) |
 | A | summer | Citi | Banking Summer Analyst Intern | Boston, MA, USA | 2026-12-01 | [apply](https://simplify.jobs/jobs/click/f94d1f8e-e2c9-467a-9177-9a90e217c7ca) |
@@ -406,13 +381,15 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Core Specialty | Underwriting Assistant Intern - Healthcare - Summer 2027 | GA Atlanta | Posted 30+ Days Ago | [apply](https://corespecialtyinsurance.wd1.myworkdayjobs.com/Core_Specialty/job/GA-Atlanta/Underwriting-Assistant-Intern---Healthcare---Summer-2027_JR101545) |
 | A | summer | Core Specialty | Underwriting Intern - E&S Property - Summer 2027 | Birmingham, AL | Posted 30+ Days Ago | [apply](https://corespecialtyinsurance.wd1.myworkdayjobs.com/Core_Specialty/job/Birmingham-AL/Underwriting-Intern---E-S-Property---Summer-2027_JR101549) |
 | A | summer | Corebridge Financial | 2027 Corebridge Financial Summer Internship Program - Actuary | 3 Locations | Posted 30+ Days Ago | [apply](https://corebridgefinancial.wd1.myworkdayjobs.com/CorebridgeFinancial/job/TX-Houston/XMLNAME-2027-Corebridge-Summer-Internship-Program---Actuary_JR2600796) |
+| A | summer | Corient | Portfolio Implementation Intern (Summer 2027) | Dallas, TX, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4435644007) |
 | A | fall | Corient | Portfolio Management Intern, Manager Research (Summer 2027) | Dallas, TX, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4485020504) |
-| A | fall | Corient | Portfolio Management Intern, Manager Research (Summer 2027) | Houston, TX, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4485014721) |
 | A | summer | Corient | Wealth Management Intern | New York, NY, USA | 2026-08-27 | [apply](https://simplify.jobs/jobs/click/fda428c6-c16a-456f-8223-638b3c677d62) |
+| A | summer | Corsair | Internal Audit Intern | Milpitas, CA, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4502505045) |
 | A | summer | Creative Artists Agency | CAA ICON Sports Data Analytics Intern – Summer 2027 (Denver, CO) | Denver, CO | Posted 30+ Days Ago | [apply](https://caa.wd1.myworkdayjobs.com/Campus/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391-1) |
 | A | summer | Creative Artists Agency | CAA ICON Strategic Advisory Intern – Summer 2027 (Denver, CO) | Denver, CO | Posted 30+ Days Ago | [apply](https://caa.wd1.myworkdayjobs.com/Campus/job/Denver-CO/CAA-ICON-Strategic-Advisory-Intern---Summer-2027--Denver--CO-_JR9390) |
 | A | summer | Crowe | Audit Intern Summer 2027 | 23 Locations | Posted 5 Days Ago | [apply](https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Chicago-IL-USA/Audit-Intern-Summer-2027_R-51071) |
 | A | summer | Crown Equipment Corporation | Aftermarket Business Development Co-Op - Spring or Summer Start - Multiple Semesters | New Bremen, OH, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4451559920) |
+| A | summer | Crusoe | Procurement / Strategic Sourcing Intern, Summer 2027 | Denver, CO - US | 2026-12-18 | [apply](https://jobs.ashbyhq.com/Crusoe/e8033569-9faa-4432-9668-6d8e11d6b23e) |
 | A | spring | Cyclic Materials Inc. | Operations Intern - Metallurgy Hub500 | Kingston, ON | 2026-12-17 | [apply](https://job-boards.greenhouse.io/cyclicmaterialsinc/jobs/4470881009) |
 | A | summer | Cyvl | Data Operations Intern | Boston, MA, USA; Somerville, MA, USA | 2026-09-16 | [apply](https://simplify.jobs/jobs/click/6f239ca5-3a1c-4b71-81f2-cf8851243dc4) |
 | A | summer | Cyvl | Data Operations Intern (Summer 2027) | Boston, Massachusetts | 2026-09-16 | [apply](https://jobs.ashbyhq.com/cyvl/f44bb1cf-7100-46f7-b3c2-6d2a566d4b0d) |
@@ -430,6 +407,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | spring | DMA | Transaction Tax Intern - Spring 2027 | Phoenix, AZ | Posted 30+ Days Ago | [apply](https://dmainc.wd5.myworkdayjobs.com/DMA/job/Phoenix-AZ/Transaction-Tax-Intern---Spring-2027_REQ659) |
 | A | summer | DMA | Transaction Tax Intern - Summer 2027 | Phoenix, AZ | Posted 30+ Days Ago | [apply](https://dmainc.wd5.myworkdayjobs.com/DMA/job/Phoenix-AZ/Transaction-Tax-Intern---Summer-2027_REQ660) |
 | A | summer | DRW | Quantitative Trading Analyst Intern | Chicago, Illinois | 2026-12-16 | [apply](https://job-boards.greenhouse.io/drweng/jobs/7668776) |
+| A | summer | DTE Energy | Undergrad Summer Analyst-Corp Strategy | Detroit, MI, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4477918003) |
 | A | summer | DV Trading | Accounting Intern - Summer 2027 | Chicago | 2026-12-08 | [apply](https://job-boards.greenhouse.io/dvtrading/jobs/4761840005) |
 | A | summer | DV Trading | Futures & Options Trading Analyst Intern - Summer 2027 | New York | 2026-08-25 | [apply](https://job-boards.greenhouse.io/dvtrading/jobs/4722749005) |
 | A | summer | DV Trading | Quantitative Trading Intern | New York, NY, USA | 2026-09-11 | [apply](https://simplify.jobs/jobs/click/4a95ac52-7825-4a68-a0be-ce8dd225c94e) |
@@ -443,17 +421,17 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Denali Therapeutics | Intern, Global Business Insights & Operations | South San Francisco, CA, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4494666208) |
 | A | spring | Desjardins | Project Management Internship, IT Sector, Winter 2027 | 2 Locations | Posted 30+ Days Ago | [apply](https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Stage-en-gestion-de-projet--Secteur-TI--Hiver-2027_R2610592-1) |
 | A | summer | Deutsche Bank | Investment Bank: Fixed Income & Currencies Intern | New York, NY, USA | 2026-11-30 | [apply](https://simplify.jobs/jobs/click/02b559bb-f033-4b17-a6d2-1642da2f1ec8) |
-| A | summer | Divergent | Summer 2027 Business Intelligence Intern | Torrance, California, United States | 2026-12-15 | [apply](https://job-boards.greenhouse.io/divergent/jobs/5393519008) |
-| A | summer | Divergent | Summer 2027 Data & Process Analytics Intern | Torrance, California, United States | 2026-12-15 | [apply](https://job-boards.greenhouse.io/divergent/jobs/5393537008) |
+| A | summer | Divergent | Summer 2027 Business Intelligence Intern | Torrance, California, United States | 2026-12-18 | [apply](https://job-boards.greenhouse.io/divergent/jobs/5393519008) |
+| A | summer | Divergent | Summer 2027 Data & Process Analytics Intern | Torrance, California, United States | 2026-12-18 | [apply](https://job-boards.greenhouse.io/divergent/jobs/5393537008) |
 | A | summer | Dodge & Cox | 2028 Investment Associate Internship | San Francisco Office | Posted 14 Days Ago | [apply](https://dodgeandcox.wd5.myworkdayjobs.com/Dodgecox/job/San-Francisco-Office/XMLNAME-2028-Investment-Associate-Internship_R0000676) |
-| A | summer | DoorDash USA | Drone Operations, Intern - Labs (Summer 2027) | San Francisco, CA | 2026-12-16 | [apply](https://job-boards.greenhouse.io/doordashusa/jobs/8312381) |
+| A | fall | DoorDash USA | Drone Operations, Intern - Labs (Summer 2027) | San Francisco, CA | 2026-12-16 | [apply](https://job-boards.greenhouse.io/doordashusa/jobs/8312381) |
 | A | fall | DriveTime | Analyst Intern (Summer 2027) | 2 Locations | Posted 30+ Days Ago | [apply](https://drivetime.wd1.myworkdayjobs.com/DriveTime/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Analyst-Intern--Summer-2027-_R16502) |
-| A | summer | Driven Brands Inc. | Tax Summer Intern | Charlotte, NC, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503242644) |
+| A | summer | Driven Brands Inc. | FP&A Summer Intern | Charlotte, NC, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4504188787) |
 | A | summer | Driven Brands Inc. | Treasury Summer Intern | Charlotte, NC, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503237812) |
 | A | summer | Duetti | 2027 Summer Internship - Finance | New York, NY | 2026-11-13 | [apply](https://jobs.lever.co/duetti/aee1e9fa-c54c-4d49-8da2-1c522ca7e7ba) |
 | A | summer | Duetti | 2027 Summer Internship - Investment | New York, NY | 2026-11-13 | [apply](https://jobs.lever.co/duetti/0c9f6e04-5570-4f6c-ba0f-cf8091bce61d) |
+| A | summer | ECG Management Consultants | Healthcare Consulting Internship, Advanced-Degree Students, Class of 2028 | Boston, MA, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4494771679) |
 | A | summer | EQT Corporation | Finance Intern | Canonsburg, PA/Houston, TX | 2026-11-16 | [apply](https://job-boards.greenhouse.io/eqtcorporation/jobs/5445051008) |
-| A | summer | EQT Corporation | Strategic Execution Intern | Houston, Texas | 2026-11-16 | [apply](https://job-boards.greenhouse.io/eqtcorporation/jobs/5446991008) |
 | A | summer | Echo Global Logistics | Supply Chain Analyst Intern- Greenfield, IN | Roadtex - Greenfield IN | Posted 30+ Days Ago | [apply](https://echo.wd1.myworkdayjobs.com/Echo_Logistics/job/Roadtex---Greenfield-IN/Supply-Chain-Analyst-Intern--Greenfield--IN_R4648-1) |
 | A | summer | Echo Global Logistics | Transportation Operations Intern- Roadtex | Roadtex - Greenfield IN | Posted 30+ Days Ago | [apply](https://echo.wd1.myworkdayjobs.com/Echo_Logistics/job/Roadtex---Greenfield-IN/Transportation-Operations-Intern--Roadtex_R4818) |
 | A | summer | EdgeConneX | Accounting Intern | Herndon, VA | 2026-05-18 | [apply](https://www.edgeconnex.com/company/careers/?gh_jid=5054144007) |
@@ -466,7 +444,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Emery Sapp & Sons | Job Cost Intern | Columbia, MO | Posted 30+ Days Ago | [apply](https://emerysapp.wd501.myworkdayjobs.com/ESS/job/Columbia-MO/Job-Cost-Intern_JR3336) |
 | A | summer | Employee Navigator | Business Operations Internship - Summer 2027 | Bethesda, MD | 2026-11-03 | [apply](https://www.employeenavigator.com/careers/7443352?gh_jid=7443352) |
 | A | summer | Encova Insurance | Intern, Service Desk Analyst | 2 Locations | Posted 30+ Days Ago | [apply](https://encova.wd1.myworkdayjobs.com/Search/job/Columbus-OH/Intern--Service-Desk-Analyst_R002096) |
-| A | fall | Energy Transfer | Intern - Finance/Treasury | Dallas, TX, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504178642) |
+| A | fall | Energy Transfer | Intern - Finance / Houston | Houston, TX, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504181622) |
 | A | fall | Energy and Environmental Economics | 2027 Consulting Internship | San Francisco, CA | 2026-09-16 | [apply](https://jobs.lever.co/ethree/4e029b3e-2c44-4f90-a04c-3980f4dedd57) |
 | A | summer | Enova International | Analytics Internship Summer 2027 (Hybrid)  | Chicago, IL | 2026-11-09 | [apply](https://job-boards.greenhouse.io/enova/jobs/8366036) |
 | A | summer | Ensign-Bickford Industries | Accounting Intern | Simsbury, CT | Posted 19 Days Ago | [apply](https://ebi.wd5.myworkdayjobs.com/ebicareers/job/Simsbury-CT/Finance-Intern_REQ107740-1) |
@@ -474,7 +452,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | spring | Entegris | Cyber Threat Analyst Co-Op - Spring 2027 | Chaska, MN | Posted 7 Days Ago | [apply](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Chaska-MN/Cyber-Threat-Analyst-Co-Op_REQ-14505) |
 | A | summer | Entegris | Internal Audit Intern | Billerica, MA | Posted 20 Days Ago | [apply](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Internal-Audit-Intern_REQ-15845) |
 | A | summer | Enterprise Bank & Trust | Credit Intern - Summer 2027 | Chandler, AZ, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4479568802) |
-| A | summer | Enterprise Bank & Trust | Credit Intern - Summer 2027 | Creve Coeur, MO, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4479566869) |
+| A | summer | Enterprise Bank & Trust | Credit Intern - Summer 2027 | Creve Coeur, MO, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4479563984) |
 | A | summer | Ergon Inc. | Strategy Intern | Flowood, MS, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4502486575) |
 | A | summer | Ernst & Young | Consulting Supply Chain & Operations Intern | Boston, MA, USA; Seattle, WA, USA; Houston, TX, USA | 2026-09-07 | [apply](https://simplify.jobs/jobs/click/dbd33d7d-4663-4343-abaf-8ac268d4400c) |
 | A | summer | Ernst & Young | Infrastructure Advisory Summer Analyst Intern | Washington, DC, USA; Chicago, IL, USA; New York, NY, USA | 2026-09-07 | [apply](https://simplify.jobs/jobs/click/8876a8f3-6c6e-4d85-b3e3-8e8e88c96b54) |
@@ -495,6 +473,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Evercore | Wealth Management Summer Analyst Intern | New York, NY, USA | 2026-09-01 | [apply](https://simplify.jobs/jobs/click/1871bc27-f117-4ce1-81ec-3f6bfb0106b7) |
 | A | summer | Eversource | 2027 Summer:  Grid Operations Technology Intern | Windsor, CT | Posted 18 Days Ago | [apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Windsor-CT/XMLNAME-2027-Summer---Grid-Operations-Technology-Intern_R-032516) |
 | A | summer | Eversource | 2027 Summer: Electric Operations Intern (MA) | Dorchester, MA | Posted 25 Days Ago | [apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Dorchester-MA/XMLNAME-2027-Summer--Electric-Operations-Intern--MA-_R-032507) |
+| A | summer | ExxonMobil | Students Seeking Internship/Co-op Opportunities in Trading | Spring, TX, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4451475385) |
 | A | spring | FGS Global | Intern, Social Media & Digital Strategy | Washington, District of Columbia, United States | 2026-11-02 | [apply](https://job-boards.greenhouse.io/fgsglobal/jobs/5281319007) |
 | A | summer | FHLBank Chicago | Summer Internship - Collateral Operations & Safekeeping | Chicago | Posted 30+ Days Ago | [apply](https://fhlbc.wd1.myworkdayjobs.com/Search/job/Chicago/Summer-Internship---Collateral-Operations---Safekeeping_R2600455) |
 | A | summer | FHLBank Chicago | Summer Internship - Enterprise Risk Management | Chicago | Posted 30+ Days Ago | [apply](https://fhlbc.wd1.myworkdayjobs.com/Search/job/Chicago/Summer-Internship---Enterprise-Risk-Management_R2600437) |
@@ -518,6 +497,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Fanatics Collectibles | Summer 2027 Internship - Manufacturing Planning & Analytics Intern | Sunnyvale, TX, United States | 2026-12-11 | [apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507789009) |
 | A | summer | Fanatics Collectibles | Summer 2027 Internship - Manufacturing and Business Operations Summer 2027 Intern  | Sunnyvale, TX, United States | 2026-12-11 | [apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507664009) |
 | A | summer | Fanatics Collectibles | Summer 2027 Internship - Strategic Finance Intern | Los Angeles, CA, United States | 2026-12-11 | [apply](https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507802009) |
+| A | summer | Faropoint | Fund Finance Internship - Summer 2027 | Hoboken, New Jersey | 2026-12-18 | [apply](https://job-boards.greenhouse.io/faropoint/jobs/5327216007) |
 | A | summer | Federal Home Loan Bank of Dallas | 2027 Summer Accounting Tech Solutions Intern | Irving, TX | Posted 30+ Days Ago | [apply](https://fhlb.wd1.myworkdayjobs.com/FHLB_Careers/job/Irving-TX/Accounting-Tech-Solutions-Intern_REQ-444) |
 | A | summer | Federal Home Loan Bank of Dallas | 2027 Summer Capital Markets Intern | Irving, TX | Posted 30+ Days Ago | [apply](https://fhlb.wd1.myworkdayjobs.com/FHLB_Careers/job/Irving-TX/Capital-Markets-Intern_REQ-446) |
 | A | summer | Federal Home Loan Bank of Dallas | 2027 Summer Capital Markets Mortgage Desk Intern | Irving, TX | Posted 30+ Days Ago | [apply](https://fhlb.wd1.myworkdayjobs.com/FHLB_Careers/job/Irving-TX/Capital-Markets-Mortgage-Desk-Intern_REQ-445) |
@@ -528,10 +508,11 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Federal Home Loan Bank of Indianapolis | Model Risk Intern | Indianapolis | Posted 30+ Days Ago | [apply](https://fhlbi.wd1.myworkdayjobs.com/FHLBI_Careers/job/Indianapolis/Model-Risk-Intern_R636) |
 | A | summer | Federal Home Loan Bank of Indianapolis (FHLBI) | Treasury Intern | Indianapolis, IN, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4485508615) |
 | A | summer | Federal Reserve Bank of Atlanta | 2027 Summer Internship Program - Strategy and Risk Intern | Atlanta, GA, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4504151455) |
+| A | summer | Federal Reserve Bank of Kansas City | Economic Research, Internship – Summer 2027 | Kansas City, MO, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4488100051) |
+| A | summer | Federal Reserve Board | Summer 2027 Graduate Intern, Front Office - Monetary Affairs | Washington, DC, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503216506) |
 | A | summer | Federal Reserve System | 2027 Summer Internship Program - Credit Risk Management Intern | Atlanta, GA | Posted 10 Days Ago | [apply](https://rb.wd5.myworkdayjobs.com/FRS/job/Atlanta-GA/XMLNAME-2027-Summer-Internship-Program---Credit-Risk-Management-Intern_R-0000033874) |
 | A | summer | Federal Reserve System | 2027 Summer Internship Program - Legal Intern | Atlanta, GA | Posted 20 Days Ago | [apply](https://rb.wd5.myworkdayjobs.com/FRS/job/Atlanta-GA/XMLNAME-2027-Summer-Internship-Program---Legal-Intern_R-0000033894) |
 | A | summer | Federal Reserve System | Denver – Regional Affairs Economics, Internship – Summer 2027 | Denver, CO | Posted 25 Days Ago | [apply](https://rb.wd5.myworkdayjobs.com/FRS/job/Denver-CO/Denver---Regional-Affairs-Economics--Internship---Summer-2027_R-0000034013-1) |
-| A | summer | Federal Reserve System | Economic Research, Internship – Summer 2027 | Kansas City, MO | Posted 25 Days Ago | [apply](https://rb.wd5.myworkdayjobs.com/FRS/job/Kansas-City-MO/Economic-Research--Internship---Summer-2027_R-0000034027) |
 | A | summer | Federal Reserve System | Oklahoma City – Regional Affairs Economics, Internship – Summer 2027 | Oklahoma City, OK | Posted 25 Days Ago | [apply](https://rb.wd5.myworkdayjobs.com/FRS/job/Oklahoma-City-OK/Oklahoma-City---Regional-Affairs-Economics--Internship---Summer-2027_R-0000034004) |
 | A | summer | Federal Reserve System | Omaha – Regional Affairs Economics, Internship – Summer 2027 | Omaha, NE | Posted 25 Days Ago | [apply](https://rb.wd5.myworkdayjobs.com/FRS/job/Omaha-NE/Omaha---Regional-Affairs-Economics--Internship---Summer-2027_R-0000034014-1) |
 | A | summer | Federal Reserve System | Summer 2027 Intern-Data Science and Business Analytics | Chicago, IL | Posted 30+ Days Ago | [apply](https://rb.wd5.myworkdayjobs.com/FRS/job/Chicago-IL/Summer-2027-Intern-Data-Science-and-Business-Analytics_R-0000033609) |
@@ -565,13 +546,13 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | GDIT | Summer 2027 Jr. Research Analyst Internship    | Any Location / Remote | Posted 13 Days Ago | [apply](https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/Any-Location--Remote/Summer-2027-Jr-Research-Analyst-Internship---_RQ232337) |
 | A | summer | GE Appliances | Finance Internship (Summer 2027) | USA, Louisville, KY | Posted 10 Days Ago | [apply](https://haier.wd3.myworkdayjobs.com/GE_Appliances/job/USA-Louisville-KY/Finance-Internship--Summer-2027-_REQ-27345) |
 | A | spring | GE Appliances, a Haier company | Commercial Year-Round Co-Op (January 2027 Start) | Louisville, KY, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4500470804) |
+| A | summer | GE Appliances, a Haier company | Finance Internship (Summer 2027) | Louisville, KY, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4492963104) |
 | A | spring | GE Vernova | Enterprise Strategy Intern Spring 2027 Jan - April | Cambridge, MA, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4502488540) |
 | A | summer | GG Advisors | Client Accounting Services Internship | Leawood, KS | 2026-09-18 | [apply](https://job-boards.greenhouse.io/ggadvisorskc/jobs/5242369007) |
 | A | summer | Galaxy | 2027 Finance (Internal Audit) Intern - NYC | New York | 2026-11-19 | [apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6266826004) |
 | A | summer | Galaxy | 2027 Risk Intern - NYC | New York | 2026-12-10 | [apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250062004) |
 | A | summer | Galaxy | 2027 Sales and Trading Internships - NYC | New York | 2026-11-03 | [apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6242350004) |
 | A | summer | Galderma | Galderma Summer 2027 Intern: Finance | Boston, MA, USA | 2026-12-19 | [apply](https://www.indeed.com/viewjob?jk=99f7b421a6aac6db) |
-| A | summer | General Atlantic | Summer Analyst, Class of 2028, Wavebreak | New York - Park Avenue | 2026-12-17 | [apply](https://job-boards.greenhouse.io/generalatlantic/jobs/6274493004) |
 | A | summer | General Electric | Environmental/Health/Safety Intern – Hooksett, NH – Summer 2027 | Hooksett, New Hampshire, United States of America | 2026-10-13 | [apply](https://careers.geaerospace.com/global/en/job/R5041385/environmental-health-safety-intern-hooksett-nh-summer-2027) |
 | A | summer | General Electric | Manufacturing/Supply Chain Intern – Hooksett, NH – Summer 2027 | Hooksett, New Hampshire, United States of America | 2026-10-13 | [apply](https://careers.geaerospace.com/global/en/job/R5041386/manufacturing-supply-chain-intern-hooksett-nh-summer-2027) |
 | A | summer | General Electric | Test and Manufacturing Operations Intern - Bohemia, NY - Summer 2027 | Bohemia, New York, United States of America | 2026-11-12 | [apply](https://careers.geaerospace.com/global/en/job/R5042960/test-and-manufacturing-operations-intern-bohemia-ny-summer-2027) |
@@ -582,6 +563,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Genworth Financial | Data Analytics Intern – Summer 2027 | Richmond, Virginia | Posted 10 Days Ago | [apply](https://gnw.wd1.myworkdayjobs.com/GNW/job/Richmond-Virginia/Data-Analytics-Intern---Summer-2027_REQ-260288-1) |
 | A | fall | Georgia-Pacific LLC | Georgia-Pacific Analyst Intern - Darlington, SC (Summer 2027) | Darlington, SC, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4477307531) |
 | A | fall | Georgia-Pacific LLC | Georgia-Pacific Analyst Intern - Halsey, OR (Summer 2027) | Halsey, OR, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4477316095) |
+| A | fall | Georgia-Pacific LLC | Georgia-Pacific Analyst Intern - Port Hudson, LA (Summer 2027) | Zachary, LA, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4477098854) |
 | A | summer | GlobalFoundries | Commercial Agreements Legal Intern (2027 Summer) | USA - Vermont - Essex Junction | Posted 30+ Days Ago | [apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/Commercial-Agreements-Legal-Intern--2027-Summer-_JR-2604244) |
 | A | summer | GlobalFoundries | Finance Project Management & Financial Systems Analyst Intern (Summer 2027) | 2 Locations | Posted 30+ Days Ago | [apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Finance-Project-Management-Analyst-Intern--Summer-2027-_JR-2604486) |
 | A | summer | GlobalFoundries | Global Trade Compliance Intern (Summer 2027) | USA - New York - Malta | Posted 30+ Days Ago | [apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Global-Trade-Compliance-Intern--Summer-2027-_JR-2604234) |
@@ -593,7 +575,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | GoFundMe | Revenue Enablement Intern, Summer 2027 | San Diego, CA | 2026-11-24 | [apply](https://job-boards.greenhouse.io/gofundme/jobs/8380287) |
 | A | summer | Goldman Sachs | 2027 | Americas | Returnship Program | Dallas | Internal Audit, Technology Audit | Seasonal Intern | Dallas, TX, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4503318137) |
 | A | summer | Goldman Sachs | 2027 | Americas | Returnship Program | New York City Area | Asset & Wealth Management | Seasonal Intern | New York, NY, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4502998998) |
-| A | summer | Goldman Sachs | 2027 | Americas | Returnship Program | New York City Area | Internal Audit, Technology Audit | Seasonal Intern | New York, NY, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4503307514) |
 | A | summer | Goldman Sachs | 2027 – Summer Analyst | New York, NY, USA | 2026-08-19 | [apply](https://simplify.jobs/jobs/click/35a26a79-2b67-4caa-9f44-38442557e3dd) |
 | A | summer | Goldman Sachs | Summer Analyst Intern | New York, NY, USA | 2026-08-15 | [apply](https://simplify.jobs/jobs/click/b6a6b28f-c858-4ef8-b6b4-aeda2206e9ad) |
 | A | summer | Golub Capital | Shared Services Summer Internship Program | Chicago |  | [apply](https://golubcapital.wd501.myworkdayjobs.com/Golub_Capital_Careers/job/Chicago/Shared-Services-Summer-Internship-Program_R-12173) |
@@ -630,6 +611,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | HSBC | Investment Banking Intern | New York, NY, USA | 2026-12-15 | [apply](https://simplify.jobs/jobs/click/08e72e01-6a18-4415-b1a1-0e6ab896c670) |
 | A | summer | HSBC | Markets Intern | New York, NY, USA | 2026-12-15 | [apply](https://simplify.jobs/jobs/click/58b995d3-d38c-4809-a9e9-384977d0db6f) |
 | A | summer | HSBC | Relationship Management Intern | New York, NY, USA | 2026-12-15 | [apply](https://simplify.jobs/jobs/click/4aafa50a-4dc8-415c-9d86-a5ebc3e224d9) |
+| A | summer | HUB International | AI Product Analyst Intern | Chicago, IL, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4502563729) |
 | A | summer | HUB International | HUB International Internship Program Summer 2027 | 2 Locations | Posted Today | [apply](https://hubinternational.wd1.myworkdayjobs.com/HUBInternational/job/Cincinnati-OH/HUB-International-Internship-Program-Summer-2027_R0038711) |
 | A | spring | Hanwha Defense USA, Inc. | Spring Internship - Strategy and Government Relations | Arlington, VA, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4502178435) |
 | A | summer | Harris Williams | Capital Solutions Summer Analyst Intern | New York, NY, USA | 2026-12-01 | [apply](https://simplify.jobs/jobs/click/ae15dc0b-739a-451f-9b44-fe45b0e7f924) |
@@ -641,6 +623,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Heartflow | Information Security Analyst Intern (Summer 2027) | San Francisco, California | 2026-12-07 | [apply](https://job-boards.greenhouse.io/heartflowinc/jobs/6279609004) |
 | A | summer | Heaven Hill Brands | Financial Planning & Analysis Intern | Louisville, KY, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504137448) |
 | A | fall | Highland Ventures | Capstone Finance Intern - Fall 2027 | Brentwood, TN, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503775493) |
+| A | summer | Highland Ventures | Rotational Internship - Summer 2027 | Brentwood, TN, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503787126) |
 | A | summer | Highmark Health | Summer 2027 AHN FP&A Undergraduate Finance Intern | PA, Working at Home - Pennsylvania | Posted 30+ Days Ago | [apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-AHN-FP-A-Undergraduate-Finance-Intern_J288294) |
 | A | summer | Highmark Health | Summer 2027 Customer Experience Analyst Graduate Intern | 51 Locations | Posted 30+ Days Ago | [apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Customer-Experience-Analyst-Graduate-Intern_J288337) |
 | A | summer | Highmark Health | Summer 2027 Cyber Risk Management Analyst Undergraduate Intern | Camp Hill PA, 17011, Center Street Building 1B | Posted 30+ Days Ago | [apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Camp-Hill-PA-17011-Center-Street-Building-1B/Summer-2027-Cyber-Risk-Management-Analyst-Undergraduate-Intern_J286841) |
@@ -658,7 +641,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Highmark Health | Summer 2027 Technical Analyst enGen Undergraduate Intern | 51 Locations | Posted 25 Days Ago | [apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Technical-Analyst-enGen-Undergraduate-Intern_J291283) |
 | A | summer | Highmark Health | Summer 2027 Technical Analyst enGen Undergraduate Intern | Pittsburgh PA, 15222, PAP, Penn Avenue Place | Posted 14 Days Ago | [apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Technical-Analyst-enGen-Undergraduate-Intern_J291721) |
 | A | summer | Highmark Health | Summer 2027 Underwriting Undergraduate Intern | 51 Locations | Posted 30+ Days Ago | [apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Underwriting-Undergraduate-Intern_J286842) |
-| A | summer | Hilcorp | I-26136 - Tax Intern - Summer 2027 | Houston, TX, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4486311233) |
 | A | summer | Hilcorp | I-26136 - Tax Intern - Summer 2027 | Houston, TX | Posted 27 Days Ago | [apply](https://hec.wd5.myworkdayjobs.com/Hilcorp_Energy_Company/job/Houston-TX/I-26136---Tax-Intern---Summer-2027_R006520-1) |
 | A | summer | Hive Financial Systems | Analytics Internship 2027  | Atlanta, Georgia | 2026-10-27 | [apply](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5277475007) |
 | A | summer | Holman | 2027 Holman Summer Internship Program | Mount Laurel, NJ (US) | Posted 11 Days Ago | [apply](https://holmanautogroup.wd1.myworkdayjobs.com/HolmanEnterprisesCareers/job/Mount-Laurel-NJ-US/XMLNAME-2027-Holman-Summer-Internship-Program_R0057663) |
@@ -666,9 +648,11 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Holman | 2027 Holman Summer Internship Program - Raleigh, NC | Raleigh, NC (US) | Posted 11 Days Ago | [apply](https://holmanautogroup.wd1.myworkdayjobs.com/HolmanEnterprisesCareers/job/Raleigh-NC-US/XMLNAME-2027-Holman-Summer-Internship-Program---Raleigh--NC_R0057687) |
 | A | summer | Holmes Murphy | Creative Risk Solutions Intern - Summer 2027 | West Des Moines | 2026-10-29 | [apply](https://holmesmurphy.wd1.myworkdayjobs.com/HolmesMurphyCareers/job/West-Des-Moines/Creative-Risk-Solutions-Intern---Summer-2027_R0001045) |
 | A | summer | Holmes Murphy | Risk & Safety Intern - Summer 2027 | 2 Locations | 2026-10-28 | [apply](https://holmesmurphy.wd1.myworkdayjobs.com/HolmesMurphyCareers/job/Waukee/Risk---Safety-Intern---Summer-2027_R0001040) |
-| A | summer | Hope Gas | University Intern | Morgantown, WV, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4476612233) |
+| A | summer | Honeywell Aerospace | Future Finance Leaders Program - Summer 2027 Intern (U.S. Person Required) | USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4462493893) |
 | A | summer | Hudson Pacific Properties | 2027 NextGen Summer Internship - Investments | Los Angeles, CA, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4503317354) |
 | A | summer | Hudson Pacific Properties | 2027 NextGen Summer Internship - Leasing Analysis | Los Angeles, CA, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4503313501) |
+| A | summer | Hudson Pacific Properties | 2027 NextGen Summer Internship - Property Management and Operations | Seattle, WA | 2026-12-18 | [apply](https://jobs.ashbyhq.com/hudson-pacific-properties/fa880d7a-66d7-4fc2-afd6-a1e0a8d3c81d) |
+| A | summer | Hudson Pacific Properties | 2027 NextGen Summer Internship - Tax | Los Angeles CA | 2026-12-18 | [apply](https://jobs.ashbyhq.com/hudson-pacific-properties/8fb679ab-ff07-4260-828f-8ffdcdbfb39f) |
 | A | summer | Hudson River Trading | Algorithm Development – PhD Internship | London, UK; New York, NY, USA | 2026-07-13 | [apply](https://simplify.jobs/jobs/click/3be23f9f-b730-4b41-90d4-adf9e07a393a) |
 | A | summer | Huron | Internal Audit and Risk Management - Data Analytics & AI (Summer 2027 Internship - Washington, D.C.) | Washington DC - 1800 M Street, NW | Posted 7 Days Ago | [apply](https://huron.wd1.myworkdayjobs.com/huroncareers/job/Washington-DC---1800-M-Street-NW/Internal-Audit-and-Risk-Management---Data-Analytics---AI--Summer-2027-Internship-_JR-0017165) |
 | A | summer | Hylant | Summer 2027 Accounting & Finance Intern | OH - Toledo | Posted 30+ Days Ago | [apply](https://hylant.wd503.myworkdayjobs.com/Hylant/job/OH---Toledo/Summer-2027-Accounting---Finance-Intern_JR2026-122) |
@@ -684,6 +668,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | IMA Financial Group | Employee Benefits Private Equity M&A Intern - Summer 2027 | Denver, CO | 2026-11-16 | [apply](https://imacorp.com/careers/openings/5274498007?gh_jid=5274498007) |
 | A | summer | IMA Financial Group | Risk Control Intern - Summer 2027 | Dallas, TX | 2026-11-02 | [apply](https://imacorp.com/careers/openings/5275147007?gh_jid=5275147007) |
 | A | spring | IMA Financial Group | Sales Management Intern | New York, NY, USA | 2026-11-02 | [apply](https://simplify.jobs/jobs/click/a920c07e-e583-4c72-832d-4a34e17c9263) |
+| A | fall | IMC Trading | Research Analyst Intern - Summer 2027 | Chicago, IL, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4486524995) |
 | A | summer | IMEG | Acoustic and Audiovisual Consultant Intern | Indianapolis, IN | 2 Locations | Posted Today | [apply](https://imeg.wd1.myworkdayjobs.com/Imeg_Careers/job/Indianapolis-IN/Acoustic-and-Audiovisual-Consultant-Intern---Indianapolis--IN_R-16968) |
 | A | summer | Ibotta | Business Intelligence Intern | Hybrid - Denver | 2026-10-01 | [apply](https://jobs.ashbyhq.com/ibotta/3a27a6fc-5d2c-4b88-8b19-8f9f7094f899) |
 | A | summer | Illumio | Product Management Intern, Solution Economics | Sunnyvale, California - HQ | 2026-11-23 | [apply](https://jobs.ashbyhq.com/illumio/96759634-4161-4931-9cf3-5933035be101) |
@@ -704,6 +689,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | spring | International Rescue Committee | Operations Intern (Spring  2027) | Silver Spring, MD USA | Posted 12 Days Ago | [apply](https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Silver-Spring-MD-USA/Operations-Intern--Spring--2027-_JR00005492) |
 | A | spring | International Rescue Committee | Operations Support Intern (Spring 2027) | Baltimore, MD USA | Posted 12 Days Ago | [apply](https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Baltimore-MD-USA/Operations-Support-Intern--Spring-2027-_JR00005548) |
 | A | spring | International Rescue Committee | Spring 2027 Operations and Administration Intern - UNPAID | Atlanta, GA USA | Posted 14 Days Ago | [apply](https://theirc.wd1.myworkdayjobs.com/External_Careers/job/Atlanta-GA-USA/Spring-2027-Operations-and-Administration-Intern---UNPAID_JR00006036-1) |
+| A | summer | Invitation Homes | Intern, Asset Management | Dallas, TX, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4503904591) |
 | A | summer | Invitation Homes | Intern, Field Asset Management | Atlanta, Georgia | Posted 11 Days Ago | [apply](https://invitationhomes.wd503.myworkdayjobs.com/INVH/job/Atlanta-Georgia/Intern--Field-Asset-Management_R6022) |
 | A | fall | Isaac Operations | Operations Consultant Intern (Summer 2027) | Isaac Operations | 2026-12-16 | [apply](https://jobs.ashbyhq.com/IsaacOperations/2c6ac8e6-7f49-43a7-b06e-d520b2c41e01) |
 | A | summer | Itron | Intern - Data Analytics and Automation, Finance | United States of America, Washington, Liberty Lake | Posted 21 Days Ago | [apply](https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-Washington-Liberty-Lake/Intern---Data-Analytics-and-Automation--Finance_JR103020-1) |
@@ -726,6 +712,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | JP Morgan Chase | Marketing Leadership Development Program Summer Analyst Intern | Columbus, OH, USA; New York, NY, USA | 2026-07-06 | [apply](https://simplify.jobs/jobs/click/e40b2fe6-c7b0-4e2f-9f0e-ec5fcacc2ab4) |
 | A | summer | JPMorgan Chase | 2027 Consumer & Community Banking - Risk Modeling Associate Program - Summer Internship | Wilmington, DE, United States | 2026-10-06 | [apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796061) |
 | A | summer | Jabil | Computer Systems Analyst Intern | St. Petersburg/Tampa, FL | Posted 30+ Days Ago | [apply](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Computer-Systems-Analyst-Intern_J2464586-1) |
+| A | summer | Jabil | Strategic Partnerships Intern | Austin, TX, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4502194633) |
 | A | spring | Jackie Robinson Training Center | JRTC Intern, Marketing, Retail & Athletic Operations | Vero Beach, Florida | 2026-12-17 | [apply](https://job-boards.greenhouse.io/jrtc/jobs/8498462) |
 | A | summer | Jencap | 2027 Summer Insurance Internship - Houston, TX | Houston, TX | 2026-12-04 | [apply](https://job-boards.greenhouse.io/jencapinc/jobs/5317348007) |
 | A | summer | Jencap | 2027 Summer Insurance Internship - Red Bank, NJ | Red Bank, NJ | 2026-12-04 | [apply](https://job-boards.greenhouse.io/jencapinc/jobs/5198365007) |
@@ -760,13 +747,13 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | KeyBank | Summer 2027 Key Investment Services Internship (Certified Financial Planner Track) - Gresham, OR | Gresham, OR | Posted 10 Days Ago | [apply](https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Gresham-OR/Summer-2027-Key-Investment-Services-Internship--Certified-Financial-Planner-Track----Gresham--OR_R-43468) |
 | A | summer | Kimball Electronics | Operations Intern | Kimball Electronics Indianapolis | Posted 30+ Days Ago | [apply](https://kei.wd1.myworkdayjobs.com/GlobalKimballCareers/job/Kimball-Electronics-Indianapolis/Operations-Intern_R20261582) |
 | A | fall | Kokosing | Support Operations & Equipment Group Co-op Summer 2027 | Fredericktown Office | Posted 19 Days Ago | [apply](https://kokosing.wd5.myworkdayjobs.com/Kokosing_External_Career_Site/job/Fredericktown-Office/Support-Operations---Equipment-Group-Co-op-Summer-2027_R-102367) |
-| A | summer | Kontoor Brands, Inc. | Summer Intern, Internal Audit | Greensboro, NC, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4502469920) |
 | A | summer | Kronospan | Commercial / Technical Internship | Anniston, Alabama, United States | 2026-09-23 | [apply](https://jobs.smartrecruiters.com/Kronospan/744000151390348) |
 | A | summer | Kunin Technologies | Summer Intern - Commercial | Chattanooga | 2026-10-13 | [apply](https://jobs.ashbyhq.com/kunin/544e11e8-ca0d-4bdc-831d-a3331777adb5) |
 | A | summer | L.L.Bean | Marketing Analytics Intern (Summer 2027) |  |  | [apply](https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Marketing-Analytics-Intern--Summer-2027-_JR11305) |
 | A | summer | L.L.Bean | Quality Assurance Analyst Intern (Summer 2027) | Freeport, ME |  | [apply](https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-ME/Quality-Assurance-Analyst-Intern--Summer-2027-_JR11273) |
 | A | summer | L.L.Bean | Retail Store Operations Intern (Summer 2027) | Freeport, Me |  | [apply](https://llbean.wd1.myworkdayjobs.com/LLBean_Careers/job/Freeport-Me/Retail-Store-Operations-Intern--Summer-2027-_JR11262) |
 | A | summer | LA Clippers | 2027 Business Operations Intern | Inglewood, CA | 2026-11-27 | [apply](https://www.nba.com/clippers/company/careers/openpositionlaclippers?gh_jid=4732385006) |
+| A | summer | LEARFIELD | Corporate FP&A Intern | Dallas, TX, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4502039388) |
 | A | summer | LG Electronics | Vanderbilt University x LG Electronics Summer Internship Program | Englewood Cliffs, NJ | 2026-11-17 | [apply](https://job-boards.greenhouse.io/lgelectronics/jobs/5473012008) |
 | A | spring | LLR Partners | 2027 LLR Diversity Collaborate - Summer 2028 Investment Team Internship | Philadelphia | 2026-12-14 | [apply](https://job-boards.greenhouse.io/llrpartnersjobs/jobs/4479187009) |
 | A | summer | Lakefront Biotherapeutics | Intern, Commercial Strategy | Chicago, IL | 2026-12-01 | [apply](https://job-boards.greenhouse.io/lakefrontbiotherapeuticsinc/jobs/4519069009) |
@@ -807,7 +794,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | LivaNova | Strategy and Corporate Development Intern | Remote in USA; Boston, MA, USA; Houston, TX, USA | 2026-11-16 | [apply](https://simplify.jobs/jobs/click/1c0adb93-bbf9-4dac-a85d-f7515a317449) |
 | A | summer | LivaNova | Strategy and Corporate Development Summer Intern | US_Remote | Posted 14 Days Ago | [apply](https://livanova.wd5.myworkdayjobs.com/Search/job/US_Remote/Strategy-and-Corporate-Development-Summer-Intern_JR-14987) |
 | A | summer | Live Nation Entertainment | Venue Analytics Intern | Chicago, IL, USA | Posted 30+ Days Ago | [apply](https://livenation.wd503.myworkdayjobs.com/LNExternalSite/job/Chicago-IL-USA/Venue-Analytics-Intern_JR-93773-2) |
-| A | summer | Lockheed Martin | Finance Intern | King of Prussia, PA, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4501182718) |
 | A | summer | Louis Dreyfus Company | Industrial Operations Intern | Upper Sandusky, OH, United States | 2026-09-10 | [apply](https://jobs.smartrecruiters.com/louisdreyfuscompany/744000148844249) |
 | A | summer | Louis Dreyfus Company | Industrial Operations Intern | Claypool, IN, United States | 2026-09-10 | [apply](https://jobs.smartrecruiters.com/louisdreyfuscompany/744000148843609) |
 | A | summer | Louis Dreyfus Company | Industrial Operations Intern | Grand Junction, IA, United States | 2026-09-10 | [apply](https://jobs.smartrecruiters.com/louisdreyfuscompany/744000148843519) |
@@ -819,8 +805,8 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Lucid Motors | Intern, Associate HR Systems Functional Analyst, Summer 2027 | Newark, CA, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4502336058) |
 | A | summer | Lucid Motors | Intern, IT Strategy Analyst, Summer 2027 | Newark, CA, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4502319789) |
 | A | summer | Lucid Motors | Supply Chain Intern - Business Operations, Summer 2027 | Southfield, MI | 2026-12-08 | [apply](https://lucidmotors.com/careers/search/5290872007?gh_jid=5290872007) |
-| A | summer | Lumentum | Internship - Sales Support and Market Analyst | San Jose, CA, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4493468470) |
 | A | summer | Lumentum | Internship - Sales Support and Market Analyst | USA - CA - San Jose (Ridder) | Posted 5 Days Ago | [apply](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Sales-Support-and-Market-Analyst_20261647) |
+| A | summer | M Booth | Summer 2027 Intern, Strategic Partnerships | New York, NY | 2026-12-18 | [apply](https://job-boards.greenhouse.io/mbooth/jobs/8987775002) |
 | A | spring | MODEC | People Analytics Intern | KL Eco City | Posted 18 Days Ago | [apply](https://modec.wd102.myworkdayjobs.com/ExternalCareersMalaysia/job/KL-Eco-City/People-Analytics-Intern_HRC0027296) |
 | A | summer | MSG Entertainment Holdings, LLC | Creative Operations - Summer 2027 Student Associate | New York City, NY | 2026-12-01 | [apply](https://msgentertainment.com/job/5312461007?gh_jid=5312461007) |
 | A | summer | MSG Entertainment Holdings, LLC | Strategy and Partnerships Operations - Summer 2027 Student Associate | New York City, NY | 2026-12-06 | [apply](https://msgentertainment.com/job/5308884007?gh_jid=5308884007) |
@@ -864,7 +850,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Marsh & McLennan | PhD Summer Intern | Boston, MA, USA; Washington, DC, USA; San Francisco, CA, USA | 2026-09-01 | [apply](https://simplify.jobs/jobs/click/3239235b-d0e9-495c-b8c5-c7a16f644b38) |
 | A | summer | Marshall Wace | 2027 Summer Legal & Compliance Intern | New York, NY  | 2026-10-01 | [apply](https://job-boards.greenhouse.io/mwnaintern/jobs/8859122002) |
 | A | summer | Marshall Wace | Summer Legal and Compliance Intern | New York, NY, USA | 2026-10-01 | [apply](https://simplify.jobs/jobs/click/d65f33f6-b034-44b2-ad5d-19ac827b8797) |
-| A | summer | Match Group | Technical Program Management Intern | Los Angeles, California | 2026-11-06 | [apply](https://jobs.lever.co/matchgroup/107da1ee-5b8a-4a1b-9d75-5ba3d597116c) |
 | A | summer | Mativ | Operations Finance Intern | Alpharetta, GA, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503753181) |
 | A | summer | McKesson | Finance Leadership Program Intern - Summer 2027 | USA, TX, Irving | Posted 30+ Days Ago | [apply](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-TX-Irving/Finance-Leadership-Program-Intern---Summer-2027_JR0153101) |
 | A | fall | McKesson | Operations Intern - Summer 2027 - Ruther Glen, VA | USA, VA, Ruther Glen | Posted 20 Days Ago | [apply](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-VA-Ruther-Glen/Operations-Intern---Summer-2027---Ruther-Glen--VA_JR0157211-1) |
@@ -872,7 +857,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Metivo — a Part of BASF Group | Internship - Cost Accountant Huntsville, AL | Huntsville, AL, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4502168783) |
 | A | summer | Michael Kors | Finance Intern | East Rutherford, NJ, USA; New York, NY, USA | 2026-11-09 | [apply](https://simplify.jobs/jobs/click/2dab798d-c325-4d7a-b238-149724f7546e) |
 | A | summer | Michelin | 2027 Summer Inclusion Strategy & Business Integration Intern | GREENVILLE, SC | Posted 30+ Days Ago | [apply](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/GREENVILLE-SC/XMLNAME-2027-Summer-Inclusion-Strategy---Business-Integration-Intern_R-2026029963) |
-| A | summer | MillerKnoll | Finance Intern | Holland, MI, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4503303431) |
 | A | spring | Minitab | Business Development Intern | State College, Pennsylvania, United States | 2026-11-20 | [apply](https://job-boards.greenhouse.io/minitab/jobs/8210859003) |
 | A | spring | Minitab | Sales Operations Analyst Intern | State College, Pennsylvania, United States | 2026-11-20 | [apply](https://job-boards.greenhouse.io/minitab/jobs/8200684003) |
 | A | summer | Mitsubishi UFG | 2028 Investment Banking Summer Analyst Intern | New York, NY, USA | 2026-12-08 | [apply](https://simplify.jobs/jobs/click/e355f485-5124-457a-ac78-346c4f765725) |
@@ -883,6 +867,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Mob Society | Fashion Ecommerce Internship - Business Analysis & Process Operations | Raleigh, NC, United States | 2020-04-09 | [apply](https://jobs.smartrecruiters.com/MobSociety/743999710757979) |
 | A | summer | Moderna | 2027 Intern, TMF Systems & Operations |  | Posted 10 Days Ago | [apply](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--TMF-Systems---Operations_R20220) |
 | A | fall | Moderna | Intern, Quality Assurance |  | Posted 30+ Days Ago | [apply](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Laval---Canada/Intern--Quality-Assurance_R19944) |
+| A | summer | Modexus Solutions | Accounting Intern or Accounting Part-Time | Racine, WI, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504107799) |
 | A | summer | Momentive Performance Materials | Summer 2027 Intern - Enterprise Reporting & Analytics - Data Science | US NY Niskayuna | Posted 30+ Days Ago | [apply](https://momentive.wd1.myworkdayjobs.com/MC/job/US-NY-Niskayuna/Summer-2027-Intern---Enterprise-Reporting---Analytics---Data-Science_R9807-1) |
 | A | summer | Momentive Performance Materials | Summer 2027 Intern - Strategic Project Continuous Improvement | US NY Niskayuna | Posted 30+ Days Ago | [apply](https://momentive.wd1.myworkdayjobs.com/MC/job/US-NY-Niskayuna/Summer-2027-Intern---Strategic-Project-Continuous-Improvement_R9787) |
 | A | fall | MongoDB | Tax Intern | New York, NY, USA | 2026-12-08 | [apply](https://simplify.jobs/jobs/click/48efaea5-8e23-4ac3-8eb2-88700d77da8e) |
@@ -894,17 +879,13 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Motorola Solutions | Business Systems Analyst Internship Summer 2027 | Chicago, IL | Posted 30+ Days Ago | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Business-Systems-Analyst-Internship-Summer-2027_R68572) |
 | A | summer | Motorola Solutions | Supply Chain Data Analyst Internship 2027 | Chicago, IL | Posted 30+ Days Ago | [apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Supply-Chain-Data-Analyst-Internship-2027_R68682) |
 | A | summer | Muon Space | People Operations Intern (Summer 2027) | Mountain View, CA | 2026-12-01 | [apply](https://job-boards.greenhouse.io/muonspace/jobs/5255938007) |
-| A | summer | NBCUniversal | Universal Studios Hollywood, Finance & Strategy Internship – Summer 2027 | Universal City, CALIFORNIA, United States | 2026-11-25 | [apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000163603019) |
-| A | summer | NBCUniversal | Universal Studios Hollywood, Global Brand and Commercial, Owned Channels & Commerce Internship – Summer 2027 | Universal City, CALIFORNIA, United States | 2026-11-25 | [apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000163604049) |
-| A | summer | NBCUniversal | Universal Studios Hollywood, Operations, Environmental Health & Safety Internship – Summer 2027 | Universal City, CALIFORNIA, United States | 2026-11-25 | [apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000163604659) |
 | A | summer | NVIDIA | Cost Accountant Intern, Global Operations and Manufacturing - Summer 2027 | US, CA, Santa Clara | Posted 5 Days Ago | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Cost-Accountant-Intern--Global-Operations-and-Manufacturing---Summer-2027_JR2028934-1) |
 | A | summer | NVIDIA | Financial Analyst Intern, Hardware FP&A - Summer 2027 | US, CA, Santa Clara | Posted 5 Days Ago | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Financial-Analyst-Intern--Hardware-FP-A---Summer-2027_JR2029523-1) |
 | A | summer | NVIDIA | Go-to-Market Strategy Intern - Summer 2027 | 2 Locations | Posted 5 Days Ago | [apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/France-Courbevoie/Go-to-Market-Strategy-Intern_JR2029657) |
 | A | summer | National Information Solutions Cooperative (NISC) | Intern - Customer Care & Billing Support (Energy) | Lake Saint Louis, MO | 2026-11-06 | [apply](https://job-boards.greenhouse.io/nisc/jobs/8193381) |
 | A | summer | National Information Solutions Cooperative (NISC) | Intern - Operations Support | Lake Saint Louis, MO | 2026-11-06 | [apply](https://job-boards.greenhouse.io/nisc/jobs/8193359) |
-| A | summer | National Life Group | Actuarial Systems Intern - Summer 2027 | Addison, TX; Montpelier, VT | 2026-12-17 | [apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4556489009) |
-| A | summer | National Life Group | Affiliated Distribution Strategy & Marketing Intern – Summer 2027 | Montpelier, VT | 2026-12-17 | [apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4390937009) |
-| A | summer | National Life Group | Financial Reporting Intern – Summer 2027 | Addison, TX; Montpelier, VT | 2026-12-17 | [apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4405054009) |
+| A | summer | National Life Group | Affiliated Distribution Strategy & Marketing Intern – Summer 2027 | Montpelier, VT | 2026-12-18 | [apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4390937009) |
+| A | summer | National Life Group | Financial Reporting Intern – Summer 2027 | Addison, TX; Montpelier, VT | 2026-12-18 | [apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4405054009) |
 | A | spring | Nationwide | 2027 Corporate Tax Winter-Spring Internship |  |  | [apply](https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Ohio---Columbus-One-Nationwide-Plaza/XMLNAME-2027-Corporate-Tax-Winter-Spring-Internship_099981) |
 | A | summer | Nationwide | Summer 2027 State Product Analyst Intern - Personal Lines |  |  | [apply](https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Iowa---Des-Moines-1100-Locust-Street/Summer-2027-State-Product-Analyst-Intern---Personal-Lines_099794) |
 | A | summer | Neighbor | FP&A Intern (Summer 2027) | Lehi, UT | 2026-10-15 | [apply](https://jobs.lever.co/neighbor/7ed377a8-69c3-4882-8b91-10ff6c891c50) |
@@ -925,6 +906,8 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Nissan Motor Co., Ltd. | People Analytics Intern - Summer 2027 - Franklin, TN | Franklin, Tennessee - United States of America | Posted 30+ Days Ago | [apply](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/People-Analytics-Intern---Summer-2027---Franklin--TN_R00214301) |
 | A | summer | Nissan Motor Co., Ltd. | Tax Technology Intern - Summer 2027 - Franklin, TN | Franklin, Tennessee - United States of America | Posted 30+ Days Ago | [apply](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Tax-Technology-Intern---Summer-2027---Franklin--TN_R00214237) |
 | A | summer | Nissan Motor Co., Ltd. | Treasury Intern - Summer 2027 - Franklin, HQ | Franklin, Tennessee - United States of America | Posted 30+ Days Ago | [apply](https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Treasury-Intern---Summer-2027---Franklin--HQ_R00214235) |
+| A | summer | Nissan Motor Corporation | Aftersales Business Planning Intern - Summer 2027 - Franklin, TN | Franklin, TN, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4479836438) |
+| A | summer | Nissan Motor Corporation | Cross Car Line Feature Strategy Intern - Summer 2027 - Franklin, TN | Franklin, TN, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4480386529) |
 | A | summer | Northwestern Mutual | Actuarial Summer Internship | Milwaukee, WI, United States | 2017-08-28 | [apply](https://jobs.smartrecruiters.com/northwesternmutual/743999658679004) |
 | A | fall | Northwestern Mutual | Public Investments Quantitative Analyst Intern, Summer 2027 | Milwaukee, WI Corporate | Posted 6 Days Ago | [apply](https://northwesternmutual.wd5.myworkdayjobs.com/CORPORATE-CAREERS/job/Milwaukee-WI-Corporate/Public-Investments-Quantitative-Analyst-Intern--Summer-2027_JR-45807) |
 | A | summer | Novacore | Business Analytics Intern | Conshohocken-PA | Posted 25 Days Ago | [apply](https://nsminc.wd1.myworkdayjobs.com/Novacore_Careers/job/Conshohocken-PA/Business-Analytics-Intern_JR-000105) |
@@ -937,6 +920,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | OCC | Summer Intern - Enterprise Project Management Office | Chicago - 125 S Franklin | Posted 30+ Days Ago | [apply](https://theocc.wd5.myworkdayjobs.com/careers/job/Chicago---125-S-Franklin/Summer-Intern---Enterprise-Project-Management-Office_REQ-4851) |
 | A | summer | OCC | Summer Intern - Market Risk | Chicago - 125 S Franklin | Posted 30+ Days Ago | [apply](https://theocc.wd5.myworkdayjobs.com/careers/job/Chicago---125-S-Franklin/Summer-Intern---Market-Risk_REQ-4889) |
 | A | summer | OCC | Summer Intern – Credit Risk Management | Chicago - 125 S Franklin | Posted 30+ Days Ago | [apply](https://theocc.wd5.myworkdayjobs.com/careers/job/Chicago---125-S-Franklin/Summer-Intern---Credit-Risk-Management_REQ-4841) |
+| A | summer | OLI | Finance Summer Intern | Parsippany, NJ, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503228677) |
 | A | summer | Obra Capital | 2027 Summer Analyst, Operations | New York, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503743363) |
 | A | summer | Obra Capital | Summer Analyst Intern | New York, NY, USA | 2026-12-09 | [apply](https://simplify.jobs/jobs/click/c3163975-3971-414b-a11a-a881cc774ab1) |
 | A | summer | Obra Capital, Inc | 2027 Summer Analyst, Corporate Accounting | New York, NY, USA | 2026-12-09 | [apply](https://job-boards.greenhouse.io/obracapitalinc/jobs/4545580009) |
@@ -950,12 +934,10 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Omterra | Finance/Accounting Intern - Summer 2027 | Orlando, FL, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4502455484) |
 | A | spring | OneMain Financial | Accounting Intern | Irving, TX | Posted 30+ Days Ago | [apply](https://myhrhome.wd1.myworkdayjobs.com/OneMainCareers/job/Irving-TX/Intern_R2609-52605) |
 | A | spring | OneMain Financial | Finance Analyst Intern | New York, NY, USA; Baltimore, MD, USA | 2026-12-14 | [apply](https://simplify.jobs/jobs/click/713d0392-02bc-419a-838a-d666c9855a20) |
-| A | spring | OneMain Financial | SOX Accounting Intern | Irving, TX, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4494105599) |
 | A | spring | OneMain Financial | SOX Accounting Intern | Irving, TX | Posted 7 Days Ago | [apply](https://myhrhome.wd1.myworkdayjobs.com/OneMainCareers/job/Irving-TX/SOX-Accounting-Intern_R2611-53285) |
-| A | summer | OpenSesame | Accounting & Finance Internship - Summer 2027 | Remote | 2026-12-09 | [apply](https://boards.greenhouse.io/opensesame/jobs/8418223?gh_jid=8418223) |
-| A | summer | OpenSesame | Sales Operations Internship - Summer 2027 | Remote | 2026-12-09 | [apply](https://boards.greenhouse.io/opensesame/jobs/8417908?gh_jid=8417908) |
+| A | summer | OpenSesame | Accounting & Finance Internship - Summer 2027 | Remote | 2026-12-18 | [apply](https://boards.greenhouse.io/opensesame/jobs/8418223?gh_jid=8418223) |
+| A | summer | OpenSesame | Sales Operations Internship - Summer 2027 | Remote | 2026-12-18 | [apply](https://boards.greenhouse.io/opensesame/jobs/8417908?gh_jid=8417908) |
 | A | summer | Origin Bank | Commercial Lending Intern | Ridgeland, MS, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503295741) |
-| A | summer | Origin Bank | Commercial Lending Intern | Mobile Metropolitan Area | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503403268) |
 | A | summer | Origin Bank | Commercial Lending Intern | Monroe, LA | Posted 18 Days Ago | [apply](https://originbank.wd1.myworkdayjobs.com/Careers/job/Monroe-LA/Commercial-Lending-Intern_R-2557-2) |
 | A | summer | Origin Bank | Commercial Lending Intern | Ruston, LA | Posted 18 Days Ago | [apply](https://originbank.wd1.myworkdayjobs.com/Careers/job/Ruston-LA/Commercial-Lending-Intern_R-2558-2) |
 | A | summer | Origin Bank | Operations Intern | Ruston, LA | Posted 17 Days Ago | [apply](https://originbank.wd1.myworkdayjobs.com/Careers/job/Ruston-LA/Operations-Intern_R-2559-1) |
@@ -977,7 +959,9 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | PTC | Business Process Internal Audit Intern (Summer 2027) | Boston, MA, USA | Posted 17 Days Ago | [apply](https://ptc.wd1.myworkdayjobs.com/PTC/job/Boston-MA-USA/Internal-Audit-Intern_JR113081) |
 | A | summer | PTC | IT Internal Audit Intern (Summer 2027) | Boston, MA, USA | Posted 17 Days Ago | [apply](https://ptc.wd1.myworkdayjobs.com/PTC/job/Boston-MA-USA/Internal-Audit-Intern--Summer-2027-_JR113082) |
 | A | summer | Palantir | Finance Operator Intern | New York, NY, USA | 2026-10-31 | [apply](https://simplify.jobs/jobs/click/1cee65ce-cb43-45b4-88c1-02bb9887dd7a) |
+| A | summer | Palantir Technologies | Finance Operator Intern | New York, NY, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4485164887) |
 | A | summer | PanAgora | Summer Intern | Boston, MA, USA | 2026-12-04 | [apply](https://simplify.jobs/jobs/click/0855013d-0357-40e3-a877-d2d96c88f7d5) |
+| A | spring | Parkland Corporation | Co-Op Commercial Systems | Newtown Square, PA, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4504188360) |
 | A | fall | Pentair | Finance Leadership Development Internship Program – Summer 2027 | Golden Valley, MN | Posted 30+ Days Ago | [apply](https://pentair.wd5.myworkdayjobs.com/Pentair_Careers/job/Golden-Valley-MN/Finance-Leadership-Development-Internship-Program---Summer-2027_R23698) |
 | A | summer | Pentair | Human Resources Leadership Development Internship Program – Summer 2027 | Golden Valley, MN | Posted 28 Days Ago | [apply](https://pentair.wd5.myworkdayjobs.com/Pentair_Careers/job/Golden-Valley-MN/Human-Resources-Leadership-Development-Intern-Program---Summer-2027_R23699) |
 | A | summer | Pentair | IT & Cybersecurity Leadership Development Internship Program -  Summer 2027 | Golden Valley, MN | Posted 30+ Days Ago | [apply](https://pentair.wd5.myworkdayjobs.com/Pentair_Careers/job/Golden-Valley-MN/IT---Cybersecurity-Leadership-Development-Internship-Program----Summer-2027_R23700) |
@@ -989,7 +973,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Perpay | Finance Internship, Summer 2027 | Philadelphia, Pennsylvania, United States | 2026-09-10 | [apply](https://job-boards.greenhouse.io/perpay/jobs/4536787007) |
 | A | summer | Petco | Intern, Accounting – Accounts Payable  | SSC | Posted 30+ Days Ago | [apply](https://petco.wd504.myworkdayjobs.com/External/job/SSC/Intern--Accounting---Accounts-Payable-_R377741) |
 | A | summer | Petco | Intern, Accounting – Inventory Accounting  | SSC | Posted 30+ Days Ago | [apply](https://petco.wd504.myworkdayjobs.com/External/job/SSC/Intern--Accounting---Inventory-Accounting-_R377734) |
-| A | fall | Phillips 66 | 2027 University MBA Intern | Houston, TX, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4471556104) |
 | A | fall | Phillips Medisize | Phillips Medisize Accounting & Finance Intern Summer 2027 | Hudson, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4459241086) |
 | A | spring | Pika | Growth Analytics Intern, Applied AI | Palo Alto HQ | 2026-12-18 | [apply](https://jobs.ashbyhq.com/pika/07a2b29b-2b3e-49ab-8faf-83a63b796153) |
 | A | summer | Piper Sandler | 2027 Campus Recruiting - Investment Banking Summer Associate - Charlotte | Charlotte #2, NC | Posted 11 Days Ago | [apply](https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Charlotte-2-NC/XMLNAME-2027-Campus-Recruiting---Investment-Banking-Summer-Associate---Charlotte_R-100658) |
@@ -1005,12 +988,11 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Piper Sandler | Investment Banking Summer Analyst Intern | New York, NY, USA | 2026-12-01 | [apply](https://simplify.jobs/jobs/click/dd7b06fb-fc9e-4bf9-b407-9570ea6e7535) |
 | A | summer | Piper Sandler | Investment Banking Summer Associate Intern | San Francisco, CA, USA; Chicago, IL, USA; New York, NY, USA | 2026-12-18 | [apply](https://simplify.jobs/jobs/click/b4ec6874-c209-4073-bf3a-dc70d08b698e) |
 | A | summer | Pivotal | Internship, Supply Chain Analyst (Summer 2027) | Palo Alto, CA | 2026-11-21 | [apply](https://jobs.lever.co/pivotal/711d6c44-a1f9-4ab4-943f-b6e8d53194be) |
-| A | summer | Planet Labs | Intern, Finance & Accounting | San Francisco, CA | 2026-12-11 | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458238) |
-| A | summer | Planet Labs | Intern, Financial Planning & Analysis | San Francisco, CA | 2026-12-10 | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8460730) |
-| A | summer | Planet Labs | Intern, Inventory and Procurement Operations | San Francisco, CA | 2026-12-08 | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458233) |
-| A | summer | Planet Labs | Intern, Space Operations - Collection Planning | San Francisco, CA | 2026-12-11 | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458225) |
+| A | summer | Planet Labs | Intern, Finance & Accounting | San Francisco, CA | 2026-12-18 | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458238) |
+| A | summer | Planet Labs | Intern, Financial Planning & Analysis | San Francisco, CA | 2026-12-18 | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8460730) |
+| A | summer | Planet Labs | Intern, Inventory and Procurement Operations | San Francisco, CA | 2026-12-18 | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458233) |
+| A | summer | Planet Labs | Intern, Space Operations - Collection Planning | San Francisco, CA | 2026-12-18 | [apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458225) |
 | A | summer | Plante Moran | 2027 Governmental Accounting Practice Summer Intern | 7 Locations | Posted 30+ Days Ago | [apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Southfield/XMLNAME-2027-Governmental-Accounting-Practice-Summer-Intern_JR-03325) |
-| A | summer | Plante Moran | 2027 Summer Healthcare Strategy & Operations Consulting Intern | Southfield, MI, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4460225267) |
 | A | summer | Plante Moran | 2027 Summer Healthcare Strategy & Operations Consulting Intern | Southfield | Posted 30+ Days Ago | [apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Southfield/XMLNAME-2027-Summer-Healthcare-Strategy---Operations-Consulting-Intern_JR-03217) |
 | A | summer | Plante Moran | 2027 Summer Wealth Management Marketing Intern | 2 Locations | Posted 30+ Days Ago | [apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Southfield/XMLNAME-2027-Wealth-Management-Marketing-Summer-Intern_JR-03244) |
 | A | summer | Plante Moran | 2028 PMCF Investment Banking Summer Analyst | 4 Locations | Posted 30+ Days Ago | [apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Southfield/XMLNAME-2028-PMCF-Investment-Summer-Analyst_JR-03424) |
@@ -1025,8 +1007,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Port Authority NY NJ | Summer Intern | New York, NY, USA | 2026-12-16 | [apply](https://simplify.jobs/jobs/click/aa859188-4497-4c33-a285-a789d23f4d33) |
 | A | summer | Precision AQ | Market Access Consulting Intern | New York, NY, USA | 2026-09-22 | [apply](https://simplify.jobs/jobs/click/b203931a-94dd-443b-9bc1-8f4c06db045a) |
 | A | summer | Precision AQ | Summer 2027 Internship, Market Access Consulting | New York, NY, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4469059284) |
-| A | summer | Precision Medicine Group | Summer 2027 Internship, Market Access Consulting | New York, NY, USA | 2026-12-11 | [apply](https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6205777004) |
-| A | summer | Primerica Advisors | Investment Advisory Intern | Jacksonville, FL, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503902185) |
+| A | summer | Precision Medicine Group | Summer 2027 Internship, Market Access Consulting | New York, NY, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4469060267) |
 | A | spring | Procter & Gamble | Analytics & Insights Intern | Fayetteville, NC, USA; Boston, MA, USA; Cumberland, MD, USA | 2026-08-24 | [apply](https://simplify.jobs/jobs/click/52c891fd-d3b9-4e2c-9077-490ebf43f898) |
 | A | summer | Procter & Gamble | Design Co-op Summer 2027 | CINCINNATI, Ohio, United States of America | 2026-10-15 | [apply](https://www.pgcareers.com/global/en/job/R000159711/design-co-op-summer-2027) |
 | A | summer | Procter & Gamble | Procter & Gamble - Sales Internship - Summer 2027 | CINCINNATI, Ohio, United States of America | 2026-10-01 | [apply](https://www.pgcareers.com/global/en/job/R000157756/procter-gamble-sales-internship-summer-2027) |
@@ -1049,8 +1030,8 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | RCLCO | 2027 Summer Intern, Investments & Portfolio Management | Los Angeles | 2026-11-19 | [apply](https://job-boards.greenhouse.io/rclco/jobs/8243963) |
 | A | summer | RCLCO | 2027 Summer Intern, Real Estate Economics & Consulting | Washington, D.C. | 2026-12-07 | [apply](https://job-boards.greenhouse.io/rclco/jobs/8266046) |
 | A | spring | REGENT | Commercial Business Development, Data Intern (Spring Co-Op/Summer) | North Kingstown, Rhode Island, USA | 2026-11-03 | [apply](https://jobs.ashbyhq.com/REGENT/c32af35c-d7bc-4124-834b-7d35cf51dc7b) |
-| A | summer | RF-SMART | Product Strategy Intern - Summer 2027 | Jacksonville, Florida, United States | 2026-11-03 | [apply](https://job-boards.greenhouse.io/rfsmart/jobs/5409030008) |
-| A | summer | RF-SMART | Supply Chain Analyst Internship- Summer 2027 | Highlands Ranch, Colorado, United States | 2026-12-08 | [apply](https://job-boards.greenhouse.io/rfsmart/jobs/5437729008) |
+| A | summer | RF-SMART | Product Strategy Intern - Summer 2027 | Jacksonville, Florida, United States | 2026-12-19 | [apply](https://job-boards.greenhouse.io/rfsmart/jobs/5409030008) |
+| A | summer | RF-SMART | Supply Chain Analyst Internship- Summer 2027 | Highlands Ranch, Colorado, United States | 2026-12-19 | [apply](https://job-boards.greenhouse.io/rfsmart/jobs/5437729008) |
 | A | summer | RLI | Internal Audit Intern - Spring & Summer 2027 (Peoria, IL) | Peoria, IL | Posted 25 Days Ago | [apply](https://rlicorp.wd1.myworkdayjobs.com/RLI_Corp_Careers/job/Peoria-IL/Internal-Audit-Intern---Spring---Summer-2027--Peoria--IL-_R1895) |
 | A | summer | RTX | Finance Intern (Summer 2027) | US-MA-TEWKSBURY-TB4 ~ 836 North St ~ INNOVATION BLDG | Posted Today | [apply](https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-MA-TEWKSBURY-TB4--836-North-St--INNOVATION-BLDG/Finance-Intern--Summer-2027-_01890399) |
 | A | summer | RWE | Business Development Analyst Intern, Flexible Generation, Summer 2027 | Austin, TX, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4495222190) |
@@ -1072,6 +1053,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Revelyst | Finance AI Process Innovation Intern | Irvine, CA | Posted 12 Days Ago | [apply](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Finance-AI-Process-Innovation-Intern_R0013665-1) |
 | A | summer | Revelyst | IT (Business Intelligence) AI Process Innovation Intern | Irvine, CA | Posted 12 Days Ago | [apply](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/IT--Business-Intelligence--AI-Process-Innovation-Intern_R0013666) |
 | A | summer | Revelyst | Operations AI Process Innovation Intern | Irvine, CA | Posted 12 Days Ago | [apply](https://revelyst.wd1.myworkdayjobs.com/EXTERNAL_REVELYST/job/Irvine-CA/Operations-AI-Process-Innovation-Intern_R0013664) |
+| A | summer | Revolution Medicines | Intern, R&D Information Operations, Research Informatics | Redwood City, California, United States | 2026-12-18 | [apply](https://www.revmed.com/careers-list/?gh_jid=8238215003) |
 | A | summer | Riot Games | Insights Analyst Intern, League of Legends - Summer 2027 | Los Angeles, USA | 2026-11-23 | [apply](https://www.riotgames.com/en/work-with-us/job/8356372?gh_jid=8356372) |
 | A | spring | Risepoint | Analytics Solutions Co-Op | US - Remote | Posted 30+ Days Ago | [apply](https://risepoint.wd503.myworkdayjobs.com/Risepoint/job/US---Remote/Analytics-Solutions-Co-Op_JR101354) |
 | A | spring | Risepoint | Analytics Solutions Co-op | Remote in USA | 2026-09-29 | [apply](https://simplify.jobs/jobs/click/1927bdd4-ffdb-4411-8c24-cecfa68257d1) |
@@ -1100,11 +1082,11 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | spring | Roc Nation | Digital Marketing & Strategy Intern | New York, NY, USA | 2026-12-09 | [apply](https://simplify.jobs/jobs/click/afb9faaa-fc80-49df-a21d-16f74bdec541) |
 | A | summer | Roche | 2027 Summer Intern - Service Data and Analytics | Indianapolis | Posted 7 Days Ago | [apply](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Indianapolis/XMLNAME-2027-Summer-Intern---Service-Data-and-Analytics_202611-129686) |
 | A | summer | Rocket Companies | Digital Strategy & Creator Intern - Summer 2027 | Detroit, MI | Posted 12 Days Ago | [apply](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Digital-Strategy---Creator-Intern---Summer-2027_R-085131) |
-| A | spring | Rocket Lab | Export Compliance Intern Spring 2027 | Long Beach, CA | 2026-12-15 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/8013534003) |
-| A | summer | Rocket Lab | Government Operations Intern Summer 2027 | Washington, DC | 2026-12-15 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7992754003) |
-| A | summer | Rocket Lab | Propulsion Analyst Intern Summer 2027 | Long Beach, CA | 2026-12-15 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7986820003) |
-| A | spring | Rocket Lab | Security Analyst Intern Spring 2027 | Long Beach, CA | 2026-12-15 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7986954003) |
-| A | summer | Rocket Lab | Security Analyst Intern Summer 2027 | Albuquerque, NM | 2026-12-14 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7986874003) |
+| A | spring | Rocket Lab | Export Compliance Intern Spring 2027 | Long Beach, CA | 2026-12-18 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/8013534003) |
+| A | summer | Rocket Lab | Government Operations Intern Summer 2027 | Washington, DC | 2026-12-18 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7992754003) |
+| A | summer | Rocket Lab | Propulsion Analyst Intern Summer 2027 | Long Beach, CA | 2026-12-18 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7986820003) |
+| A | spring | Rocket Lab | Security Analyst Intern Spring 2027 | Long Beach, CA | 2026-12-18 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7986954003) |
+| A | summer | Rocket Lab | Security Analyst Intern Summer 2027 | Albuquerque, NM | 2026-12-18 | [apply](https://job-boards.greenhouse.io/rocketlab/jobs/7986874003) |
 | A | spring | Rolls-Royce | Intern, Customer Operations | Seletar (SG-SE) | Posted 13 Days Ago | [apply](https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Seletar-SG-SE/Intern--Customer-Operations_JR6158189) |
 | A | spring | Rolls-Royce | Intern, Human Resources and Compliance | Tukang | Posted 13 Days Ago | [apply](https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Tukang/Intern--Human-Resources-and-Compliance_JR6158161) |
 | A | summer | Rosendin | 2027 Summer Internship - Business Development (Anaheim, California) | Office CA Southern California | Posted 17 Days Ago | [apply](https://rosendin.wd1.myworkdayjobs.com/Careers/job/Office-CA-Southern-California/XMLNAME-2027-Summer-Internship---Business-Development--Anaheim--California-_JR107321) |
@@ -1121,7 +1103,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Ryan | Summer 2027 Intern, Personal Property Tax | Overland Park KS | Posted 12 Days Ago | [apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Overland-Park/Summer-2027-Intern--Personal-Property-Tax_R0020774-1) |
 | A | summer | Ryan | Summer 2027 Intern, Personal Property Tax | La Palma CA | Posted 13 Days Ago | [apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/La-Palma/Summer-2027-Intern--Personal-Property-Tax_R0020369-2) |
 | A | summer | Ryan | Summer 2027 Intern, R&E Tax Credits | Washington DC | Posted 30+ Days Ago | [apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Washington/Summer-2027-Intern--R-E-Tax-Credits_R0020727-1) |
-| A | summer | Ryan | Summer 2027 Intern, Real Property Tax | Scottsdale, AZ, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4502438279) |
 | A | summer | Ryan | Summer 2027 Intern, Real Property Tax | Sacramento CA | Posted 14 Days Ago | [apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Sacramento/Summer-2027-Intern--Real-Property-Tax_R0020746-1) |
 | A | summer | Ryan | Summer 2027 Intern, Real Property Tax | Irvine CA | Posted 13 Days Ago | [apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Irvine/Summer-2027-Intern--Real-Property-Tax_R0020744-1) |
 | A | summer | Ryan | Summer 2027 Intern, Real Property Tax | Atlanta GA | Posted 13 Days Ago | [apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Atlanta/Summer-2027-Intern--Real-Property-Tax_R0020736-1) |
@@ -1139,6 +1120,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Ryan | Summer 2027 Tax Consulting Intern - Canada | 5 Locations | Posted 17 Days Ago | [apply](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Mississauga/Summer-2027-Tax-Consulting-Intern---Canada_R0020613-1) |
 | A | summer | Ryan Specialty | Brokerage Operations Intern | 3 Locations | Posted 19 Days Ago | [apply](https://ryansg.wd5.myworkdayjobs.com/Ryan_Specialty_Career_Site/job/Chicago---Illinois---Madison/Brokerage-Operations-Intern_JR26-5512) |
 | A | summer | S&P Global | Ratings Analytical Intern | New York, NY, USA | 2026-09-23 | [apply](https://simplify.jobs/jobs/click/3e19aad4-4688-459e-9ed4-ec6cd2870066) |
+| A | summer | S&P Global | Ratings Analytical Intern - Americas | New York, NY, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4469493941) |
 | A | summer | S&P Global | Summer Intern | New York, NY, USA | 2026-12-11 | [apply](https://simplify.jobs/jobs/click/68979740-b33f-4723-9987-a1d36e175bff) |
 | A | fall | S&P Global | Summer Intern, Commercial Strategy | New York, NY | Posted 21 Days Ago | [apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Summer-Intern--Commercial-Strategy_332621-1) |
 | A | summer | S&P Global | Summer Intern, Fixed Income Pricing | New York, NY | Posted 11 Days Ago | [apply](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Summer-Intern--Fixed-Income-Pricing_332613-2) |
@@ -1149,6 +1131,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | S&T Bank | Intern- Credit Administration | Main Office | Posted Today | [apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern--Credit-Administration_R-1804) |
 | A | summer | S&T Bank | Intern-Accounting | Main Office | Posted Today | [apply](https://stbancorp.wd5.myworkdayjobs.com/ST_Bank_Careers/job/Main-Office/Intern-Accounting_R-1808) |
 | A | summer | SAIC | Business Management Summer Intern | Reston, VA, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503738264) |
+| A | summer | SAIC | Business Management Summer Intern | Virginia, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503722875) |
 | A | summer | SAIC | Business Management Summer Intern | Alabama, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503732562) |
 | A | summer | SCOR | Executive Risks Intern | New York, NY, USA | 2026-09-10 | [apply](https://simplify.jobs/jobs/click/b32c0524-66b4-49ae-bd12-39a9d88fc301) |
 | A | spring | SI Group | Environmental, Health & Safety Co-op | Morgantown, WV, USA | 2026-11-23 | [apply](https://simplify.jobs/jobs/click/3699dc30-cb89-4166-bf4f-fd3c1c4ad9e7) |
@@ -1158,26 +1141,23 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Saab, Inc. | Program Management Co-Op (Summer 2027) | East Syracuse, NY (Aspen Park) | Posted 7 Days Ago | [apply](https://saabusa.wd1.myworkdayjobs.com/Saab_careers/job/East-Syracuse-NY-Aspen-Park/Program-Management-Co-Op--Summer-2027-_R-03330-1) |
 | A | summer | SageSure | Carrier Operations Intern (Operations) | Jersey City, New Jersey, United States | 2026-12-11 | [apply](https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719406006) |
 | A | summer | Salesforce | Summer 2027 Intern - Finance Operations Associate | Atlanta, GA, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503220428) |
-| A | summer | Salesforce | Summer 2027 Intern - Finance Operations Associate | Indianapolis, IN, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503228071) |
 | A | summer | Salesforce | Summer 2027 Intern - Product Solutions & Strategy: Financial Services | California - San Francisco | Posted Today | [apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Solutions---Strategy--Financial-Services_JR369852-1) |
 | A | summer | Samsung Electronics | Business Intelligence & Data Analytics Intern | 6625 Excellence Way, Plano, TX, USA | Posted 24 Days Ago | [apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Business-Intelligence---Data-Analytics-Intern_R121949) |
 | A | summer | Samsung Electronics | Summer Intern - DA eCommerce (B2B & Parts Strategy) | 6625 Excellence Way, Plano, TX, USA | Posted 22 Days Ago | [apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Summer-Intern---DA-eCommerce--B2B---Parts-Strategy-_R121992) |
-| A | summer | Santander | 2028 Investment Banking Summer Analyst - Los Angeles | Los Angeles, CA, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4494449960) |
-| A | summer | Santander | 2028 Investment Banking Summer Analyst Program – San Francisco | San Francisco, CA, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4494454858) |
+| A | summer | Samsung Research America (SRA) | 2027 Summer Intern, Tech Incubation & Acceleration | Mountain View, CA, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4502318179) |
 | A | summer | Santander | Investment Banking Summer Analyst Intern | New York, NY, USA | 2026-11-23 | [apply](https://simplify.jobs/jobs/click/d2a0d85d-bd8e-42be-9dc3-5bc8595bdd9f) |
 | A | summer | Santander | Marketing Analyst Intern | Boston, MA, USA | 2026-12-14 | [apply](https://simplify.jobs/jobs/click/4167dd17-ed5b-424a-bdbe-b6e9dfb65412) |
 | A | summer | Santander | Marketing Summer Analyst Intern | New York, NY, USA | 2026-12-14 | [apply](https://simplify.jobs/jobs/click/7af70b35-ae68-465c-912e-2d16bb304242) |
 | A | spring | Saputo | Intern, Finance - Continuous Improvement - January 2027 | Montréal, QC | Posted 5 Days Ago | [apply](https://saputo.wd5.myworkdayjobs.com/Saputo_External_Careers/job/Montral-QC/Stagiaire--Transformation---Amlioration-continue_JR68496) |
+| A | summer | Schneider Downs | 2028 Audit Summer Intern | Pittsburgh, PA, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4488092460) |
 | A | summer | Schneider Downs | 2028 Audit Summer Intern | Columbus, OH, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4488084805) |
 | A | summer | Schneider Downs | 2028 Audit Summer Intern | Columbus, Ohio, United States | 2026-11-16 | [apply](https://job-boards.greenhouse.io/schneiderdowns/jobs/4482408009) |
-| A | summer | Schneider Downs | 2028 Audit Summer Intern  | Pittsburgh, Pennsylvania, United States | 2026-11-16 | [apply](https://job-boards.greenhouse.io/schneiderdowns/jobs/4480065009) |
-| A | summer | Schneider Downs | 2028 Tax Summer Intern | Pittsburgh, PA, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4488102158) |
+| A | summer | Schneider Downs | 2028 Tax Summer Intern | Pittsburgh, Pennsylvania, United States | 2026-11-16 | [apply](https://job-boards.greenhouse.io/schneiderdowns/jobs/4483074009) |
 | A | summer | Schneider Downs | 2028 Tax Summer Intern | Columbus, Ohio, United States | 2026-11-16 | [apply](https://job-boards.greenhouse.io/schneiderdowns/jobs/4483090009) |
 | A | summer | Schonfeld | 2027 Business Analytics Intern | New York, New York, United States | 2026-12-17 | [apply](https://job-boards.greenhouse.io/schonfeld/jobs/8171703) |
 | A | summer | Schonfeld | 2027 Compensation Accounting Intern | New York, New York, United States | 2026-12-17 | [apply](https://job-boards.greenhouse.io/schonfeld/jobs/8171705) |
 | A | summer | Schonfeld | 2027 Core Operations Intern | Miami, Florida, United States | 2026-12-17 | [apply](https://job-boards.greenhouse.io/schonfeld/jobs/8172070) |
 | A | summer | Schonfeld | 2027 Cybersecurity Operations Intern | New York, New York, United States | 2026-12-17 | [apply](https://job-boards.greenhouse.io/schonfeld/jobs/8171696) |
-| A | summer | Schonfeld | 2027 Equity Middle Office Operations Intern | Greenwich, CT, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503793173) |
 | A | summer | Schonfeld | 2027 Equity Middle Office Operations Intern | Greenwich, Connecticut, United States | 2026-12-17 | [apply](https://job-boards.greenhouse.io/schonfeld/jobs/8498226) |
 | A | summer | Schreiber Foods | Quality Assurance Intern (Summer 2027) | West Bend, WI | Posted 30+ Days Ago | [apply](https://schreiberfoods.wd115.myworkdayjobs.com/Schreiber_Careers/job/West-Bend-WI/Quality-Assurance-Intern--Summer-2027-_R0037333) |
 | A | summer | Scotiabank | 2027 Mortgage Capital Markets Summer Analyst - Houston | Houston, TX, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4502912768) |
@@ -1230,7 +1210,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | SouthState | Summer 2027 Commercial Banking Intern: Miami, FL | Miami | Posted 30+ Days Ago | [apply](https://southstatebank.wd5.myworkdayjobs.com/External/job/Miami/Summer-2027-Commercial-Banking-Intern--Miami--FL_R-06315-1) |
 | A | summer | SouthState | Summer 2027 Core Banking Intern (Remote) | Remote Opportunity - VA, NC, SC, GA,  FL, AL, TX, & CO | Posted 30+ Days Ago | [apply](https://southstatebank.wd5.myworkdayjobs.com/External/job/Remote-Opportunity---VA-NC-SC-GA--FL-AL-TX--CO/Summer-2027-Core-Banking-Intern--Remote-_R-06297) |
 | A | summer | SouthState | Summer 2027 Digital Banking Intern (Remote) | Remote Opportunity - VA, NC, SC, GA,  FL, AL, TX, & CO | Posted 30+ Days Ago | [apply](https://southstatebank.wd5.myworkdayjobs.com/External/job/Remote-Opportunity---VA-NC-SC-GA--FL-AL-TX--CO/Summer-2027-Digital-Banking-Intern--Remote-_R-06300-1) |
-| A | summer | Southern Poverty Law Center | Intern, IT Project Management (Summer 2027) | Montgomery, AL; Atlanta, GA | 2026-11-19 | [apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8955692002) |
 | A | spring | SpaceX | Spring 2027 Business Operations Internship/Co-op | Flexible - Any SpaceX Site | 2026-12-12 | [apply](https://boards.greenhouse.io/spacex/jobs/8621770002?gh_jid=8621770002) |
 | A | summer | SpaceX | Summer 2027 Business Operations Internship/Co-op | Flexible - Any SpaceX Site | 2026-12-12 | [apply](https://boards.greenhouse.io/spacex/jobs/8621771002?gh_jid=8621771002) |
 | A | summer | SpartanNash | Business Development & Analytics Intern - Summer 2027 | Norfolk, VA, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4486077594) |
@@ -1247,7 +1226,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | spring | State Street | AI Security & Cybersecurity, Technology Intern - Full-time Internship (Jan -June 2027) | Austin | 2026-12-16 | [apply](https://careers.statestreet.com/global/en/job/R-801284/ai-security-cybersecurity-technology-intern-full-time-internship-jan-june-2027) |
 | A | spring | State Street | Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027) | Quincy | 2026-12-16 | [apply](https://careers.statestreet.com/global/en/job/R-801091/cyber-security-operations-center-analyst-full-time-internship-jan-june-2027) |
 | A | spring | State Street | Global End User Experience - Workplace Technology Analyst, Full-time Internship (Jan - June 2027) | Quincy | 2026-11-24 | [apply](https://careers.statestreet.com/global/en/job/R-801461/global-end-user-experience-workplace-technology-analyst-full-time-internship-jan) |
-| A | spring | State Street | Global End User Experience - Workplace Technology Analyst, Full-time Internship (Jan - June 2027) | Quincy, MA, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4494190326) |
 | A | spring | State Street | Project Management Office Intern - Full-time Internship (Jan - June 2027) | Irvine, California | Posted 6 Days Ago | [apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Irvine-California/Project-Management-Office-Intern---Full-time-Internship--Jan---June-2027-_R-801462) |
 | A | summer | State Street | Project Manager - Summer Internship-CRD | Burlington | 2026-12-17 | [apply](https://careers.statestreet.com/global/en/job/R-802513/project-manager-summer-internship-crd) |
 | A | summer | State Street | Sales Enablement- Summer internship - CRD | Burlington | 2026-12-17 | [apply](https://careers.statestreet.com/global/en/job/R-802510/sales-enablement-summer-internship-crd) |
@@ -1260,11 +1238,13 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | State Street | State Street Model Risk Management - Quantitative Analyst - 2027 Summer Internship | Boston, Massachusetts | Posted 10 Days Ago | [apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Model-Risk-Management---Quantitative-Analyst---2027-Summer-Internship_R-801343) |
 | A | summer | State Street | State Street Product Management Team - Business Analyst - Summer Internship 2027 | Boston, Massachusetts | Posted 10 Days Ago | [apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Management-Team---Business-Analyst---Summer-Internship-2027_R-801339) |
 | A | summer | State Street | State Street Product Team - Data Intelligence - Summer Internship 2027 | Boston | 2026-12-17 | [apply](https://careers.statestreet.com/global/en/job/R-802496/state-street-product-team-data-intelligence-summer-internship-2027) |
+| A | summer | State Street | State Street Product Team - Data Intelligence - Summer Internship 2027 | Boston, MA, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4503748577) |
 | A | summer | State Street | State Street’s Model Risk Management - Quantitative Analyst - 2027 Summer Internship | Boston, Massachusetts | Posted 10 Days Ago | [apply](https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-s-Model-Risk-Management---Quantitative-Analyst---2027-Summer-Internship_R-801342) |
 | A | summer | State Street Investment Management | State Street Investment Management - Index Strategy Analyst - 2027 Summer Internship | Boston, MA, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4503350436) |
 | A | summer | State of Wisconsin Investment Board | Fixed Income Credit Intern | Madison Wisconsin | Posted 17 Days Ago | [apply](https://swib.wd12.myworkdayjobs.com/EXT/job/Madison-Wisconsin/Fixed-Income-Credit-Intern_R-001337) |
 | A | summer | State of Wisconsin Investment Board | Investment Operations Analyst Intern | Madison Wisconsin | Posted 30+ Days Ago | [apply](https://swib.wd12.myworkdayjobs.com/EXT/job/Madison-Wisconsin/Investment-Operations-Analyst-Intern_R-001344) |
 | A | summer | State of Wisconsin Investment Board | Investment Risk Analyst Intern | Madison Wisconsin | Posted 30+ Days Ago | [apply](https://swib.wd12.myworkdayjobs.com/EXT/job/Madison-Wisconsin/Investment-Risk-Analyst-Intern_R-001328) |
+| A | summer | Stellantis | Finance Student Program - Manufacturing | Detroit, MI, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4460469287) |
 | A | summer | Stifel | Capital Structure Advisory Summer Analyst Intern | New York, NY, USA | 2026-11-30 | [apply](https://simplify.jobs/jobs/click/a4ffd85f-50c1-44cc-826c-19dc1c7b5f45) |
 | A | summer | Stifel | Investment Banking Summer Analyst Intern | Boston, MA, USA | 2026-11-30 | [apply](https://simplify.jobs/jobs/click/5d207d1c-e558-48bd-8de3-3801e5637b25) |
 | A | summer | Stifel | Investment Banking Summer Analyst Intern | New York, NY, USA | 2026-11-30 | [apply](https://simplify.jobs/jobs/click/87cf9e05-08e8-4200-928e-9bc84d321d2b) |
@@ -1275,9 +1255,11 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Strada Education Foundation | Strada Education Foundation Internship: Strategic Partnership & Corporate Development Intern | Washington, DC | 2026-10-28 | [apply](https://jobs.lever.co/stradaeducation/2b03de4a-699c-4f1c-aefb-3e57a3d27851) |
 | A | summer | Strategic Education | Intern - Accounting (Summer 2027) | VA Herndon (Corporate) | Posted 27 Days Ago | [apply](https://strayer.wd1.myworkdayjobs.com/SEI/job/VA-Herndon-Corporate/Accounting-Intern_R29225) |
 | A | summer | Stripe | Finance & Strategy Intern | San Francisco, CA, USA; New York, NY, USA | 2026-12-17 | [apply](https://simplify.jobs/jobs/click/06c51ca7-0b90-4237-9793-4345d1205333) |
+| A | spring | Success Academy Charter Schools | Intern, Athletics Operations | Success Academy Charter Schools | 2026-12-18 | [apply](https://job-boards.greenhouse.io/successacademycharterschool/jobs/5515180008) |
+| A | summer | Sunset Studios | 2027 NextGen Summer Internship - Studio Finance | Hollywood CA | 2026-12-18 | [apply](https://jobs.ashbyhq.com/sunset-studios/a252003c-1c56-4fc6-98e6-4cc453f4b74a) |
 | A | summer | Susquehanna International Group | Quantitative Systematic Trading Intern | Philadelphia, PA, USA; New York, NY, USA | 2026-11-05 | [apply](https://simplify.jobs/jobs/click/8febf19c-cdf5-437d-bf7b-f5d9d35987ea) |
 | A | spring | Symbotic | Co-Op- Finance | USA Wilmington,  MA - HQ | Posted 17 Days Ago | [apply](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Co-Op--Finance_R8500) |
-| A | summer | Syntax Data | Index Analyst Intern (Summer 2027) | New York City | 2026-11-14 | [apply](https://jobs.lever.co/syntax/75c16db8-4cfd-4d7c-98b0-c9153e2034fe) |
+| A | summer | Syntax Data | Index Analyst Intern (Summer 2027) | New York City Metropolitan Area | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4502323419) |
 | A | fall | TC Energy | Intern, US Gas Operations - Erie Plains Region | Mansfield, Ohio | Posted 30+ Days Ago | [apply](https://tcenergy.wd3.myworkdayjobs.com/CAREER_SITE_TC/job/Mansfield-Ohio/Intern--US-Gas-Operations---Erie-Plains-Region_JR-10911) |
 | A | fall | TC Energy | Intern, US Gas Operations - Mid-Atlantic Region | Skippers, Virginia | Posted 30+ Days Ago | [apply](https://tcenergy.wd3.myworkdayjobs.com/CAREER_SITE_TC/job/Skippers-Virginia/Intern--Operations_JR-11020) |
 | A | summer | TD Bank | 2028 Summer Analyst Program Intern | New York, NY, USA | 2026-12-14 | [apply](https://simplify.jobs/jobs/click/0e1acce6-08eb-4b8c-a225-c4f84a48e9c0) |
@@ -1310,18 +1292,20 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Tactile Medical | Business Process Analyst Intern | Minneapolis, Minnesota | 2026-12-04 | [apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4532425009) |
 | A | summer | Tactile Medical | Data Analytics & Enablement Intern | Minneapolis, Minnesota | 2026-12-10 | [apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009) |
 | A | summer | Tactile Medical | Finance Intern | Minneapolis, Minnesota | 2026-12-01 | [apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4526676009) |
+| A | summer | Talentrift | Business Analyst Intern | New York, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4502598059) |
 | A | fall | Tanimura & Antle | Finance Intern | Salinas, CA, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504156471) |
 | A | summer | Target | Financial Analyst Intern -  Minneapolis, MN (Starting Summer, 2027) | 1000 Nicollet Mall, Minneapolis,MN 55403-2542 | Posted 7 Days Ago | [apply](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Financial-Analyst-Intern----Minneapolis--MN--Starting-Summer--2027-_R0000450574) |
 | A | summer | Target | Inventory Analyst Intern - Minneapolis, MN (Starting Summer, 2027) | Minneapolis, MN, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503433247) |
 | A | summer | Target | Inventory Analyst Intern - Minneapolis, MN (Starting Summer, 2027) | 1000 Nicollet Mall, Minneapolis,MN 55403-2542 | Posted 30+ Days Ago | [apply](https://target.wd5.myworkdayjobs.com/targetcareers/job/1000-Nicollet-Mall-MinneapolisMN-55403-2542/Inventory-Analyst-Intern---Minneapolis--MN--Starting-Summer--2027-_R0000450965) |
 | A | summer | TaskUs | Business Development Intern - 2027 | Dallas, Texas, USA | Posted 19 Days Ago | [apply](https://taskus.wd1.myworkdayjobs.com/Careers/job/Dallas-Texas-USA/Business-Development-Intern---2027_R_2611_14650) |
-| A | summer | Teachers' Retirement System of the State of Illinois | Intern - Investments | Chicago, IL, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503278708) |
+| A | summer | Techtronic Industries - TTI | TTI Group Finance and Accounting Internship - Summer 2027 | Fort Lauderdale, FL, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4469069068) |
 | A | summer | TerraPower | Operations Technical Data Intern | Everett, WA | 2026-12-17 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009) |
 | A | summer | Tevora | Cybersecurity Internship Summer 2027 - Enterprise Risk Management | Irvine, CA | 2026-10-31 | [apply](https://jobs.lever.co/tevora/fb3b174b-07ac-410d-9c44-53c70793635c) |
+| A | summer | The Aerospace Corporation | 2027 Defensive Cyber Operations Undergrad Intern | El Segundo, CA | Posted 17 Days Ago | [apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Defensive-Cyber-Operations-Undergrad-Intern_R017011) |
 | A | summer | The Brattle Group | Energy Analyst Intern (Economics) - Summer 2027 | Boston, Massachusetts, United States | 2026-09-18 | [apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735999005) |
-| A | summer | The Brattle Group | Research Analyst Intern (Economics & Finance) - Summer 2027 | Chicago, Illinois, United States | 2026-11-23 | [apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4757511005) |
-| A | summer | The Brattle Group | Research Analyst Intern (Economics & Finance) - Summer 2027 | Washington, District of Columbia, United States | 2026-11-23 | [apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735518005) |
 | A | summer | The Brattle Group | Research Analyst Intern (Economics & Finance) - Summer 2027 | New York, New York, United States | 2026-09-18 | [apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735791005) |
+| A | summer | The Brattle Group | Research Analyst Intern (Economics & Finance) - Summer 2027 | Washington, District of Columbia, United States | 2026-11-23 | [apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735518005) |
+| A | summer | The Brattle Group | Research Analyst Intern (Economics & Finance) - Summer 2027 | Chicago, Illinois, United States | 2026-11-23 | [apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4757511005) |
 | A | summer | The Brattle Group | Research Analyst Intern (Economics) - Summer 2027 | Washington, District of Columbia, United States | 2026-11-02 | [apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735674005) |
 | A | summer | The Cigna Group | Pharmacy Underwriting Summer Internship Program | 2 Locations | Posted 4 Days Ago | [apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Morris-Plains-NJ/Pharmacy-Underwriting-Summer-Internship-Program_26009219) |
 | A | summer | The Cigna Group | Risk & Underwriting Summer Internship Program | 2 Locations | Posted 20 Days Ago | [apply](https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Franklin-TN/Risk---Underwriting-Summer-Internship-Program_26009228) |
@@ -1371,7 +1355,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Toyota Research Institute | Robotics Intern, Research Transfer and Operations | Los Altos, CA | 2026-12-04 | [apply](https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3) |
 | A | summer | Tradeweb | Summer 2027 Product & Sales Internship | New York, NY, USA | 2026-09-09 | [apply](https://simplify.jobs/jobs/click/4da8d5ba-75c5-4efd-8d21-21ed8fb4bd5d) |
 | A | summer | TransUnion | Accounting Internship - Summer 2027 | Chicago, Illinois | Posted 14 Days Ago | [apply](https://transunion.wd5.myworkdayjobs.com/TransUnion/job/Chicago-Illinois/Accounting-Internship---Summer-2027_19043080) |
-| A | summer | TransUnion | Business Operations Internship - Summer 2027 | Chicago, IL, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4502109723) |
 | A | summer | TransUnion | Data Science & Analytics Internship - Summer 2027 | Chicago, Illinois | Posted 11 Days Ago | [apply](https://transunion.wd5.myworkdayjobs.com/TransUnion/job/Chicago-Illinois/Data-Science---Analytics-Internship---Summer-2027_19043450) |
 | A | summer | TransUnion | Financial Planning & Analysis Internship - Summer 2027 | Chicago, IL, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4502164271) |
 | A | summer | TransUnion | Global Audit and Advisory (GAA) Internship - Summer 2027 | Chicago, IL, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4502198588) |
@@ -1394,18 +1377,19 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | UHY | 2027 Audit Summer Internship – NYC | New York, NY |  | [apply](https://uhyus.wd12.myworkdayjobs.com/uhy/job/New-York-NY/XMLNAME-2027-Audit-Summer-Internship---NYC_JR102058-1) |
 | A | spring | UMB Bank | Audit Specialist (Paid Internship) | Ogden UT | Posted 30+ Days Ago | [apply](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Ogden-UT/Audit-Specialist--Paid-Internship-_R-9443) |
 | A | spring | UMB Bank | Audit Specialist (Paid Internship) | 3 Locations | Posted 7 Days Ago | [apply](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/UT---Ogden---2225-Washington-Blvd/Audit-Specialist--Paid-Internship-_R-9555) |
+| A | summer | UMB Bank | Commercial Banking Intern | Kansas City, MO, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4489643532) |
 | A | summer | USAFacts | Graduate Research & Data Analyst Intern | Bellevue, WA | 2026-12-04 | [apply](https://job-boards.greenhouse.io/usafacts/jobs/4532708009) |
 | A | summer | UVIMCO | 2028 Summer Investment Intern | Charlottesville, Virginia, United States | 2026-11-18 | [apply](https://job-boards.greenhouse.io/uvimco/jobs/5486467008) |
-| A | summer | Uber Freight | TM Operations Intern - Summer 2027 | Exton, PA 19341, United States | 2026-12-02 | [apply](https://job-boards.greenhouse.io/uberfreight/jobs/5497041008) |
 | A | summer | Uber Freight | TM Operations Intern - Summer 2027 | Newport, KY 41071, United States | 2026-12-02 | [apply](https://job-boards.greenhouse.io/uberfreight/jobs/5443939008) |
+| A | summer | Uber Freight | TM Operations Intern - Summer 2027 | Exton, PA 19341, United States | 2026-12-02 | [apply](https://job-boards.greenhouse.io/uberfreight/jobs/5497041008) |
 | A | summer | Uline | Business Process Analyst Internship - Summer 2027 | Pleasant Prairie, WI | Posted 26 Days Ago | [apply](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Business-Process-Analyst-Internship---Summer-2027_R268900) |
-| A | summer | Uline | Financial Analyst Internship - Summer 2027 | Glenview, IL, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4486379228) |
 | A | summer | Uline | Financial Analyst Internship - Summer 2027 | Milwaukee, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4486376541) |
+| A | summer | Uline | Financial Analyst Internship - Summer 2027 | Glenview, IL, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4486379228) |
 | A | summer | Uline | Financial Analyst Internship - Summer 2027 | 5 Locations | Posted 26 Days Ago | [apply](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Financial-Analyst-Internship---Summer-2027_R268901) |
 | A | summer | Uline | Logistics Analyst Internship - Summer 2027 | 5 Locations | Posted 24 Days Ago | [apply](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Logistics-Operations-Internship---Summer-2027_R268539) |
 | A | summer | Uline | Operations Analyst Internship - Summer 2027 | 5 Locations | Posted 30+ Days Ago | [apply](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Operations-Analyst-Internship---Summer-2027_R268435) |
 | A | summer | Uline | Sales Analyst Internship - Summer 2027 | 5 Locations | Posted 30+ Days Ago | [apply](https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Sales-Analyst-Internship---Summer-2027_R268774) |
-| A | summer | Universal Destinations & Experiences | Universal Studios Hollywood, Finance & Strategy Internship – Summer 2027 | Universal City, CA, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4494494037) |
+| A | summer | Unanet | Marketing Operations Intern | Remote | 2026-12-18 | [apply](https://job-boards.greenhouse.io/unanet/jobs/8236321003) |
 | A | fall | University of Richmond | UR Spider Management Investment Intern | UR Main Campus | Posted 30+ Days Ago | [apply](https://richmond.wd5.myworkdayjobs.com/staff_faculty/job/UR-Main-Campus/UR-Spider-Management-Intern_JR101506) |
 | A | summer | Ursa Major | 2027 Summer IT Operations & Asset Management Intern  | Berthoud, Colorado | 2026-11-12 | [apply](https://ursamajor.com/careers/?gh_jid=4746885005) |
 | A | summer | Valmont | Operations Intern | 2 Locations | Posted 20 Days Ago | [apply](https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Omaha-NE/Operations-Intern_R29320) |
@@ -1417,11 +1401,10 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Vanguard | College to Corporate IT Internship - Technology Operations (PA) | Malvern, PA | Posted 30+ Days Ago | [apply](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Technology-Operations--PA-_181788) |
 | A | summer | Vanguard | College to Corporate IT Internship-Investment Systems (PA) | Malvern, PA | Posted 30+ Days Ago | [apply](https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship-Investment-Systems--PA-_182782) |
 | A | summer | Vermont Electric Power Company | Intern- IT Project Management | Rutland, VT | Posted 30+ Days Ago | [apply](https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/IT-Project-Management-Intern_JR26-68) |
-| A | summer | Vertex Inc. | Strategy Intern | USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4494754820) |
 | A | spring | Vertex Pharmaceuticals | Spring 2027 Co-Op, Cost Accounting | Boston, MA |  | [apply](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Spring-2027-Co-Op--Cost-Accounting_REQ-31304-1) |
 | A | spring | Vertex Pharmaceuticals | Spring 2027 Co-Op, General Ledger Accounting | Boston, MA |  | [apply](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Spring-2027-Co-Op--General-Ledger-Accounting_REQ-31429-1) |
-| A | summer | Vertex Pharmaceuticals | Summer 2027 Intern, Revenue Accounting | Boston, MA, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4502464432) |
 | A | fall | Vertex Pharmaceuticals | Tax Intern | Boston, MA, USA | 2026-12-03 | [apply](https://simplify.jobs/jobs/click/710cbf5b-a343-476f-b335-89400d95f7c7) |
+| A | summer | Vertiv | Product Management Intern - MBA (Summer 2027) | Delaware, OH, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4453383308) |
 | A | summer | Vestwell | 2027 Summer Internship Program | New York, NY | Austin, TX | King of Prussia, PA | Scottsdale | 2026-11-17 | [apply](https://job-boards.greenhouse.io/vestwell/jobs/8039992003) |
 | A | summer | Virtu Financial | Internship - Trading Operations Analyst | New York | 2026-12-04 | [apply](https://job-boards.greenhouse.io/virtu/jobs/5827302002) |
 | A | summer | Vistra | Accounting-Summer Intern-1 | Irving, Texas | Posted Today | [apply](https://vst.wd5.myworkdayjobs.com/vistra_careers/job/Irving-Texas/Accounting-Summer-Intern-1_40016924) |
@@ -1442,6 +1425,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Voya Financial | Summer 2027 Finance Intern | United States-Remote | Posted 30+ Days Ago | [apply](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/United-States-Remote/Summer-2027-Finance-Intern_JR0033183) |
 | A | summer | Voyager Technologies | 2027 Accounting / Finance Intern  | Long Beach | 2026-12-15 | [apply](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4423353009) |
 | A | summer | Voyager Technologies | 2027 Growth & Business Development Intern  | Long Beach | 2026-09-28 | [apply](https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4423346009) |
+| A | summer | Vulcan Elements | MBA Intern | Durham, NC, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4502186543) |
 | A | summer | WPS—A health solutions company | Cost Report Audit Intern- Summer 2027 | Indiana, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503262824) |
 | A | summer | WPS—A health solutions company | Cost Report Audit Intern- Summer 2027 | Texas, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503278099) |
 | A | summer | WPS—A health solutions company | Cost Report Audit Intern- Summer 2027 | Michigan, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503260862) |
@@ -1472,6 +1456,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Wabtec | Spring 2027 Co-op - Operations | Erie, PA, United States | 2026-11-23 | [apply](https://jobs.smartrecruiters.com/wabtec/3743990017043986) |
 | A | fall | Wabtec | Summer 2027 Finance Internship | Chicago, IL, United States | 2026-08-18 | [apply](https://jobs.smartrecruiters.com/wabtec/3743990014653567) |
 | A | fall | Wabtec | Summer 2027 Manufacturing Operations/Supply Chain Internship | Erie, PA, United States | 2026-08-18 | [apply](https://jobs.smartrecruiters.com/wabtec/3743990014653896) |
+| A | summer | Wall Street Oasis | Private Equity Intern | USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4502587547) |
 | A | summer | Walmart | (USA) 2027 Summer Corporate Intern:  Portfolio and Development Intern | (USA) Always AR Bentonville Home Office | Posted 30+ Days Ago | [apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Always-AR-Bentonville-Home-Office/XMLNAME--USA--2027-Summer-Corporate-Intern---Portfolio-and-Development-Intern_R-2690819) |
 | A | summer | Walmart | Analyst, Temp Services (H) - Undergraduate Public Policy Research Associate | Washington, DC, United States | 2024-05-24 | [apply](https://jobs.smartrecruiters.com/Walmart30/743999989942964) |
 | A | summer | Walmart | R-2690831 Summer 2027 Corporate Intern:  Portfolio and Development Intern | (USA) Always AR Bentonville Home Office | Posted 30+ Days Ago | [apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Always-AR-Bentonville-Home-Office/R-2690831-Summer-2027-Corporate-Intern---Portfolio-and-Development-Intern_R-2690831) |
@@ -1497,7 +1482,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | A | summer | Western Alliance Bank | Summer 2027 Internship - Phoenix, AZ - Juris Banking | 2 Locations | Posted 6 Days Ago | [apply](https://westernalliancebank.wd5.myworkdayjobs.com/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---Juris-Banking_R13924) |
 | A | summer | Western Alliance Bank | Summer 2027 Internship - Phoenix, AZ - Public, Non Profit, & Affordable Housing Finance | Phoenix, AZ | Posted 30+ Days Ago | [apply](https://westernalliancebank.wd5.myworkdayjobs.com/WAB/job/Phoenix-AZ/Summer-2027-Internship---Phoenix--AZ---Public--Non-Profit----Affordable-Housing-Finance_R13776) |
 | A | summer | Western Digital | Summer 2027 Intern - Financial Analyst - Undergraduate & MBA | San Jose, CA, United States | 2026-09-08 | [apply](https://jobs.smartrecruiters.com/westerndigital/744000148348049) |
-| A | summer | Weyerhaeuser | Portfolio Strategy & Investments Intern | Atlanta, GA, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4503938575) |
 | A | summer | Wilbur-Ellis | Agriculture Operations Intern (Rio Linda, CA) | Rio Linda, California, United States |  | [apply](https://wilburellis.wd12.myworkdayjobs.com/WILBUR-ELLIS/job/Rio-Linda-California-United-States/Agriculture-Operations-Intern--Rio-Linda--CA-_R1890) |
 | A | summer | Wilbur-Ellis | Finance Intern (CA, CO, MI, OR, TX, WA) | 6 Locations |  | [apply](https://wilburellis.wd12.myworkdayjobs.com/WILBUR-ELLIS/job/Home-Office-Colorado-United-States/Finance-Intern--CA--CO--MI--OR--TX--WA-_R1883) |
 | A | fall | Wildlife Studios | Creative Strategy Intern  | São Paulo | 2026-11-23 | [apply](https://job-boards.greenhouse.io/wildlifestudios/jobs/8631628002) |
@@ -1565,7 +1549,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | B | coop-unspecified | Biogen | Internal Audit Co-op | Cambridge, MA, USA | 2026-12-09 | [apply](https://simplify.jobs/jobs/click/fe35b809-ac07-49cb-a7a2-c8f30828f34d) |
 | B | coop-unspecified | Bose Corporation | Supply Chain & Data Analytics - Analyst Co-op | US, GA - Atlanta | Posted 12 Days Ago | [apply](https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-GA---Atlanta/Supply-Chain---Data-Analytics---Analyst-Co-op_R29368) |
 | B | coop-unspecified | Cencora | Tax Analyst Co-op | Texas, USA; Conshohocken, PA, USA | 2026-12-08 | [apply](https://simplify.jobs/jobs/click/7bbb7ed9-504f-4397-aea0-9c5d00c26a66) |
-| B | coop-unspecified | Cenovus Energy | Student Co-Op - Lima, Toledo, OR Dublin, OH (Spring 2028) | Lima, OH, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4478707591) |
 | B | coop-unspecified | Charles River Associates | Accounting & Tax Co-op | Boston, MA, USA | 2026-11-02 | [apply](https://simplify.jobs/jobs/click/28803836-9ffa-4d79-9e3f-918272b78044) |
 | B | coop-unspecified | Chemtrade Logistics | Operations Co-op | Richmond, CA, USA | 2024-11-10 | [apply](https://simplify.jobs/jobs/click/44d319b3-cb17-44b0-a1c0-e9c6b3ce1ba9) |
 | B | coop-unspecified | Cirrus Aircraft | Accounting Co-op | Duluth, MN, USA | 2026-10-26 | [apply](https://simplify.jobs/jobs/click/d259b53f-a8d6-42a9-9543-e7b367059273) |
@@ -1609,7 +1592,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | B | coop-unspecified | Entegris | Operations Co-Op | Hillsboro, OR | Posted 11 Days Ago | [apply](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Hillsboro-OR/Operations-Co-Op_REQ-14453) |
 | B | coop-unspecified | Eversource | 2027 Gas Project Management Co-op | 2 Locations | Posted 13 Days Ago | [apply](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Berlin-CT/XMLNAME-2027-Gas-Project-Management-Co-op_R-032514) |
 | B | coop-unspecified | Eversource Energy | Gas Project Management Co-op | Berlin, CT, USA; Westborough, MA, USA | 2026-11-17 | [apply](https://simplify.jobs/jobs/click/8158a543-8c58-470b-9bb3-fbdfb6e745e8) |
-| B | coop-unspecified | ExxonMobil | Students Seeking Internship/Co-op Opportunities in Trading | Spring, TX, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4451475385) |
 | B | coop-unspecified | ExxonMobil | Trading Intern Co-op | Spring, TX, USA | 2026-08-10 | [apply](https://simplify.jobs/jobs/click/241a43cd-dad1-4859-a5e3-071488f9dd2f) |
 | B | coop-unspecified | Federal Home Loan Bank of Des Moines | Model Risk Co-op | Des Moines, IA, USA | 2026-08-31 | [apply](https://simplify.jobs/jobs/click/bb77a0e2-a288-4d30-b454-1f7b188f1b7e) |
 | B | coop-unspecified | FirstEnergy | Finance & Strategy Professional Co-op Intern | United States | 2026-11-02 | [apply](https://simplify.jobs/jobs/click/7df2176c-8771-47af-9d37-361495444dc3) |
@@ -1665,9 +1647,8 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | B | coop-unspecified | Northern Bank | Staff Compliance Specialist Co-op Intern | Woburn, MA, USA | 2026-11-30 | [apply](https://simplify.jobs/jobs/click/542d67c3-0523-40a9-8378-0e510a967bc6) |
 | B | coop-unspecified | Novelis | Analytics & Data Consumption Co-op | Kennesaw, GA, USA | 2026-12-15 | [apply](https://simplify.jobs/jobs/click/421a9b25-70bf-4a77-9100-9b4e49c43667) |
 | B | coop-unspecified | Packaging Corporation of America | Purchasing Co-op | Valdosta, GA, USA | 2026-05-22 | [apply](https://simplify.jobs/jobs/click/c3446cb7-9f31-4ada-9fd5-65630baeb69f) |
-| B | coop-unspecified | Parkland Corporation | Co-Op Commercial Systems | Newtown Square, PA, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4504188360) |
 | B | coop-unspecified | Plansee Group | Finance Co-op Intern | Towanda, PA, USA | 2026-11-20 | [apply](https://simplify.jobs/jobs/click/b4b1a430-075b-45b3-bd7e-d08eeb5b029e) |
-| B | coop-unspecified | Precision Castparts | Finance Co-Op (Accounting) | Woodinville, WA, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4479239066) |
+| B | coop-unspecified | Precision Castparts | Finance Co-Op | Tukwila, WA, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4470994324) |
 | B | coop-unspecified | PricewaterhouseCoopers (PwC) | Assurance Co-op | Bermuda | 2026-07-07 | [apply](https://simplify.jobs/jobs/click/1b191d34-c96a-4131-8ee2-552868cb73e2) |
 | B | coop-unspecified | Procter & Gamble | Cincinnati State Associate Researcher Co-Op | MASON, Ohio, United States of America | 2026-12-08 | [apply](https://www.pgcareers.com/global/en/job/R000164168/cincinnati-state-associate-researcher-co-op) |
 | B | coop-unspecified | Procter & Gamble | Summer Graphic / Digital Design Co-op, North American Oral Care Design Studio (Oral-B & Crest) | Cincinnati, Ohio | CINCINNATI, Ohio, United States of America | 2026-12-17 | [apply](https://www.pgcareers.com/global/en/job/R000165014/summer-graphic-digital-design-co-op-north-american-oral-care-design-studio-oral-) |
@@ -1710,12 +1691,12 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | B | coop-unspecified | Varian | Strategic Procurement Co-op | United States | 2026-10-07 | [apply](https://simplify.jobs/jobs/click/c9f8a109-e41a-4a93-bbe3-8cb86bfedf8c) |
 | B | coop-unspecified | Veolia | Energy Management Co-op | Boston, MA, USA | 2026-11-25 | [apply](https://simplify.jobs/jobs/click/971d3938-cdd2-4327-a461-d65bbc6ed814) |
 | B | coop-unspecified | Veolia | Project Management Office Co-op | Boston, MA, USA | 2026-11-24 | [apply](https://simplify.jobs/jobs/click/b3fb7524-3120-4552-9c7c-30ffd23a10b4) |
-| B | coop-unspecified | Weissman | Accounting Co-Op | St Louis, MO, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4494751291) |
 | C | unspecified | 3M | Internship - 2027 Undergraduate Business Analytics Intern – Consumer Business Group (CBG) | US, Minnesota, Maplewood | Posted 30 Days Ago | [apply](https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Business-Analytics-Intern---Consumer-Business-Group--CBG-_R01171049) |
 | C | unspecified | 3M | Internship - 2027 Undergraduate Global Strategic Procurement Intern | US, Minnesota, Maplewood | Posted 20 Days Ago | [apply](https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Global-Strategic-Procurement-Intern_R01174381) |
 | C | unspecified | 3M | Internship - 2027 Undergraduate Logistics Analyst Intern | 2 Locations | Posted 20 Days Ago | [apply](https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Logistics-Analyst-Intern_R01174382) |
 | C | unspecified | 3M | Internship – 2027 Undergraduate Sales Enablement, Analytics & Operations Intern – Transportation & Electronics Business Group (TEBG) | 3 Locations | Posted 30+ Days Ago | [apply](https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Sales-Enablement--Analytics---Operations-Intern---Transportation---Electronics-Business-Group--TEBG-_R01171717) |
 | C | unspecified | 3M | Internship – 2027 Undergraduate Sales Enablement, Operations & Analytics Intern - Safety & Industrial Business Group (SIBG) | 2 Locations | Posted 30+ Days Ago | [apply](https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/Internship---2027-Undergraduate-Sales-Enablement--Operations---Analytics-Intern---Safety---Industrial-Business-Group--SIBG-_R01171043) |
+| C | unspecified | A.N. Publishing | Business and Finance Journalist (Intern) | New York, NY, United States | 2026-12-19 | [apply](https://jobs.smartrecruiters.com/anpublishing1/744000167977479) |
 | C | unspecified | AB InBev | Finance Intern | Czechia Praha | Posted 30+ Days Ago | [apply](https://abinbev.wd1.myworkdayjobs.com/EUR/job/Czechia-Praha/Finance-Intern_30051285) |
 | C | unspecified | AB InBev | Legal and Compliance Intern | Czechia Praha | Posted 8 Days Ago | [apply](https://abinbev.wd1.myworkdayjobs.com/EUR/job/Czechia-Praha/Legal-and-Compliance-Intern_30052227) |
 | C | unspecified | ACCIONA | O&M Regulatory Compliance Internship | Illinois | Posted Today | [apply](https://acciona.wd3.myworkdayjobs.com/ACCIONA_Employment_Channel/job/Illinois/O-M-Regulatory-Compliance-Internship_20104754) |
@@ -1747,7 +1728,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Adobe | 2027 Intern - Sales Velocity Analyst | New York | Posted 30+ Days Ago | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/New-York/XMLNAME-2027-Intern---Sales-Velocity-Analyst_R171869) |
 | C | unspecified | Adobe | 2027 University Graduate - Sales Strategy & Operations Manager | San Jose | Posted 21 Days Ago | [apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Sales-Strategy---Operations-Manager_R173463) |
 | C | unspecified | Adventist Helath | Business Intelligence and Analytics Intern | Santa Rosa, CA, United States | 2015-05-27 | [apply](https://jobs.smartrecruiters.com/AdventistHelath/83174893) |
-| C | unspecified | Advocate Health | Financial Analyst Student Intern - Dean's Office - Wake Forest University School of Medicine | Winston Salem, NC - 475 Vine St | Posted 9 Days Ago | [apply](https://aah.wd115.myworkdayjobs.com/External/job/Winston-Salem-NC---475-Vine-St/Financial-Analyst-Student-Intern---Dean-s-Office---Wake-Forest-University-School-of-Medicine_R281880) |
+| C | unspecified | Advocate Health | Financial Analyst Student Intern - Dean's Office - Wake Forest University School of Medicine | Winston Salem, NC - 475 Vine St | Posted 10 Days Ago | [apply](https://aah.wd115.myworkdayjobs.com/External/job/Winston-Salem-NC---475-Vine-St/Financial-Analyst-Student-Intern---Dean-s-Office---Wake-Forest-University-School-of-Medicine_R281880) |
 | C | unspecified | Aeris Partners | Tech M&A Investment Banking Summer Associate Intern | Boston, MA, USA | 2026-09-28 | [apply](https://simplify.jobs/jobs/click/3b60b711-f681-4246-a9fb-09cb654cae60) |
 | C | unspecified | AeroVironment | Business Development Intern | Germantown, MD | Posted 30+ Days Ago | [apply](https://avav.wd1.myworkdayjobs.com/AVAV/job/Germantown-MD/Business-Development-Intern_8539) |
 | C | unspecified | AeroVironment | Data Analytics and GenAI Intern | Simi Valley, CA | Posted Today | [apply](https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513) |
@@ -1780,12 +1761,13 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Amadeus | Internship - Project management | Nice | Posted 30+ Days Ago | [apply](https://amadeus.wd502.myworkdayjobs.com/jobs/job/Nice/Internship---Project-management_R37338) |
 | C | unspecified | American Century Investments | Sustainable Research Intern | New York, NY, USA | 2026-09-24 | [apply](https://simplify.jobs/jobs/click/0b51e75a-3acf-4060-abd6-6f9d4c22b4bc) |
 | C | unspecified | American Crystal Sugar Company | Accounting Intern | Moorhead, MN | Posted 11 Days Ago | [apply](https://crystalsugar.wd501.myworkdayjobs.com/crystalcareers/job/Moorhead-MN/Accounting-Intern_R0002774) |
-| C | unspecified | American Institute | Student Finance Representative | Clifton (CLF) | 2026-11-30 | [apply](https://job-boards.greenhouse.io/americaninstitute/jobs/5496303008) |
 | C | unspecified | American Institute | Student Finance Representative | Somerset (SOM) | 2026-12-03 | [apply](https://job-boards.greenhouse.io/americaninstitute/jobs/5499062008) |
+| C | unspecified | American Institute | Student Finance Representative | Clifton (CLF) | 2026-11-30 | [apply](https://job-boards.greenhouse.io/americaninstitute/jobs/5496303008) |
 | C | unspecified | American University | KSLC Events & Operations Assistant (Student) (FWS) | Main Campus (Washington, DC) | Posted 6 Days Ago | [apply](https://american.wd1.myworkdayjobs.com/AU/job/Main-Campus-Washington-DC/KSLC-Events---Operations-Assistant--Student---FWS-_R5251) |
 | C | unspecified | American University | Operations Assistant (Student) (FWS) | Main Campus (Washington, DC) | Posted 4 Days Ago | [apply](https://american.wd1.myworkdayjobs.com/AU/job/Main-Campus-Washington-DC/Operations-Assistant--Student---FWS-_R5255) |
 | C | unspecified | American University | WCL Conference & Event Services Operations Assistant (Student) | Tenley Campus (Washington, DC) | Posted 3 Days Ago | [apply](https://american.wd1.myworkdayjobs.com/AU/job/Tenley-Campus-Washington-DC/WCL-Conference---Event-Services-Operations-Assistant--Student-_R5270) |
 | C | unspecified | Amorepacific | Amazon Content Operations Intern | New York, NY | 2026-11-06 | [apply](https://job-boards.greenhouse.io/amorepacificusinc/jobs/4158338009) |
+| C | unspecified | Analog Devices | Corporate Development Intern (M&A) | Wilmington, MA, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4501626518) |
 | C | unspecified | Analysis Group | Associate Intern | Boston, MA, USA; Washington, DC, USA; San Francisco, CA, USA | 2026-11-05 | [apply](https://simplify.jobs/jobs/click/588e2026-0af3-4d04-bdc9-e1dd7ccfc8a9) |
 | C | unspecified | Analysis Group | Data Science Intern | Boston, MA, USA | 2026-12-03 | [apply](https://simplify.jobs/jobs/click/a2597b81-a54a-42a0-854e-1f747c64fbcd) |
 | C | unspecified | Analysis Group | Senior Data Science Intern | Boston, MA, USA | 2026-12-03 | [apply](https://simplify.jobs/jobs/click/f89e430a-e20b-409f-b831-ebac39a9354e) |
@@ -1803,6 +1785,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Ankura Consulting Group | University Intern | New York, NY, USA | 2026-09-28 | [apply](https://simplify.jobs/jobs/click/bd394a0b-b747-4c3d-ae19-40699e94cff6) |
 | C | unspecified | Apercen Partners | Summer 2028 Tax Intern | Austin, TX; Folsom, CA; Palo Alto, CA; Pasadena, CA; Portlan | 2026-10-31 | [apply](https://job-boards.greenhouse.io/apercenpartnersllc/jobs/5393098008) |
 | C | unspecified | Apercen Partners | Winter 2028 Tax Intern | Austin, TX; Folsom, CA; Palo Alto, CA; Pasadena, CA; Portlan | 2026-10-31 | [apply](https://job-boards.greenhouse.io/apercenpartnersllc/jobs/5393105008) |
+| C | unspecified | Apex Tool Group, LLC | Financial Analyst Intern - North American Hand Tools FP&A | Huntersville, NC, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503785880) |
 | C | unspecified | Aptiv | Finance Intern | Boston, MA, USA | 2026-10-30 | [apply](https://simplify.jobs/jobs/click/019606b0-2271-4be3-bf05-14292deb6ba8) |
 | C | unspecified | Arcesium | Corporate Strategy Intern | New York, NY, USA | 2026-10-13 | [apply](https://simplify.jobs/jobs/click/4ddc94f4-4e28-43ef-bf98-99e04cdb7c9e) |
 | C | unspecified | Arcesium | Corporate Strategy Intern | New York | 2026-12-17 | [apply](https://job-boards.greenhouse.io/arcesiumllc/jobs/5262605007) |
@@ -1837,13 +1820,13 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Axos Bank | Commercial Lending Intern | New York, NY, USA | 2026-10-20 | [apply](https://simplify.jobs/jobs/click/034b9a27-9691-426b-9c09-ba7618ab5759) |
 | C | unspecified | Axos Financial | Accounting Intern | HQ - San Diego, CA | Posted 30+ Days Ago | [apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Accounting-Intern_JR5613) |
 | C | unspecified | Axos Financial | Accounting Intern | Omaha, NE | Posted 30+ Days Ago | [apply](https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/Accounting-Intern_JR5618) |
-| C | unspecified | Axos Financial | Audit Analyst Intern | HQ - San Diego, CA | Posted 30+ Days Ago | [apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Audit-Analyst-Intern_JR5569) |
 | C | unspecified | Axos Financial | Automation Analyst Intern | HQ - San Diego, CA | Posted 30+ Days Ago | [apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Automation-Analyst-Intern_JR5660) |
 | C | unspecified | Axos Financial | Business Analyst Intern | HQ - San Diego, CA | Posted 30+ Days Ago | [apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Business-Analyst-Intern_JR5704) |
 | C | unspecified | Axos Financial | Client Service & Operations Intern | Centennial, CO | Posted 30+ Days Ago | [apply](https://axos.wd5.myworkdayjobs.com/Axos/job/Centennial-CO/Client-Service---Operations-Intern_JR5709) |
 | C | unspecified | Axos Financial | Commercial Banking Intern | HQ - San Diego, CA | Posted 30+ Days Ago | [apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Commercial-Banking-Intern_JR5594) |
 | C | unspecified | Axos Financial | Commercial Banking Intern | San Francisco, CA | Posted 30+ Days Ago | [apply](https://axos.wd5.myworkdayjobs.com/Axos/job/San-Francisco-CA/Commercial-Banking-Intern_JR5588) |
 | C | unspecified | Axos Financial | Commercial Banking Intern | Centennial, CO | Posted 30+ Days Ago | [apply](https://axos.wd5.myworkdayjobs.com/Axos/job/Centennial-CO/Commercial-Banking-Intern_JR5605) |
+| C | unspecified | Axos Financial | Commercial Banking Intern - Digital Product | HQ - San Diego, CA | Posted 30+ Days Ago | [apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Commercial-Banking-Intern---Digital-Product_JR5646) |
 | C | unspecified | Axos Financial | Commercial Lending Intern | 2 Locations | Posted 30+ Days Ago | [apply](https://axos.wd5.myworkdayjobs.com/Axos/job/Menlo-Park-CA/Commercial-Lending-Intern_JR5695) |
 | C | unspecified | Axos Financial | Commercial Lending Intern | HQ - San Diego, CA | Posted 30+ Days Ago | [apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Commercial-Lending-Intern_JR5698) |
 | C | unspecified | Axos Financial | Commercial Lending Intern | New York, NY | Posted 30+ Days Ago | [apply](https://axos.wd5.myworkdayjobs.com/Axos/job/New-York-NY/Commercial-Lending-Intern_JR5699) |
@@ -1854,7 +1837,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Axos Financial | Risk & Compliance Intern | Omaha, NE | Posted 30+ Days Ago | [apply](https://axos.wd5.myworkdayjobs.com/Axos/job/Omaha-NE/Risk---Compliance-Intern_JR5631) |
 | C | unspecified | Axos Financial | Risk & Compliance Intern | HQ - San Diego, CA | Posted 30+ Days Ago | [apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Risk---Compliance-Intern_JR5636) |
 | C | unspecified | Axos Financial | Treasury Management Sales Intern | HQ - San Diego, CA | Posted 30+ Days Ago | [apply](https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/Treasury-Management-Sales-Intern_JR5604) |
-| C | unspecified | BDO USA | Assurance Intern - Winter 2028 (Columbus) | Columbus, OH, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4458439300) |
 | C | unspecified | BDO USA | Assurance Intern - Winter 2028 (Raleigh) | Raleigh, NC, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4502024252) |
 | C | unspecified | BDR Thermea Group | HR Intern - Talent & Leadership Development | Apeldoorn - HQ | Posted 30+ Days Ago | [apply](https://bdrthermea.wd103.myworkdayjobs.com/External/job/Apeldoorn---HQ/HR-Intern---Talent---Leadership-Development_R103633) |
 | C | unspecified | BMO Financial Group | Middle Market M&A Internship - Minneapolis, MN (Summer 2028) | Minneapolis, MN, USA | Posted 24 Days Ago | [apply](https://bmo.wd3.myworkdayjobs.com/External/job/Minneapolis-MN-USA/Middle-Market-M-A-Internship---Minneapolis--MN--Summer-2028-_R260031876-1) |
@@ -1869,6 +1851,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Badger Meter | Sales Enablement Analyst Intern | US - WI - Milwaukee HQ | Posted 30+ Days Ago | [apply](https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US---WI---Milwaukee-HQ/Sales-Enablement-Analyst-Intern_4644) |
 | C | unspecified | Bain Capital | Credit Analyst Intern | Boston, MA, USA | 2026-11-20 | [apply](https://simplify.jobs/jobs/click/58b307f8-0b7d-4808-b052-e00b8a63cbc4) |
 | C | unspecified | Baird | Institutional Equities Sales & Trading Shadow Week Intern | New York, NY, USA | 2026-10-06 | [apply](https://simplify.jobs/jobs/click/9a549466-eb7d-414a-b44b-e811802f0b91) |
+| C | unspecified | Baird | Internship - PWM Investment Solutions (Year-Round) | Milwaukee, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4494958048) |
 | C | unspecified | Baird | Investment Banking Analyst, Debt Advisory Intern | Chicago, IL, USA; New York, NY, USA | 2026-12-10 | [apply](https://simplify.jobs/jobs/click/2b1819b0-c5de-48ae-a954-9537829fc554) |
 | C | unspecified | Baker Hughes | Intern – Finance – 2027 | GB-AC-ABERDEEN-BAKER HUGHES BUILDING | Posted 9 Days Ago | [apply](https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/GB-AC-ABERDEEN-BAKER-HUGHES-BUILDING/Intern---Finance---2027_R174207) |
 | C | unspecified | Baker Hughes | Intern – Product Analyst – 2027 (M/F/D) | IT-FI-FLORENCE-VIA PERFETTI RICASOLI 78 | Posted 2 Days Ago | [apply](https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-PERFETTI-RICASOLI-78/Intern---Product-Analyst---2027--M-F-D-_R173797) |
@@ -1907,6 +1890,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Barnard College | Senior Director of Student Financial Services | New York City, NY | Posted 17 Days Ago | [apply](https://barnard.wd1.myworkdayjobs.com/Staff/job/New-York-City-NY/Senior-Director-of-Student-Financial-Services_JR5370) |
 | C | unspecified | Barnard College | Student Financial Services Specialist | New York City, NY | Posted 30+ Days Ago | [apply](https://barnard.wd1.myworkdayjobs.com/Staff/job/New-York-City-NY/Student-Financial-Services-Specialist_JR5698) |
 | C | unspecified | Baron Capital | General Intern Application | New York, NY, USA | 2026-03-10 | [apply](https://simplify.jobs/jobs/click/7f7966e8-b92a-4b3c-abe1-6c90b8222a37) |
+| C | unspecified | Barry-Wehmiller | Future Leaders Program - MBA Internship | St Louis, MO, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4461294759) |
 | C | unspecified | Barry-Wehmiller | Marketing Analytics Intern | Green Bay, WI | Posted Yesterday | [apply](https://barrywehmiller.wd1.myworkdayjobs.com/BWCareers/job/Green-Bay-WI/Marketing-Analytics-Intern_R023447) |
 | C | unspecified | Base Power Company | Accounting Intern | Austin, TX | 2026-09-16 | [apply](https://jobs.ashbyhq.com/base-power/1b275bc7-7ea3-49f2-a41a-209431458d36) |
 | C | unspecified | Base Power Company | Deployments Operations Intern | Austin, TX | 2026-09-15 | [apply](https://jobs.ashbyhq.com/base-power/7be0dc29-e42c-4a1f-8512-fd94c13aabf2) |
@@ -1917,6 +1901,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Berklee | Assistant Director, Student Aid Operations | Boston | Posted 27 Days Ago | [apply](https://berklee.wd1.myworkdayjobs.com/BerkleeCareers/job/Boston/Assistant-Director--Student-Aid-Operations_R0011771) |
 | C | unspecified | Berklee | Workday Student Analyst | Boston | Posted 30+ Days Ago | [apply](https://berklee.wd1.myworkdayjobs.com/BerkleeCareers/job/Boston/Workday-Student-Analyst_R0011606) |
 | C | unspecified | Bestow | Business Operations and AI Intern | Dallas, TX | 2026-12-15 | [apply](https://jobs.ashbyhq.com/bestow/df5ebc0c-435d-430b-b0e3-23f36cb0389d) |
+| C | unspecified | BetaNXT | Intern, Enterprise Risk & Audit | New York, NY, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4495825992) |
 | C | unspecified | Better Morning, Inc. | Compliance and QI Interns | Washington, DC, United States | 2026-09-15 | [apply](https://jobs.smartrecruiters.com/BetterMorningInc/744000149496679) |
 | C | unspecified | Blockhouse | Accounting Intern | New York, NY, USA | 2026-11-05 | [apply](https://simplify.jobs/jobs/click/5545dea8-4e7a-41b6-abfe-2c180e2cb6c6) |
 | C | unspecified | Blockhouse | Accounting Intern | New York City Area | 2026-11-05 | [apply](https://jobs.ashbyhq.com/blockhouse/ffd954f2-ab2d-4a88-a15b-d77dfa05839a) |
@@ -1925,6 +1910,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | BlueCross BlueShield of South Carolina | Audit Student Intern (Accounting) – Year-Round | Palmetto GBA | Columbia, SC, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503243351) |
 | C | unspecified | BlueHub Capital | Lending Intern | Boston, MA, USA | 2026-12-11 | [apply](https://simplify.jobs/jobs/click/c5c2d30d-486d-4da0-a33b-2e13410cc910) |
 | C | unspecified | BlueHub Capital | Portfolio Management Intern | Boston, MA, USA | 2026-12-08 | [apply](https://simplify.jobs/jobs/click/b4280731-2e08-4183-9cc6-f018bd7b2040) |
+| C | unspecified | Boehringer Ingelheim | External Alternative CMC Development, AI and Digital Strategy - Intern | Ridgefield, CT, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4494445627) |
 | C | unspecified | Booz Allen Hamilton | University - Defense Strategy Intern | 2 Locations | Posted 12 Days Ago | [apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/San-Diego-CA/University---Defense-Strategy-Intern_R0254269) |
 | C | unspecified | BorgWarner | Program Management Intern | Arden - North Carolina - USA | Posted Today | [apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Arden---North-Carolina---USA/Program-Management-Intern_R2026-4004) |
 | C | unspecified | BorgWarner | Technical Business Development Intern (Year-Round) | Auburn Hills - Michigan - USA | Posted 30+ Days Ago | [apply](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Auburn-Hills---Michigan---USA/Industrial-Sales-and-Marketing-Intern--Year-Round-_R2026-4045) |
@@ -1950,13 +1936,16 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | C&S Wholesale Grocers, LLC | Supply Chain Operations Intern | Aberdeen, MD | Posted 30+ Days Ago | [apply](https://cswg.wd1.myworkdayjobs.com/CS_Careers/job/Aberdeen-MD/Supply-Chain-Operations-Intern_R-269109) |
 | C | unspecified | C.H. Robinson | Intern - Less-Than-Truckload (LTL) Pricing Analyst | 2 Locations | Posted 30+ Days Ago | [apply](https://chrobinson.wd5.myworkdayjobs.com/CHRobinson/job/Kansas-City-MO-United-States-of-America/Intern---Less-Than-Truckload--LTL--Pricing-Analyst_R49991-1) |
 | C | unspecified | CASE Agency | Intern, Strategy & Account Management | New York, New York, United States | 2025-12-17 | [apply](https://job-boards.greenhouse.io/caseagency/jobs/4025146007) |
+| C | unspecified | CCK Strategies | Audit & Assurance Intern - Spring 2028 | Tulsa, OK, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4442767768) |
 | C | unspecified | CCK Strategies | Audit & Assurance Intern - Summer 2028 | Tulsa, OK, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4471163031) |
 | C | unspecified | CDPQ Infra | Intern, Finance - REM | Montréal, QC | Posted 17 Days Ago | [apply](https://cdpqfiliales.wd10.myworkdayjobs.com/CDPQ-Infra/job/Montral-QC/Stagiaire--Finances---REM_R353) |
 | C | unspecified | CEFCU | Internal Audit Intern | Peoria IL | Posted 30+ Days Ago | [apply](https://cefcu.wd5.myworkdayjobs.com/CEFCU/job/Peoria-IL/Internal-Audit-Intern_R4185) |
 | C | unspecified | CEFCU | Market Strategy & Promotions Intern | Peoria IL | Posted 30+ Days Ago | [apply](https://cefcu.wd5.myworkdayjobs.com/CEFCU/job/Peoria-IL/Market-Strategy---Promotions-Intern_R4181) |
+| C | unspecified | CF Industries | Finance & Accounting Internship | Northbrook, IL, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503753602) |
 | C | unspecified | CLA (CliftonLarsonAllen LLP) | Tax/Audit Intern - Winter 2028 - Nashville, TN | Nashville, TN | Posted 30+ Days Ago | [apply](https://cliftonlarsonallen.wd115.myworkdayjobs.com/CLA/job/Nashville-TN/Tax-Audit-Intern---Winter-2028---Nashville--TN_R18147) |
 | C | unspecified | CLA (CliftonLarsonAllen) | Tax / Audit Intern - Winter 2028 - Northeast WI | Sheboygan, WI, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4502183197) |
 | C | unspecified | CLA (CliftonLarsonAllen) | Tax / Audit Intern - Winter 2028 - Northeast WI | Green Bay, WI, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4502179386) |
+| C | unspecified | CLA (CliftonLarsonAllen) | Tax / Audit Intern - Winter 2028 - Northeast WI | Oshkosh, WI, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4502163982) |
 | C | unspecified | CME Group | Quantitative Data & AI Analytics Intern - Year Round | New York - 300 Vesey Street | Posted 12 Days Ago | [apply](https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/New-York---300-Vesey-Street/Quantitative-Data---AI-Analytics-Intern---Year-Round_35061) |
 | C | unspecified | Cable One | Business Development Intern | Phoenix AZ | Posted 26 Days Ago | [apply](https://cableone.wd1.myworkdayjobs.com/Cable_One_External_Careers/job/Phoenix-AZ/Business-Development-Intern_R-107691) |
 | C | unspecified | Cadence | Intern: AI for Silicon Test Data Analytics & Failure Analysis | VALBONNE (Sophia) | Posted 30+ Days Ago | [apply](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/VALBONNE-Sophia/Intern--AI-for-Silicon-Test-Data-Analytics---Failure-Analysis_R56810-1) |
@@ -1970,14 +1959,13 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Carlisle | Marketing Intern - AI Content Strategy/Operations | Carlisle, Pennsylvania, , United States | 2026-10-12 | [apply](https://jobs.smartrecruiters.com/carlisle/3743990016056087) |
 | C | unspecified | Carpenter Technology Corporation | Corporate Accounting Intern | Reading, PA | Posted 30+ Days Ago | [apply](https://cartech.wd5.myworkdayjobs.com/CTCExternal/job/Reading-PA/Corporate-Accounting-Intern_26970) |
 | C | unspecified | Carr, Riggs & Ingram | Audit Intern - Spring 2028 (Enterprise, AL) | Enterprise, AL, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504132132) |
-| C | unspecified | Carr, Riggs & Ingram | Audit Intern - Spring 2028 (Indianapolis, IN) | Indianapolis, IN, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4366200804) |
 | C | unspecified | Carvana | Team Lead, Market Operations - University Park, IL  | Anywhere, USA | 2026-11-30 | [apply](https://www.carvana.com/careers/apply?gh_jid=8053938) |
 | C | unspecified | Castelion Corporation | Intern, Flight Operations  | Torrance, CA | 2026-12-15 | [apply](https://job-boards.greenhouse.io/castelioncorporation/jobs/4554739009) |
 | C | unspecified | Caterpillar | Financial Intern | Santiago, Region Metropolitana de Santiago | Posted 5 Days Ago | [apply](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Santiago-Region-Metropolitana-de-Santiago/Financial-Intern_R0000396320) |
 | C | unspecified | Cboe | Enterprise Strategy & Corporate Development Intern | Chicago, IL, USA; New York, NY, USA | 2026-11-04 | [apply](https://simplify.jobs/jobs/click/a91502f8-fac8-44b6-ae8a-3f7479425392) |
 | C | unspecified | Cboe | Equities Rotational Intern | New York, NY, USA | 2026-12-08 | [apply](https://simplify.jobs/jobs/click/ef816cbe-39dd-49a7-adf1-65af7b1c7a95) |
 | C | unspecified | Cboe | Quant & Data Analytics Intern | Chicago, IL, USA; Kansas City, MO, USA; New York, NY, USA | 2026-10-02 | [apply](https://simplify.jobs/jobs/click/82983d30-e0d9-4a6c-b404-3761e8773222) |
-| C | unspecified | Cboe Global Markets | Enterprise Strategy & Corporate Development Intern | Chicago, IL, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4487570159) |
+| C | unspecified | Cencora | Portfolio Operations Intern | Texas, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4502013366) |
 | C | unspecified | Center for Internet Security | Marketing Operations Intern - Remote | Remote | Posted 24 Days Ago | [apply](https://cisecurity.wd1.myworkdayjobs.com/CIS_External_Career_Site/job/Remote/Marketing-Operations-Intern---Remote_JR100244) |
 | C | unspecified | Centier Bank | Business Banking Intern |  |  | [apply](https://centier.wd501.myworkdayjobs.com/centierbankcareers/job/Valparaiso-IN/Business-Banking-Intern_R3007) |
 | C | unspecified | Centier Bank | Investment Services Intern |  |  | [apply](https://centier.wd501.myworkdayjobs.com/centierbankcareers/job/Merrillville-IN/Investment-Services-Intern_R3014) |
@@ -1989,7 +1977,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Cerity Partners | Tax Admin Intern |  | Posted 10 Days Ago | [apply](https://ceritypartners.wd12.myworkdayjobs.com/ceritypartnerscareers/job/Tax-Admin-Intern_R1038) |
 | C | unspecified | Cerved | Financial Analyst Intern | 3 Locations | Posted 30+ Days Ago | [apply](https://cerved.wd3.myworkdayjobs.com/Cerved/job/Torino-Italy/Financial-Analyst-Intern_R-0000003505) |
 | C | unspecified | Charles River Associates | Bachelor's/Master's Accounting/Business/Finance Consulting Analyst/Associate Intern | Boston, MA, USA | 2026-08-28 | [apply](https://simplify.jobs/jobs/click/2cd07736-9bca-411a-a1b6-ccfcf52747f9) |
-| C | unspecified | Charles Schwab | 2027 Treasury Modeling Intern | Lone Tree, CO, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4493444236) |
 | C | unspecified | Cherry Bekaert | Spring 2028 Audit Intern- Houston | Houston, TX | Posted 11 Days Ago | [apply](https://cbh.wd12.myworkdayjobs.com/CherryBekaertEarlyCareers/job/Houston-TX/Spring-2028-Audit-Intern--Houston_JR101274) |
 | C | unspecified | Cherry Bekaert | Summer 2028 Tax Intern - Ft Lauderdale | Ft. Lauderdale, FL | Posted 30+ Days Ago | [apply](https://cbh.wd12.myworkdayjobs.com/CherryBekaertEarlyCareers/job/Ft-Lauderdale-FL/Summer-2028-Tax-Intern---Ft-Lauderdale_JR100965-1) |
 | C | unspecified | Children's Healthcare of Atlanta | HR Operations Intern | Children's Healthcare of Atlanta Support Center | Posted 3 Days Ago | [apply](https://choa.wd12.myworkdayjobs.com/externalcareers/job/Childrens-Healthcare-of-Atlanta-Support-Center/HR-Operations-Intern_R-39546) |
@@ -2008,17 +1995,17 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Citi | Banking Summer Associate Intern | New York, NY, USA | 2026-10-02 | [apply](https://simplify.jobs/jobs/click/0e6bfdd8-b8bd-497f-afa2-fbbca3341dc1) |
 | C | unspecified | Citi | Banking – Latin America Group Summer Associate Intern | New York, NY, USA | 2026-10-02 | [apply](https://simplify.jobs/jobs/click/e87deb70-2caf-479c-9156-53a71208feca) |
 | C | unspecified | Citi | Functions Associate Intern | New York, NY, USA | 2026-09-29 | [apply](https://simplify.jobs/jobs/click/b4cf139f-d985-45e9-9198-004d44dff148) |
-| C | unspecified | City of Arlington | Intern - Stormwater Environmental Compliance | PW Main Street Facility | Posted Yesterday | [apply](https://arlingtontx.wd503.myworkdayjobs.com/cityofarlingtoncareers/job/PW-Main-Street-Facility/Intern---Stormwater-Environmental-Compliance_JR102230) |
+| C | unspecified | City of Arlington | Intern - Stormwater Environmental Compliance | PW Main Street Facility | Posted 2 Days Ago | [apply](https://arlingtontx.wd503.myworkdayjobs.com/cityofarlingtoncareers/job/PW-Main-Street-Facility/Intern---Stormwater-Environmental-Compliance_JR102230) |
 | C | unspecified | City of New York | Business Analyst Intern (QA College Aide) | New York, NY, United States | 2026-12-09 | [apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017333816) |
 | C | unspecified | Clasp | Director of Product, Clasp Student Finance | Remote | 2026-11-11 | [apply](https://jobs.ashbyhq.com/clasp-group/f8d587df-da38-414f-abba-92c78eff7eff) |
 | C | unspecified | Clearwater Analytics | Data Management & Reporting Intern | New York, NY, USA | 2026-09-23 | [apply](https://simplify.jobs/jobs/click/34268de3-1ced-49b4-b73b-afe70c6d0216) |
 | C | unspecified | Climate First Bank | Business Strategy and Analytics Intern | United States - Remote | 2026-11-17 | [apply](https://job-boards.greenhouse.io/climatefirstbank/jobs/4510870009) |
+| C | unspecified | CloudHQ, LLC | Development Intern (Mixed-Use Development) | Washington, DC, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4493434865) |
 | C | unspecified | Clozd | Part-Time Operations Analyst - Outreach & Scheduling (Student Role) | Lehi, UT | 2024-09-07 | [apply](https://jobs.lever.co/Clozd/c884cf69-2866-4c36-92a3-5a4016251aac) |
 | C | unspecified | Cochlear | Finance Operations Intern | Panama | Posted 24 Days Ago | [apply](https://cochlear.wd3.myworkdayjobs.com/Cochlear_Careers/job/Panama/Finance-Operations-Intern_R-624450) |
 | C | unspecified | Cochlear | Marketing Operations Intern | Panama | Posted 4 Days Ago | [apply](https://cochlear.wd3.myworkdayjobs.com/Cochlear_Careers/job/Panama/Marketing-Operations-Intern_R-624619) |
 | C | unspecified | Cohen & Co | Assurance Intern, Spring 2028 | Denver, CO, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4502199283) |
 | C | unspecified | Cohen & Co | Assurance Intern, Summer 2028 | Youngstown, OH, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4502301219) |
-| C | unspecified | Cohen & Co | Tax Intern, Summer 2028 | Youngstown, OH, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4502195426) |
 | C | unspecified | Coinbase | Accounting Intern | New York, NY, USA | 2026-09-09 | [apply](https://simplify.jobs/jobs/click/08d4e650-15b4-42dc-afdf-9240a0db52d8) |
 | C | unspecified | Coinbase | Institutional Operations Intern | New York, NY, USA | 2026-09-09 | [apply](https://simplify.jobs/jobs/click/a75a0f93-e092-4b75-b256-2ce6d4556640) |
 | C | unspecified | Coinbase | Internal Audit Intern | New York, NY, USA | 2026-09-09 | [apply](https://simplify.jobs/jobs/click/1c07fcf5-c6e0-48f4-b5c2-b756fe268283) |
@@ -2026,12 +2013,12 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Coinbase | People Analytics Intern | New York, NY, USA | 2026-09-09 | [apply](https://simplify.jobs/jobs/click/fc37e578-b9e2-475c-8b6a-2fcf313f6d7c) |
 | C | unspecified | Coinbase | Strategic Sourcing Intern | New York, NY, USA | 2026-11-11 | [apply](https://simplify.jobs/jobs/click/7a38f3c0-b386-484d-b57c-f76f3314bb4d) |
 | C | unspecified | Coinbase | Tax Information Reporting Intern | New York, NY, USA | 2026-09-22 | [apply](https://simplify.jobs/jobs/click/451e6a19-92df-4df9-8d2c-d43119ac6c39) |
-| C | unspecified | Coinbase | Tax Information Reporting Intern | San Francisco, CA, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4468179785) |
 | C | unspecified | Coinbase | Tax Operations Intern | New York, NY, USA | 2026-09-09 | [apply](https://simplify.jobs/jobs/click/4bde94d2-886f-4a5d-a560-cf4e50598818) |
 | C | unspecified | Colgate-Palmolive | Data Analyst & Visualization Intern | New York, NY, USA | 2026-11-27 | [apply](https://simplify.jobs/jobs/click/c59528c3-9c8c-4d8f-af56-5529bdf7f856) |
 | C | unspecified | Collaborative Solutions | Workday Student Financials Consultant | 5 Locations |  | [apply](https://collaborative.wd1.myworkdayjobs.com/AllOpenings/job/AUS---Melbourne---Remote/Workday-Student-Financials-Consultant_JR-17313-1) |
 | C | unspecified | Collaborative Solutions | Workday Student Senior Principal Consultant, Records & Admissions | 5 Locations |  | [apply](https://collaborative.wd1.myworkdayjobs.com/AllOpenings/job/AUS---Melbourne---Remote/Workday-Student-Principal-Consultant--Records---Admissions_JR-17314) |
 | C | unspecified | Colorado School of Mines | Project Manager, Campus Business Operations | Colorado | Posted 18 Days Ago | [apply](https://mines.wd1.myworkdayjobs.com/Mines_Careers/job/Colorado/Project-Manager--Campus-Business-Operations_JR110335) |
+| C | unspecified | Commonwealth of Kentucky | Team Kentucky Internship Program - Finance & Administration - Office of Statewide Accounting Srvs | Frankfort, KY, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4492813910) |
 | C | unspecified | Community Boost Consulting | Digital Marketing Consulting Intern | San Diego, CA, United States | 2016-05-13 | [apply](https://jobs.smartrecruiters.com/CommunityBoostConsulting/92222385) |
 | C | unspecified | Compeer Financial | Intern Appraisal Operations | WI-Janesville; MN-Lakeville; IL-Bloomington; WI-Sun Prairie; | 2026-10-21 | [apply](https://job-boards.greenhouse.io/compeerfinancial/jobs/5409802008) |
 | C | unspecified | Complex | Complex News Intern 2027- College Credit | New York | 2026-12-09 | [apply](https://jobs.lever.co/Complex/42d756c7-cf3b-4c2c-b623-f796381e7dd3) |
@@ -2049,6 +2036,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Consigli Construction | Field Operations Intern | New York, NY, USA | 2026-08-26 | [apply](https://simplify.jobs/jobs/click/f288f2c9-dc62-4b72-85d7-0d70a6e7b1bb) |
 | C | unspecified | Constellation Brands | Intern, Corporate FP&A | Rochester, New York | Posted 24 Days Ago | [apply](https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers/job/Rochester-New-York/Intern--Corporate-FP-A_R-41648) |
 | C | unspecified | Constellation Brands | Intern, Human Resources - People Analytics & Reporting | Rochester, New York | Posted 14 Days Ago | [apply](https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers/job/Rochester-New-York/Intern--Human-Resources---People-Analytics---Reporting_R-41724) |
+| C | unspecified | Constellation Brands | Intern, Investor Relations | Rochester, NY, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4487069531) |
 | C | unspecified | Constellation Brands | Intern, Revenue Growth Management | Chicago, Illinois | Posted 12 Days Ago | [apply](https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers/job/Chicago-Illinois/Intern--Revenue-Growth-Management_R-41741) |
 | C | unspecified | Continental Group Sector ContiTech | Intern-Sales Operations | Fairlawn, Ohio, United States | 2026-11-20 | [apply](https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000162781396) |
 | C | unspecified | Copart | Strategic Analyst Intern | Dallas, TX - Headquarters | Posted 25 Days Ago | [apply](https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern_JR104599-1) |
@@ -2056,7 +2044,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Corcept Therapeutics | Development Operations Intern | Redwood City, California, United States | 2026-12-15 | [apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290290004) |
 | C | unspecified | Corient | Individual Equity Strategy Intern | Boston, MA, USA; Chicago, IL, USA; New York, NY, USA | 2026-07-27 | [apply](https://simplify.jobs/jobs/click/ef448968-a118-4d69-88aa-1f268da9956c) |
 | C | unspecified | Corsair | AI Solution Sales and Strategy Analyst Intern | Milpitas, CA, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4502085865) |
-| C | unspecified | Corsair | Internal Audit Intern | Milpitas, CA, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4502505045) |
+| C | unspecified | Corsair | Accounting Automation & AI Intern | Milpitas, CA, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4502096575) |
 | C | unspecified | Costello Medical | Analyst/Medical Writer Intern | Boston, MA, USA | 2026-08-07 | [apply](https://simplify.jobs/jobs/click/aa66ef3a-8c9b-4410-a84f-0a2141784971) |
 | C | unspecified | Covista | Manager, Student Finance | Lisle, IL, United States | 2026-11-24 | [apply](https://jobs.smartrecruiters.com/Covista/744000163542999) |
 | C | unspecified | Covista | Student Finance Analyst I | Lisle, IL, United States | 2026-10-21 | [apply](https://jobs.smartrecruiters.com/Covista/744000156834750) |
@@ -2094,6 +2082,8 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | DV Trading | Futures & Options Trading Analyst Intern | New York, NY, USA | 2026-08-26 | [apply](https://simplify.jobs/jobs/click/cca94bc1-ca14-4a30-b4a1-7484452d46f6) |
 | C | unspecified | DXC Technology | Network Operation Analyst Level 1 Internship (2026/2027 Intake) | MYS - PETALING JAYA | Posted 30+ Days Ago | [apply](https://dxctechnology.wd1.myworkdayjobs.com/DXCJobs/job/MYS---PETALING-JAYA/Network-Operation-Analyst-Level-1-Internship--2026-Intake-_51580570) |
 | C | unspecified | DaVita Kidney Care | JV Intern (Non-Exempt) | Auburn, WA, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503237553) |
+| C | unspecified | DaVita Kidney Care | SOX Intern (Non-Exempt) | Auburn, WA, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503239433) |
+| C | unspecified | Daiichi Sankyo | Global Business Strategy & Analytics Intern | Basking Ridge, NJ, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4488040858) |
 | C | unspecified | Dallas College | Administrative Support Student Assistant (Financial Aid EFC) | Eastfield Campus; B Building | Posted 30+ Days Ago | [apply](https://dallascollege.wd1.myworkdayjobs.com/WorkStudy/job/Eastfield-Campus-B-Building/Administrative-Support-Student-Assistant--Financial-Aid-EFC-_R13121) |
 | C | unspecified | Delta Dental of Michigan | Internship - Compliance Training and Technology | Okemos, MI | Posted 19 Days Ago | [apply](https://rhsc.wd5.myworkdayjobs.com/Delta_Dental_of_Michigan/job/Okemos-MI/Internship---Compliance-Training-and-Technology_JR101504) |
 | C | unspecified | Desjardins | Student job, Advisory Agent, Member and Client Experience | 2 Locations | Posted 7 Days Ago | [apply](https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Caisse-Desjardins-de-Bellechasse/Emploi-tudiant--Agent-conseil-ou-agente-conseil--Exprience-membre-et-client_R2614146-2) |
@@ -2123,7 +2113,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Duetti | Data Intern | New York, NY, USA | 2026-11-16 | [apply](https://simplify.jobs/jobs/click/92f9d8ff-e826-4aa9-b47b-b379a4227b94) |
 | C | unspecified | Duetti | Finance Intern | New York, NY, USA | 2026-11-16 | [apply](https://simplify.jobs/jobs/click/81eb2d17-37b9-4bd9-bb64-5f041e7af732) |
 | C | unspecified | Duetti | Investment Intern | New York, NY, USA | 2026-11-16 | [apply](https://simplify.jobs/jobs/click/3272d78b-399e-4038-81b3-fc14e0ef6645) |
-| C | unspecified | Dycom Industries, Inc | Internal Audit Intern | West Palm Beach, FL, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4503401816) |
 | C | unspecified | Dynamic Catholic | Internship - Project Management | Erlanger, Kentucky | 2026-09-02 | [apply](https://jobs.lever.co/dynamiccatholic/5ff4e715-64f2-4558-a412-b10aeb2a24fb) |
 | C | unspecified | ELIXIR MULTINATIONAL | Strategy & Business Development Intern | Dallas, TX, United States | 2021-01-20 | [apply](https://jobs.smartrecruiters.com/ELIXIRMULTINATIONAL/743999731884842) |
 | C | unspecified | EMC Insurance | Underwriting Intern - South Central Region (Wichita) | Kansas | Posted 6 Days Ago | [apply](https://emcins.wd5.myworkdayjobs.com/EMC_Careers/job/Kansas/Underwriting-Intern---South-Central-Region--Wichita-_R6567-1) |
@@ -2137,7 +2126,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | EP Wealth Advisors | Wealth Management Intern | Chicago/Skokie IL | 2026-11-11 | [apply](https://jobs.lever.co/epwealth/e3f210b2-5dae-4a1e-b5d5-68985fb4a4a4) |
 | C | unspecified | EP Wealth Advisors | Wealth Management Intern | Salt Lake City UT | 2026-11-11 | [apply](https://jobs.lever.co/epwealth/eb68f365-2d79-4c78-98fd-f62183c19255) |
 | C | unspecified | EP Wealth Advisors | Wealth Management Intern | Torrance CA | 2026-11-11 | [apply](https://jobs.lever.co/epwealth/f73a2a50-c32d-4c43-8cbf-37667e546d28) |
-| C | unspecified | Edward Jones | Financial Advisor Branch Intern | Lawrenceburg, IN, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4478836121) |
 | C | unspecified | Ekimetrics | 6 months Internship in Strategy & Data Science | New York | New York | 2018-10-29 | [apply](https://jobs.lever.co/ekimetrics/d8f0b664-ad5b-4111-a1dc-a8143934bf24) |
 | C | unspecified | Ekimetrics | Strategy & Data Science Intern | New York, NY, USA | 2025-12-02 | [apply](https://simplify.jobs/jobs/click/97964cb8-fdda-4a97-a78d-19c194e59388) |
 | C | unspecified | Elanco | O2C Credit & Collections Intern with Dutch | PL - Warszawa | Posted 30+ Days Ago | [apply](https://elanco.wd5.myworkdayjobs.com/External_Career/job/PL---Warszawa/O2C-Credit---Collections-Intern-with-Dutch_R0027088-1) |
@@ -2153,6 +2141,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Encova Insurance | Intern, Corporate Analytics | Columbus, OH | Posted 21 Days Ago | [apply](https://encova.wd1.myworkdayjobs.com/Search/job/Columbus-OH/Intern--Corporate-Analytics_R002117) |
 | C | unspecified | Encova Insurance | Intern, Internal Audit | Columbus, OH | Posted 21 Days Ago | [apply](https://encova.wd1.myworkdayjobs.com/Search/job/Columbus-OH/Intern--Internal-Audit_R002128) |
 | C | unspecified | Endpoint Clinical | Business Development Intern | Remote US | 2026-07-23 | [apply](https://jobs.lever.co/endpointclinical/22bcfb31-cc62-4c7d-a43b-87a0fa79ce32) |
+| C | unspecified | Energy Transfer | Intern - Finance/Treasury | Dallas, TX, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504178642) |
 | C | unspecified | Energy Transfer | Intern - Power Opt | Houston, TX, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504172985) |
 | C | unspecified | Energy Transfer | Intern Crude Business Dev | Houston, TX, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504194093) |
 | C | unspecified | Enformion | Business Development Representative Intern – Part Time  | Tampa, FL (Hybrid in Tampa office) | 2026-12-01 | [apply](https://job-boards.greenhouse.io/enformion/jobs/5302084007) |
@@ -2163,7 +2152,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Entegris | Filtration Portfolio Automation Intern | Billerica, MA | Posted 5 Days Ago | [apply](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Billerica-MA/Filtration-Portfolio-Automation-Intern_REQ-15840) |
 | C | unspecified | Environmental Defense Fund | Strategic Communications Intern | Remote in USA; Boston, MA, USA; Washington, DC, USA | 2026-11-17 | [apply](https://simplify.jobs/jobs/click/83db09b2-37db-436e-b63b-46f5fc1ffe44) |
 | C | unspecified | Equal Ventures | MBA Intern | New York, NY, USA | 2026-08-26 | [apply](https://simplify.jobs/jobs/click/bd40e052-c080-4ae4-be92-16b3ef1e44e1) |
-| C | unspecified | EquipmentShare | Intern: Accounting | Columbia, MO (Headquarters) | 2026-12-17 | [apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8446717) |
+| C | unspecified | EquipmentShare | Intern: Accounting | Columbia, MO (Headquarters) | 2026-12-17 | [apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8201421) |
 | C | unspecified | Equitable Holdings | Marketing Insights & Analytics Intern | New York, NY, USA | 2026-12-17 | [apply](https://simplify.jobs/jobs/click/26a661fc-89be-4fa6-937b-fb944cd87b46) |
 | C | unspecified | Ericsson | Strategy Analyst Intern | Plano, TX, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4468014893) |
 | C | unspecified | Ernst & Young | Associate Intern | Boston, MA, USA; San Francisco, CA, USA; Los Angeles, CA, US | 2026-09-07 | [apply](https://simplify.jobs/jobs/click/1aabc22e-1fb5-4112-982f-6ac8f727c097) |
@@ -2268,12 +2257,11 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Fortrea | Strategic Pricing Intern (Leeds, United Kingdom) | Leeds | Posted 27 Days Ago | [apply](https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Leeds/Strategic-Pricing-Intern--Leeds--United-Kingdom-_266583) |
 | C | unspecified | Frazier & Deeter | Campus 2027 Spring Tax Intern | Huntsville, Alabama, United States | 2026-11-23 | [apply](https://job-boards.greenhouse.io/frazierdeeter/jobs/8214073003) |
 | C | unspecified | Frazier & Deeter | Campus 2028 Spring Assurance Intern | Nashville, TN, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4476490039) |
+| C | unspecified | Frazier & Deeter | Campus 2028 Spring Assurance Intern | Atlanta, GA, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4476480411) |
+| C | unspecified | Frazier & Deeter | Campus 2028 Spring Assurance Intern | Huntsville, AL, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4476488056) |
 | C | unspecified | Frazier & Deeter | Campus 2028 Spring Assurance Intern | Atlanta, Georgia, United States; Charlotte, North Carolina,  | 2026-11-30 | [apply](https://job-boards.greenhouse.io/frazierdeeter/jobs/7978879003) |
 | C | unspecified | Frazier & Deeter | Campus 2028 Spring Tax Intern | Canton, Massachusetts, United States; Charlotte, North Carol | 2026-11-30 | [apply](https://job-boards.greenhouse.io/frazierdeeter/jobs/7978823003) |
-| C | unspecified | Frazier & Deeter | Campus 2028 Summer Assurance Intern | Nashville, TN, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4476469978) |
 | C | unspecified | Frazier & Deeter | Campus 2028 Summer Assurance Intern | Atlanta, Georgia, United States; Huntsville, Alabama, United | 2026-11-30 | [apply](https://job-boards.greenhouse.io/frazierdeeter/jobs/7978885003) |
-| C | unspecified | Frazier & Deeter | Campus 2028 Summer Tax Intern | Plymouth, MN, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4476487141) |
-| C | unspecified | Frazier & Deeter | Campus 2028 Summer Tax Intern | Huntsville, AL, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4476473742) |
 | C | unspecified | Frazier & Deeter | Campus 2028 Summer Tax Intern | Alpharetta, Georgia, United States; Atlanta, Georgia, United | 2026-11-30 | [apply](https://job-boards.greenhouse.io/frazierdeeter/jobs/7978864003) |
 | C | unspecified | Fresh Digital Group | Strategy Intern | New York, NY, United States | 2018-09-26 | [apply](https://jobs.smartrecruiters.com/FreshDigitalGroup/743999677135829) |
 | C | unspecified | Freudenberg Group | Finance/Accounting Intern | Durham, NC | Posted 30+ Days Ago | [apply](https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Durham-NC/Finance-Accounting-Intern_R_00107225-1) |
@@ -2281,6 +2269,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Freudenberg Group | Working Student in Strategic Purchasing (f/m/d) | Bensheim | Posted 19 Days Ago | [apply](https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Bensheim/Working-Student-in-Strategic-Purchasing--f-m-d-_R_00107680) |
 | C | unspecified | Full Sail University | Change of Enrollment Financial Aid Student Advisor | Full Sail | Posted 26 Days Ago | [apply](https://fullsail.wd1.myworkdayjobs.com/External/job/Full-Sail/COE-Financial-Aid-Student-Advisor_R00010742) |
 | C | unspecified | GG Advisors | Tax Internship | Leawood, KS | 2026-09-22 | [apply](https://job-boards.greenhouse.io/ggadvisorskc/jobs/5242378007) |
+| C | unspecified | GM Financial | Intern - Economic Analysis | Fort Worth, TX, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4467141087) |
 | C | unspecified | Galaxy | Finance Intern | New York, NY, USA | 2026-11-19 | [apply](https://simplify.jobs/jobs/click/d8cfd051-9a3d-41b8-a2b1-6442360684a9) |
 | C | unspecified | Galaxy | Research Intern | New York, NY, USA | 2026-11-06 | [apply](https://simplify.jobs/jobs/click/3ff3fb2d-cf04-4122-8bce-deb86186d058) |
 | C | unspecified | Galaxy | Risk Intern | New York, NY, USA | 2026-12-11 | [apply](https://simplify.jobs/jobs/click/7ba8ff92-5409-41f6-8b7a-44cd58d1720d) |
@@ -2317,6 +2306,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | GlobalFoundries | 2H University Intern - IP Program Management & QA | SGP - Woodlands | Posted 30+ Days Ago | [apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/XMLNAME-2H-University-Intern---IP-Program-Management---QA_JR-2502782) |
 | C | unspecified | GoLinks | Operations & HR Intern | San Jose, CA - HQ | 2026-12-01 | [apply](https://jobs.ashbyhq.com/golinks/cd362a01-a672-4e2d-86ea-fb9b52d390b1) |
 | C | unspecified | Goldman Sachs | 2027 | Americas | Returnship Program | Dallas | Asset & Wealth Management | Seasonal Intern | Dallas, TX, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4503315212) |
+| C | unspecified | Goldman Sachs | 2027 | Americas | Returnship Program | New York City Area | Internal Audit, Technology Audit | Seasonal Intern | New York, NY, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4503307514) |
 | C | unspecified | Goldman Sachs | Associate Intern | New York, NY, USA | 2026-08-15 | [apply](https://simplify.jobs/jobs/click/629fac72-4880-42e9-b648-cdfa036a00ac) |
 | C | unspecified | Goldman Sachs | Quantitative Strategist Associate Intern | New York, NY, USA | 2026-08-15 | [apply](https://simplify.jobs/jobs/click/bec41fe0-ae4c-44d3-bddd-15ca4a245c18) |
 | C | unspecified | Goldman Sachs | Quantitative Strats Summer Associate Intern | New York, NY, USA | 2026-08-15 | [apply](https://simplify.jobs/jobs/click/443c0a68-63ca-4026-94b7-cf3e555f2d0f) |
@@ -2367,9 +2357,9 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Hilcorp | I-26075 - Accounting Part-Time Intern | Houston, TX | Posted 30+ Days Ago | [apply](https://hec.wd5.myworkdayjobs.com/Hilcorp_Energy_Company/job/Houston-TX/I-26075---Accounting-Part-Time-Intern_R005834-1) |
 | C | unspecified | Hillel International | Director of Operations at Schilit Hillel at University of Florida | Gainesville, Florida, United States | 2026-12-07 | [apply](https://job-boards.greenhouse.io/hillel/jobs/4747663005) |
 | C | unspecified | Hillel International | Operations Associate at Hillel at the University of Vermont | Burlington, Vermont, United States | 2026-11-11 | [apply](https://job-boards.greenhouse.io/hillel/jobs/4753457005) |
-| C | unspecified | Hillel International | Operations Intern, Talent Development & Training | Washington, District of Columbia, United States | 2026-10-27 | [apply](https://job-boards.greenhouse.io/hillel/jobs/4743195005) |
 | C | unspecified | HireVue Inc | Integrations Consultant Intern | Fully Remote USA | Sandy, UT, United States | 2026-11-24 | [apply](https://jobs.smartrecruiters.com/HireVue/744000163544902) |
 | C | unspecified | Hitachi | Finance Internship | Holland, Michigan, United States | Posted 6 Days Ago | [apply](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Holland-Michigan-United-States/Finance-Internship_R0153050) |
+| C | unspecified | Hollister Incorporated | Global Operations FP&A Intern (2027) | Libertyville, IL, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4504301301) |
 | C | unspecified | Hong Leong Bank | Intern – Internal Audit (Personal Financial Services & Regional Wealth Management) | HLT-Hong Leong Tower   |   Internal Audit | Posted 3 Days Ago | [apply](https://hlb.wd3.myworkdayjobs.com/HLBCareers/job/HLT-Hong-Leong-Tower/Intern---Internal-Audit--Personal-Financial-Services---Regional-Wealth-Management_JR0000027062) |
 | C | unspecified | Hong Leong Bank | Intern, Regional Wealth Management | HLT-Hong Leong Tower   |   Regional Wealth Management | Posted 30+ Days Ago | [apply](https://hlb.wd3.myworkdayjobs.com/HLBCareers/job/HLT-Hong-Leong-Tower/Intern--Regional-Wealth-Management_JR0000026359) |
 | C | unspecified | Hook Music | Quality Assurance Intern | New York, NY, USA | 2026-12-01 | [apply](https://simplify.jobs/jobs/click/61079112-baaa-4179-b9a2-90024c899427) |
@@ -2380,8 +2370,10 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Houlihan Lokey | Financial Analyst Intern | Dallas, TX, USA; Chicago, IL, USA; New York, NY, USA | 2026-12-01 | [apply](https://simplify.jobs/jobs/click/8396bef0-5493-446b-ae10-af72392f0a0e) |
 | C | unspecified | Howard University | Student Financial Customer Service Analyst | Mordecai Wyatt Johnson Building | Posted 30+ Days Ago | [apply](https://howard.wd1.myworkdayjobs.com/HU/job/Mordecai-Wyatt-Johnson-Building/Student-Financial-Customer-Service-Analyst_JR108729-1) |
 | C | unspecified | Howden | Underwriter Intern | New York, NY, USA | 2026-10-14 | [apply](https://simplify.jobs/jobs/click/8b95e0f9-979d-468b-b678-e2fcc4c3fa7a) |
+| C | unspecified | Howmet Aerospace | Intern - Treasury | Pittsburgh, PA, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4486276838) |
 | C | unspecified | Huck Adventures | Research Analyst Intern | Boulder, CO, United States | 2021-05-12 | [apply](https://jobs.smartrecruiters.com/HuckAdventures/743999747985535) |
 | C | unspecified | Huntington Bancshares | Summer 2028 Investment Banking Intern | Boston, MA, USA; Philadelphia, PA, USA; Chicago, IL, USA | 2026-12-01 | [apply](https://simplify.jobs/jobs/click/7cce5172-fe50-477e-8102-b786c18eeb72) |
+| C | unspecified | Huron | Pharmacy Consulting Associate Intern 2027 | Chicago, IL, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4502040235) |
 | C | unspecified | Höganäs | Intern Sales Operations/Administration | Mogi das Cruzes | Posted 17 Days Ago | [apply](https://hoganas.wd3.myworkdayjobs.com/Careers/job/Mogi-das-Cruzes/Intern-Sales-Operations-Administration_JR1515) |
 | C | unspecified | IAT Insurance Group | Business Analyst Internship | 3 Locations | Posted 30+ Days Ago | [apply](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Kansas-City-MO/Business-Analyst-Internship_JR100405) |
 | C | unspecified | IAT Insurance Group | Management Liability Underwriting Internship | 2 Locations | Posted 30+ Days Ago | [apply](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Raleigh-NC/Management-Liability-Underwriting-Internship_JR100402) |
@@ -2390,6 +2382,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | IAT Insurance Group | Surety Underwriting Internship (Contract & Commercial Surety) | Greenwood Village CO | Posted 14 Days Ago | [apply](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Greenwood-Village-CO/Surety-Underwriting-Internship--Contract---Commercial-Surety-_JR100418) |
 | C | unspecified | IAT Insurance Group | Surety Underwriting Internship (Contract Surety) | Plano TX | Posted 30+ Days Ago | [apply](https://iatinsurancegroup.wd1.myworkdayjobs.com/iat/job/Plano-TX/Surety-Underwriting-Internship--Contract-Surety-_JR100421) |
 | C | unspecified | IBM | AI-First Transformation – Strategy Consultant Intern | New York, NY, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4469342633) |
+| C | unspecified | IBM | IBM Quantum Sales Intern 2027 | Yorktown Heights, NY, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4468147693) |
 | C | unspecified | ICF International | Program Operations Intern | New York, NY, USA; Massachusetts, USA | 2026-11-11 | [apply](https://simplify.jobs/jobs/click/6edfe936-492b-415b-bd21-4bff70c3e3ff) |
 | C | unspecified | ICONIQ Capital | Data & Analytics Intern | New York, NY, USA | 2026-11-16 | [apply](https://simplify.jobs/jobs/click/e36215ee-22f4-4838-820e-3fb56c3da112) |
 | C | unspecified | ICONIQ Capital | Data Operations Intern | New York, NY, USA | 2026-11-13 | [apply](https://simplify.jobs/jobs/click/1f2cd00a-45ee-42ca-ad4f-b9d595391714) |
@@ -2417,6 +2410,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Integra FEC | (SUMMER) Data Analyst Intern  | Austin, Texas | 2026-08-31 | [apply](https://job-boards.greenhouse.io/integra/jobs/5406109008) |
 | C | unspecified | Integra FEC | (SUMMER) Research Analyst Intern  | Austin, Texas | 2026-08-31 | [apply](https://job-boards.greenhouse.io/integra/jobs/5406119008) |
 | C | unspecified | Inter | INTERN | ONBOARDING OPERATIONS BR MG | Belo Horizonte, MG | 2026-12-14 | [apply](https://boards.greenhouse.io/inter/jobs/4759964005?gh_jid=4759964005) |
+| C | unspecified | Inter | INTERN | WHOLESALE COMMERCIAL STRATEGY MG | Belo Horizonte, MG | 2026-12-18 | [apply](https://boards.greenhouse.io/inter/jobs/4760873005?gh_jid=4760873005) |
 | C | unspecified | InterDigital | Intern, Corporate Development | Conshohocken, PA | Posted 27 Days Ago | [apply](https://interdigital.wd5.myworkdayjobs.com/InterDigital_Intern/job/Conshohocken-PA/Intern--Corporate-Development_REQ26-1168) |
 | C | unspecified | InterDigital, Inc. | Intern, Corporate Development | Greater Philadelphia | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4487071016) |
 | C | unspecified | Intercontinental Exchange | Clearing Analyst Intern | New York, NY, USA | 2026-10-23 | [apply](https://simplify.jobs/jobs/click/5d9a065b-c195-46fb-98e0-39b3cf8ca4d4) |
@@ -2431,9 +2425,8 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | International Rescue Committee | Volunteer Tax Screener Intern | Salt Lake City, UT, USA; Elizabeth, NJ, USA; Dallas, TX, USA | 2026-11-13 | [apply](https://simplify.jobs/jobs/click/4d486fb8-c3f9-4078-8340-e142de043786) |
 | C | unspecified | Intersect | Operations Campus Manager | Amarillo, Texas | 2026-10-20 | [apply](https://jobs.lever.co/intersect/cee4e461-4706-4e95-a582-c24a96493f49) |
 | C | unspecified | Intuit | Fraud & Risk Intern | New York, NY, USA; Mountain View, CA, USA | 2026-09-14 | [apply](https://simplify.jobs/jobs/click/d4cd2e46-a769-4222-a8d0-58f2411d49be) |
-| C | unspecified | Invitation Homes | Intern, Asset Management | Dallas, TX, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4503904591) |
 | C | unspecified | Iraq Afghanistan Veterans of America | Operations Intern | New York, NY, United States | 2013-09-13 | [apply](https://jobs.smartrecruiters.com/IraqAfghanistanVeteransOfAmerica/73551159) |
-| C | unspecified | Island | Marketing Operations Intern | Dallas | 2026-12-17 | [apply](https://job-boards.greenhouse.io/island/jobs/4453509009) |
+| C | unspecified | Island | Marketing Operations Intern | Dallas | 2026-12-18 | [apply](https://job-boards.greenhouse.io/island/jobs/4453509009) |
 | C | unspecified | Ivy Tech Community College | Energy Audit Intern | Valparaiso, IN | Posted 30+ Days Ago | [apply](https://ivytech.wd1.myworkdayjobs.com/Ivy_Tech_Careers/job/Valparaiso-IN/Energy-Audit-Intern_JR0000107837-1) |
 | C | unspecified | J.B. Hunt | Operations Internship, May 2027 | Lansing, MI - S. Creyts | Posted Today | [apply](https://jbhunt.wd501.myworkdayjobs.com/Careers/job/Lansing-MI---S-Creyts/Operations-Internship--May-2027_00642061) |
 | C | unspecified | J.B. Hunt | Operations Internship, May 2027 | Minneapolis, MN - Kasota Cr | Posted Today | [apply](https://jbhunt.wd501.myworkdayjobs.com/Careers/job/Minneapolis-MN---Kasota-Cr/Operations-Internship--May-2027_00642071) |
@@ -2443,9 +2436,10 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | JP Morgan Chase | Asset & Wealth Management U.S. Private Bank MBA Summer Associate Intern | Salt Lake City, UT, USA; Palo Alto, CA, USA; Long Island Cit | 2026-08-17 | [apply](https://simplify.jobs/jobs/click/d713f118-2584-4c9e-a565-2470bdd43457) |
 | C | unspecified | JP Morgan Chase | Consumer & Community Banking Intern | Palo Alto, CA, USA; Columbus, OH, USA; New York, NY, USA | 2026-11-16 | [apply](https://simplify.jobs/jobs/click/198dcbe5-882a-40bd-9dc2-ea376522a837) |
 | C | unspecified | JP Morgan Chase | Focused Analytics Solutions Intern | Plano, TX, USA; Columbus, OH, USA; New York, NY, USA | 2026-12-03 | [apply](https://simplify.jobs/jobs/click/7833a92d-102e-4ca4-9a8b-c14f36398bc0) |
-| C | unspecified | JP Morgan Chase | Global Investment Banking Summer Associate Intern | Boston, MA, USA; Houston, TX, USA; San Francisco, CA, USA | 2026-09-01 | [apply](https://simplify.jobs/jobs/click/acd3fd05-9722-4b93-a523-9aff4598b2b3) |
 | C | unspecified | JP Morgan Chase | Global Private Bank Advisor Program Analyst Intern | Houston, TX, USA; Miami, FL, USA; New York, NY, USA | 2025-10-30 | [apply](https://simplify.jobs/jobs/click/edc59510-dea8-4805-a86d-08e8c1656ffd) |
 | C | unspecified | JP Morgan Chase | Latin American Debt Capital Markets Analyst Intern | New York, NY, USA | 2026-11-25 | [apply](https://simplify.jobs/jobs/click/91924907-7730-4fa6-94bf-daed9bb63868) |
+| C | unspecified | JP Morgan Chase | Market Risk Management Intern | New York, NY, USA | 2026-11-25 | [apply](https://simplify.jobs/jobs/click/8d1349f5-89c8-431e-afef-e63e92cc84bb) |
+| C | unspecified | JP Morgan Chase | Market Sales Analyst Intern | New York, NY, USA | 2026-11-25 | [apply](https://simplify.jobs/jobs/click/0b0d4a5c-bb84-475b-8b3b-73024324c86d) |
 | C | unspecified | JP Morgan Chase | Markets Intern | New York, NY, USA | 2025-10-30 | [apply](https://simplify.jobs/jobs/click/d5cbc4c5-f215-47fb-ad95-c91f1cfff1d4) |
 | C | unspecified | JP Morgan Chase | Operations Analyst Program Intern | Chicago, IL, USA; New York, NY, USA | 2026-07-06 | [apply](https://simplify.jobs/jobs/click/dfcfcdbe-6df8-4158-b331-062964ef3348) |
 | C | unspecified | JP Morgan Chase | U.S. Private Bank Lending Professional Intern | New York, NY, USA | 2026-12-04 | [apply](https://simplify.jobs/jobs/click/9fdf2d5d-6592-4d68-ae4e-189af44ad6bf) |
@@ -2460,7 +2454,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | JPMorgan Chase | Campus Recruiting Associate - Commercial & Investment Bank Risk | Jersey City, NJ, United States | 2026-10-13 | [apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210780807) |
 | C | unspecified | JPMorgan Chase | Private Client Banker - I 35 and University Branch - Round Rock, TX | Round Rock, TX, United States | 2026-12-16 | [apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817256) |
 | C | unspecified | JPMorgan Chase | Private Client Banker - University and Johnson - Pembroke Pines, FL | Pembroke Pines, FL, United States | 2026-12-17 | [apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815637) |
-| C | unspecified | JPMorganChase | 2027 Latin American Debt Capital Markets Analyst Internship - Emerging Talent Summer Experience Program | New York, NY, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4494489273) |
 | C | unspecified | Jackie Robinson Training Center | Intern, Event Operations | Vero Beach, Florida | 2026-11-03 | [apply](https://job-boards.greenhouse.io/jrtc/jobs/7742778) |
 | C | unspecified | Jackie Robinson Training Center | Intern, Operations | Vero Beach, Florida | 2026-12-10 | [apply](https://job-boards.greenhouse.io/jrtc/jobs/8470644) |
 | C | unspecified | Jain Global | Data Management & Vendor Operations Intern | New York, NY, USA | 2026-10-13 | [apply](https://simplify.jobs/jobs/click/71fefcbf-94e4-4d14-9f1c-6b9793b00028) |
@@ -2489,6 +2482,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Kids in the Game | Operations Intern | New York, NY, USA | 2026-08-08 | [apply](https://simplify.jobs/jobs/click/d64c8e72-7487-43e2-b898-dd7a8b3c5eba) |
 | C | unspecified | Kids in the Game | People Operations Intern | New York, NY, USA | 2026-08-08 | [apply](https://simplify.jobs/jobs/click/62cfd1fa-19a2-4aca-bcc3-adfc226cf033) |
 | C | unspecified | Kimball Electronics | Legal Analyst Intern | 2 Locations | Posted 30+ Days Ago | [apply](https://kei.wd1.myworkdayjobs.com/GlobalKimballCareers/job/Kimball-Electronics-Corporate-Headquarters/Legal-Analyst-Intern_R20261496) |
+| C | unspecified | Koch | Summer 2028 Investment Analyst Internship - KED | Wichita, KS, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4459984241) |
 | C | unspecified | Koppers | Financial Data Analyst Intern | Peachtree City, GA | Posted 30+ Days Ago | [apply](https://koppers.wd5.myworkdayjobs.com/Koppers/job/Peachtree-City-GA/Financial-Data-Analyst-Intern_REQ03221) |
 | C | unspecified | Kramp | Pricing AI & Data Analytics Intern | 2 Locations | Posted Today | [apply](https://kramp.wd502.myworkdayjobs.com/Krampcareers/job/Varsseveld---Breukelaarweg/Pricing-AI---Data-Analytics-Intern_REQ0015348) |
 | C | unspecified | Kroll | Intern, Transfer Pricing | Boston, MA, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4493066221) |
@@ -2508,6 +2502,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | La-Z-Boy | Finance Intern | Monroe, MI | Posted 20 Days Ago | [apply](https://lazboy.wd1.myworkdayjobs.com/LZBCareers/job/Monroe-MI/Finance-Intern_JR134419) |
 | C | unspecified | La-Z-Boy | Strategy Intern | Monroe, MI | Posted 30+ Days Ago | [apply](https://lazboy.wd1.myworkdayjobs.com/LZBCareers/job/Monroe-MI/Strategy-Intern_JR134420) |
 | C | unspecified | Labcorp | Intern - IT Business Analyst | Durham, NC, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4503966633) |
+| C | unspecified | Labcorp | Intern - IT Business Analyst | Burlington, NC, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4503972436) |
 | C | unspecified | Laminar | Operations & Supply Chain Internship | Boston, MA | 2026-12-15 | [apply](https://jobs.lever.co/runlaminar/2a1874e5-9c74-4b13-a986-3a81219af008) |
 | C | unspecified | Lane Gorman Trubitt | Spring 2028 - Audit Internship | Dallas, TX | 2026-10-29 | [apply](https://jobs.lever.co/lgt-cpa/d27b83dd-29cc-4556-9e23-a7918c7750b6) |
 | C | unspecified | Lane Gorman Trubitt | Spring 2028 - Tax Internship | Dallas, TX | 2026-10-29 | [apply](https://jobs.lever.co/lgt-cpa/06b8bce0-7810-4a5e-931f-1b1cf89b291a) |
@@ -2552,6 +2547,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Levi Strauss & Co. | Outlet Partner Order Operations Intern |  | Posted 3 Days Ago | [apply](https://levistraussandco.wd5.myworkdayjobs.com/External/job/Ixelles-Belgium/Outlet-Partner-Order-Operations-Intern_R-0160517) |
 | C | unspecified | Liberty Mutual | Bunker Hill Community College Learn and Earn Program Intern | Boston, MA, USA | 2026-12-10 | [apply](https://simplify.jobs/jobs/click/fabba732-3b28-4c12-a9a3-0883165100b0) |
 | C | unspecified | Life Fitness | Revenue Operations Intern (Data Analytics) | Rosemont, IL | Posted 30+ Days Ago | [apply](https://lifefitness.wd1.myworkdayjobs.com/searchLFN/job/Rosemont-IL/Revenue-Operations-Intern--Data-Analytics-_JR-025264) |
+| C | unspecified | LifeStyles Healthcare | Finance Intern | New York, NY, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4498606469) |
 | C | unspecified | Lincoln International | 2027 M&A Summer Associate Intern | Chicago, IL; New York, NY; Los Angeles, CA | 2026-10-13 | [apply](http://www.lincolninternational.com/greenhouse/?gh_jid=8106841) |
 | C | unspecified | Lincoln International | Mergers and Acquisitions Summer Associate Intern | Los Angeles, CA, USA; Chicago, IL, USA; New York, NY, USA | 2026-08-04 | [apply](https://simplify.jobs/jobs/click/61366de6-2360-4fc5-a7db-7d886b844d93) |
 | C | unspecified | Lindt & Sprüngli | Finance Intern | Stratham, New Hampshire | Posted 27 Days Ago | [apply](https://lindtspruengli.wd103.myworkdayjobs.com/LindtSpruengliGroupCareers/job/Stratham-New-Hampshire/Finance-Intern_JR104133) |
@@ -2577,6 +2573,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Lucid Motors | Sales Operations Intern | Amsterdam, NH | 2026-12-02 | [apply](https://lucidmotors.com/careers/search/5306666007?gh_jid=5306666007) |
 | C | unspecified | Lucid Motors | Sales Strategy, Planning & Analytics Intern | Amsterdam, NH | 2026-11-26 | [apply](https://lucidmotors.com/careers/search/5306856007?gh_jid=5306856007) |
 | C | unspecified | Lumentum | Internship - Data Science & Analytics | USA - CA - San Jose (Ridder) | Posted 14 Days Ago | [apply](https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Data-Science---Analytics_20261771) |
+| C | unspecified | Lumentum | Internship - Sales Support and Market Analyst | San Jose, CA, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4493468470) |
 | C | unspecified | LuxExperience | Intern Customer Insights Analyst | Aschheim | Posted Today | [apply](https://luxexperience.wd103.myworkdayjobs.com/LuxExperience_Careers/job/Aschheim/Intern-Customer-Insights-Analyst_R-17637) |
 | C | unspecified | LuxExperience | Working Student Accounting (f/m/d) @MYTHERESA | Aschheim | Posted 3 Days Ago | [apply](https://luxexperience.wd103.myworkdayjobs.com/LuxExperience_Careers/job/Aschheim/Working-Student-Accounting--f-m-d---MYTHERESA_R-17616) |
 | C | unspecified | Luxe Media, LLC | Advisory Board Member Intern/Volunteer | Chicago, IL, United States | 2016-08-12 | [apply](https://jobs.smartrecruiters.com/luxemediallc/95568549) |
@@ -2585,6 +2582,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | MBDA | Commercial - Undergraduate Placement 2027 | Stevenage |  | [apply](https://mbda.wd3.myworkdayjobs.com/MBDA-UK/job/Stevenage/Commercial---Undergraduate-Placement-2027_R38103) |
 | C | unspecified | MBDA | Project Management & Control – Undergraduate Placement 2027 | 2 Locations |  | [apply](https://mbda.wd3.myworkdayjobs.com/MBDA-UK/job/Bolton/Project-Management---Control---Undergraduate-Placement-2027_R37800) |
 | C | unspecified | MBTA | Digital Payments Intern | Boston, MA, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4502193681) |
+| C | unspecified | MKM Partners | Equity Research Intern | Newport Beach, CA, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4501638023) |
 | C | unspecified | MSG Entertainment | Creative Operations Student Associate Intern | New York, NY, USA | 2026-12-01 | [apply](https://simplify.jobs/jobs/click/524ca8c1-8bca-42c6-b2a4-507956b8db2d) |
 | C | unspecified | MSG Entertainment | HR Strategy & Alignment Student Associate Intern | New York, NY, USA | 2026-12-01 | [apply](https://simplify.jobs/jobs/click/4a04c6db-1169-450a-b398-4eb539db1712) |
 | C | unspecified | MSG Entertainment | Strategy and Partnerships Operations Student Associate Intern | New York, NY, USA | 2026-12-01 | [apply](https://simplify.jobs/jobs/click/62468aaf-e680-4976-9265-3beafa540d39) |
@@ -2623,17 +2621,18 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Marshall Wace | Operations Intern | New York, NY, USA | 2026-10-08 | [apply](https://simplify.jobs/jobs/click/a1863c1b-5bda-485b-af02-cbb6fc2250cb) |
 | C | unspecified | Mary Free Bed Rehabilitation Hospital | Intern - Internal Documentation & Billing Auditor | Grand Rapids, MI | Posted 25 Days Ago | [apply](https://maryfreebed.wd12.myworkdayjobs.com/MFB/job/Grand-Rapids-MI/Intern---Internal-Documentation---Billing-Auditor_JB103494) |
 | C | unspecified | Marymount University | Student Financial Planner-1 | Main Campus | Posted 30+ Days Ago | [apply](https://marymount.wd5.myworkdayjobs.com/Careers/job/Main-Campus/Student-Financial-Planner-1_R4094) |
+| C | unspecified | Mass. Electric Construction Co. | Mass Electric Industrial - Finance Analyst Intern | McHenry, IL, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4463196732) |
 | C | unspecified | McGill University | Student Affairs Consultant | Day, Chancellor,Hall | Posted 4 Days Ago | [apply](https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Day-ChancellorHall/Student-Affairs-Consultant_JR0000083783) |
 | C | unspecified | McKee Foods | Retail & Operations Intern | Collegedale, TN | Posted 12 Days Ago | [apply](https://mckee.wd1.myworkdayjobs.com/mckee/job/Collegedale-TN/Retail---Operations-Intern_R0035130-1) |
 | C | unspecified | Medical College of Wisconsin | Practice Operations Intern - MCW Medical Group | Milwaukee, WI | Posted Yesterday | [apply](https://mcw.wd503.myworkdayjobs.com/ExternalCareers/job/Milwaukee-WI/Practice-Operations-Intern---MCW-Medical-Group_JR104362) |
 | C | unspecified | Medical University of South Carolina | UNIV – Admissions Operations Coordinator – COM DO: Student Affairs | Charleston |  | [apply](https://musc.wd1.myworkdayjobs.com/MUSC/job/Charleston/UNIV---Admission-Operations-Coordinator---COM-DO--Student-Affairs_R-0000070394) |
-| C | unspecified | Meditology Services | ITRM Intern | Atlanta, GA, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4503328757) |
 | C | unspecified | MegaCorp Logistics | Sales & Operations Intern | Newport, KY | 2026-12-01 | [apply](https://www.megacorplogistics.com/careers?gh_jid=4289556005) |
 | C | unspecified | Melotech | Entrepreneur in Residence Intern | London, UK; New York, NY, USA; Berlin, Germany | 2026-10-15 | [apply](https://simplify.jobs/jobs/click/453b838c-ed54-40af-83fe-19951875bf2b) |
 | C | unspecified | Melotech | Founders Associate Intern | London, UK; New York, NY, USA; Berlin, Germany | 2026-10-15 | [apply](https://simplify.jobs/jobs/click/f5f65ff2-f179-4457-bcbd-e5f84d3ba37a) |
 | C | unspecified | Menasha Corporation | Internal Audit Intern | Neenah, WI, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4503739393) |
 | C | unspecified | Menasha Corporation | Operations Management Intern | Neenah, Wisconsin | Posted 14 Days Ago | [apply](https://menasha.wd12.myworkdayjobs.com/MenashaCorp/job/Neenah-Wisconsin/Operations-Management-Intern_R16451) |
 | C | unspecified | Mercedes-Benz Tech Innovation | Working Student Innovation & Strategy (m/f/d/x) | 2 Locations |  | [apply](https://mercedesbenztechinnovation.wd3.myworkdayjobs.com/MBTI_JOBPORTAL/job/Ulm/Werkstudent-Innovation---Strategie--m-w-d-x-_R0006950) |
+| C | unspecified | Mercedes-Benz Vans USA | Finance Intern - Plant Controlling | Charleston, SC, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4503328655) |
 | C | unspecified | Methode Electronics | Accounting Intern | Southfield, MI | Posted 30+ Days Ago | [apply](https://methode.wd5.myworkdayjobs.com/methode/job/Southfield-MI/Accounting-Intern_R26984) |
 | C | unspecified | Methode Electronics | Finance Intern | Southfield, MI | Posted 30+ Days Ago | [apply](https://methode.wd5.myworkdayjobs.com/methode/job/Southfield-MI/Finance-Intern_R26981) |
 | C | unspecified | Methode Electronics | Strategy Intern | Southfield, MI | Posted 30+ Days Ago | [apply](https://methode.wd5.myworkdayjobs.com/methode/job/Southfield-MI/Strategy-Intern_R26982) |
@@ -2648,6 +2647,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Midland States Bank | Intern - Finance | Effingham, IL | Posted 30+ Days Ago | [apply](https://midlandsb.wd1.myworkdayjobs.com/msbcareers/job/Effingham-IL/Intern---Finance_JR1469) |
 | C | unspecified | Midland States Bank | Intern - Financial Services Cloud Admin - Salesforce | St. Louis, MO | Posted 30+ Days Ago | [apply](https://midlandsb.wd1.myworkdayjobs.com/msbcareers/job/St-Louis-MO/Intern---Financial-Services-Cloud-Admin---Salesforce_JR1470) |
 | C | unspecified | Midland States Bank | Intern - Operations - Loan Servicing | 2 Locations | Posted 30+ Days Ago | [apply](https://midlandsb.wd1.myworkdayjobs.com/msbcareers/job/Effingham-IL/Intern---Operations---Loan-Servicing_JR1472) |
+| C | unspecified | MillerKnoll | Finance Intern | Holland, MI, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4503303431) |
 | C | unspecified | Milliman | Healthcare Policy Analyst Intern | New York, NY, USA | 2026-12-15 | [apply](https://simplify.jobs/jobs/click/dfa0a230-567f-41f2-b6d2-fd94c202283a) |
 | C | unspecified | Minitab | Accounting (Accounts Receivables) Intern | State College, Pennsylvania, United States | 2026-12-02 | [apply](https://job-boards.greenhouse.io/minitab/jobs/8200386003) |
 | C | unspecified | Minnesota State | Assistant Professor of Accounting - State University Faculty | Marshall | Posted 30+ Days Ago | [apply](https://minnstate.wd115.myworkdayjobs.com/Minnesota_State_Careers/job/Marshall/Assistant-Professor-of-Accounting---State-University-Faculty_JR0000005719) |
@@ -2660,7 +2660,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Mizuho Securities USA | Portfolio Management: Workout and Restructuring Intern | New York, NY, USA | 2026-11-13 | [apply](https://simplify.jobs/jobs/click/302dbf15-686d-4dd0-a25a-6d3ece620c7e) |
 | C | unspecified | Mizuho Securities USA | Restructuring Summer Associate Intern | New York, NY, USA | 2026-10-07 | [apply](https://simplify.jobs/jobs/click/0c77a071-1903-4d39-a65b-6f7170a4207e) |
 | C | unspecified | Momentive Performance Materials | Tax Intern | BR Itatiba | Posted 14 Days Ago | [apply](https://momentive.wd1.myworkdayjobs.com/MC/job/BR-Itatiba/Tax-Intern_R10096) |
-| C | unspecified | Mondelēz International | Corporate Finance Intern | East Hanover, New Jersey, United States | Posted 5 Days Ago | [apply](https://mdlz.wd3.myworkdayjobs.com/External/job/East-Hanover-New-Jersey-United-States/Corporate-Finance-Intern_R-175404-1) |
+| C | unspecified | Mondelēz International | Corporate Finance Intern | East Hanover, NJ, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4461768935) |
 | C | unspecified | Mondelēz International | Taste The Future - Procurement Strategy and Data Internship (m/f/x) | 2 Locations | Posted 20 Days Ago | [apply](https://mdlz.wd3.myworkdayjobs.com/External/job/Warsaw-Poland/Taste-The-Future---Procurement-Strategy-and-Data-Internship--m-f-x-_R-182025-1) |
 | C | unspecified | Moneco Advisors | Wealth Management Internship | Fairfield, CT | 2026-07-20 | [apply](https://job-boards.greenhouse.io/monecoadvisors/jobs/4307976009) |
 | C | unspecified | MongoDB | 2027 - Finance Intern, San Francisco | San Francisco | 2026-12-18 | [apply](https://www.mongodb.com/careers/job/?gh_jid=8462946) |
@@ -2668,6 +2668,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Monolithic Power Systems | Security Analyst Intern | San Jose, CA | Posted 30+ Days Ago | [apply](https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose-CA/Security-Analyst-Intern_R-982-1) |
 | C | unspecified | Moody Street Group | Financial Professional Intern | Newton, MA, USA | 2026-08-03 | [apply](https://simplify.jobs/jobs/click/1ec4dec6-2c46-41d5-9577-5310d984794f) |
 | C | unspecified | Moore Colson | Assurance Intern (Spring 2028) | Atlanta | 2026-08-25 | [apply](https://jobs.lever.co/moorecolson/726af35b-745f-4943-adcf-7c791b1a5101) |
+| C | unspecified | Moore Colson | Risk Advisory Summer 2028 Internship | Atlanta, GA, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4477328028) |
 | C | unspecified | Moore Colson | Tax Intern (Spring 2028) | Atlanta | 2026-08-25 | [apply](https://jobs.lever.co/moorecolson/ab6782e3-2ee1-4ff0-9a30-08062beb757a) |
 | C | unspecified | Morgan Stanley | Intern | Boston, MA, USA | 2026-12-07 | [apply](https://simplify.jobs/jobs/click/5ad3e81e-7976-4d95-806c-10877d21cd98) |
 | C | unspecified | Morgan Stanley | Intern | New York, NY, USA | 2026-12-17 | [apply](https://simplify.jobs/jobs/click/77fc6bdd-2884-4d72-86f2-efc3fcd04092) |
@@ -2706,6 +2707,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | New York Knicks | Creative Operations Student Associate Intern | New York, NY, USA | 2026-12-01 | [apply](https://simplify.jobs/jobs/click/37d44ecc-3a2d-4843-92ba-4ab186fa3ca4) |
 | C | unspecified | New York Knicks | Marketing Strategy Student Associate Intern | New York, NY, USA | 2026-12-01 | [apply](https://simplify.jobs/jobs/click/269dc27b-c775-4415-b883-75965d69e90f) |
 | C | unspecified | New York Post Holdings | Advertising Operations Intern | New York, NY, USA | 2026-12-15 | [apply](https://simplify.jobs/jobs/click/b177b6b1-149a-4e9f-82a3-292cd3593c02) |
+| C | unspecified | NextDecade | Intern, Finance & Investor Relations | Greater Houston | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4480320514) |
 | C | unspecified | NextDecade | Intern, Finance & Investor Relations | Houston Corporate | Posted 30+ Days Ago | [apply](https://nextdecade.wd501.myworkdayjobs.com/GlobalCareers/job/Houston-Corporate/Intern--Finance---Investor-Relations_JR107) |
 | C | unspecified | Niterra North America, Inc. | Venture Capital Analyst Intern | Irvine, CA, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4503352192) |
 | C | unspecified | Niural | AI Product Operator Intern | New York, NY, USA | 2026-11-06 | [apply](https://simplify.jobs/jobs/click/7ba4164e-47fc-41ed-9683-2c3097e4252f) |
@@ -2729,6 +2731,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Novanta | Accounting Trainee (internship) | Brno | Posted 24 Days Ago | [apply](https://novanta.wd5.myworkdayjobs.com/Novanta-Careers/job/Brno/Accounting-Trainee--internship-_R009870) |
 | C | unspecified | Novogradac | 2027 Staff Accountant Intern | Ft. Lauderdale (Plantation), FL | Posted 30+ Days Ago | [apply](https://novoco.wd108.myworkdayjobs.com/Novogradac/job/Ft-Lauderdale-Plantation-FL/XMLNAME-2027-Staff-Accountant-Intern_JR100845) |
 | C | unspecified | Novogradac | 2028 Staff Accountant Intern | St Louis, MO, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503277492) |
+| C | unspecified | Novogradac | 2028 Staff Accountant Intern | Alpharetta, GA, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504115544) |
 | C | unspecified | Novogradac | Financial Forecasting Intern | Cleveland, OH | Posted 30+ Days Ago | [apply](https://novoco.wd108.myworkdayjobs.com/Novogradac/job/Cleveland-OH/Financial-Forecasting-Intern_JR100783) |
 | C | unspecified | OCI Energy | Corporate Development Intern | San Antonio, TX, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4502185753) |
 | C | unspecified | ORIX | Analyst Intern | New York, NY, USA | 2026-12-11 | [apply](https://simplify.jobs/jobs/click/b1f3524a-65e2-471a-b3f6-6968e8ef33ae) |
@@ -2763,6 +2766,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | PJT Partners | PJT Camberview Associate Intern | New York, NY, USA | 2026-10-14 | [apply](https://simplify.jobs/jobs/click/4a7c4475-e66d-4f89-8aac-ce73a9713bd9) |
 | C | unspecified | PJT Partners | Summer Associate Intern | New York, NY, USA | 2026-10-14 | [apply](https://simplify.jobs/jobs/click/71fbffed-8150-4139-b4d5-adac45afe0b0) |
 | C | unspecified | PKF O'Connor Davies | Audit Intern | New York, NY, USA | 2026-12-15 | [apply](https://simplify.jobs/jobs/click/91362952-a817-42dc-8826-b6f1a77f41d3) |
+| C | unspecified | PKF O'Connor Davies | Summer Audit Intern (2027) - Harrison, NY | Harrison, NY, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4462094090) |
 | C | unspecified | PNC | Data, Modeling, and Analytics Undergraduate Intern | East Brunswick, New Jersey, United States of America | 2026-12-07 | [apply](https://careers.pnc.com/global/en/job/R243877/data-modeling-and-analytics-undergraduate-intern) |
 | C | unspecified | PRISM Bags | E-Commerce Operations Intern | Los Angeles, CA, United States | 2022-06-27 | [apply](https://jobs.smartrecruiters.com/PRISMBags/743999835228702) |
 | C | unspecified | PT Indorama Petrochemical | Financial Analyst Intern 2027 | Hilton Head Island, South Carolina Area | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4504308552) |
@@ -2775,27 +2779,26 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Palace Entertainment | Kennywood - Financial Operations Intern | Kennywood, 4800 Kennywood Blvd., West Mifflin,  PA 15122, Un | Posted 24 Days Ago | [apply](https://hfecorp.wd503.myworkdayjobs.com/palace_jobs/job/Kennywood-4800-Kennywood-Blvd-West-Mifflin--PA-15122-United-States-of-America/Kennywood---Financial-Operations-Intern_JR107960) |
 | C | unspecified | Palace Entertainment | Kennywood - Workforce Operations Intern | Kennywood, 4800 Kennywood Blvd., West Mifflin,  PA 15122, Un | Posted 24 Days Ago | [apply](https://hfecorp.wd503.myworkdayjobs.com/palace_jobs/job/Kennywood-4800-Kennywood-Blvd-West-Mifflin--PA-15122-United-States-of-America/Kennywood---Workforce-Operations-Intern_JR107961) |
 | C | unspecified | Palantir | Finance Operator Intern | New York, NY | 2026-10-31 | [apply](https://jobs.lever.co/palantir/bd7766c4-6aea-4b37-8d47-a8864bb9bd69) |
-| C | unspecified | Palantir Technologies | Finance Operator Intern | New York, NY, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4485164887) |
 | C | unspecified | Parkland Corporation | Intern - M&A | Dallas, TX, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504185488) |
 | C | unspecified | Parkland Corporation | Intern -Sales Strategy | Dallas, TX, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504173885) |
 | C | unspecified | Parkland Corporation | Intern – M&A / Growth Analytics | Dallas, TX, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504194013) |
 | C | unspecified | Parspec | Intern, Enterprise Growth & Strategic Accounts | Hybrid - San Mateo, California | 2026-11-19 | [apply](https://jobs.ashbyhq.com/parspec/8fdc1258-a3f7-44d5-8249-4576878b1fb0) |
-| C | unspecified | Pediatrics Plus | ABA Student Analyst - Little Rock | Little Rock, Arkansas, United States | 2026-11-11 | [apply](https://job-boards.greenhouse.io/indeedbtrbt/jobs/4715495006) |
+| C | unspecified | Pediatrics Plus Website | ABA Student Analyst - Little Rock | Little Rock, Arkansas, United States | 2026-11-11 | [apply](https://job-boards.greenhouse.io/pediatricsplus/jobs/4715492006) |
 | C | unspecified | Philips | Sales Operations Intern | Varginha | Posted 30+ Days Ago | [apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Varginha/Sales-Operations-Intern_589725) |
 | C | unspecified | Philips | Trade Compliance Intern (all genders) | Lodz | Posted 24 Days Ago | [apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Lodz/Trade-Compliance-Intern--all-genders-_595117) |
 | C | unspecified | Philips | Trade Compliance Intern with German (all genders) | Lodz | Posted Today | [apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Lodz/Trade-Compliance-Intern-with-German--all-genders-_596205-1) |
-| C | unspecified | Pilot Company | Program Intern, Enterprise Risk Management | Knoxville, TN, United States | 2026-09-08 | [apply](https://jobs.smartrecruiters.com/PilotCompany/744000148330539) |
-| C | unspecified | Pilot Company | Program Intern, Leadership Development | Knoxville, TN, United States | 2026-12-07 | [apply](https://jobs.smartrecruiters.com/PilotCompany/744000165790216) |
-| C | unspecified | Pinterest | Sales Analytics Intern 2027 (USA) | San Francisco, CA, US; Remote, US | 2026-11-12 | [apply](https://www.pinterestcareers.com/jobs/?gh_jid=8214783) |
+| C | unspecified | Pinterest | Sales Analytics Intern 2027 (USA) | San Francisco, CA, US; Remote, US | 2026-12-18 | [apply](https://www.pinterestcareers.com/jobs/?gh_jid=8214783) |
+| C | unspecified | Piper Sandler | Equity Research Intern - Healthcare Biotechnology | Chicago, IL, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4501627356) |
 | C | unspecified | Plains | Intern, Operations Management System, Digital & AI Innovation | Houston, TX | Posted 7 Days Ago | [apply](https://plains.wd1.myworkdayjobs.com/Plains/job/Houston-TX/Intern--Operations-Management-System--Digital---AI-Innovation_R0015266-1) |
 | C | unspecified | Plante Moran | 2027 Audit IT Consultant Intern | Denver, CO, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4460655626) |
 | C | unspecified | Plante Moran | 2027 Audit IT Consultant Intern | 2 Locations | Posted 10 Days Ago | [apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Southfield/XMLNAME-2027-Cybersecurity-Consultant-Intern_JR-03299) |
 | C | unspecified | Plante Moran | 2027 Audit or Tax Intern | 19 Locations | Posted 30+ Days Ago | [apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Chicago-Riverside-Plaza/XMLNAME-2027-Audit-or-Tax-Intern_JR-00430) |
 | C | unspecified | Plante Moran | 2027 Audit or Tax Japanese Business Services Intern | 4 Locations | Posted 30+ Days Ago | [apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Chicago-Riverside-Plaza/XMLNAME-2027-Audit-or-Tax-Japanese-Business-Services-Intern_JR-01002) |
-| C | unspecified | Plante Moran | 2027 Business Analytics Consulting Intern | Denver, CO, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4460652621) |
 | C | unspecified | Plante Moran | 2027 Business Analytics Consulting Intern | 2 Locations | Posted 30+ Days Ago | [apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Denver-Tech-Center/XMLNAME-2027-Business-Analytics-Consulting-Intern_JR-03120) |
 | C | unspecified | Plante Moran | 2027 Business Technology Advisory Consulting Intern | Southfield, MI, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4460661350) |
+| C | unspecified | Plante Moran | 2027 Business Technology Advisory Consulting Intern | Denver, CO, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4460644806) |
 | C | unspecified | Plante Moran | 2027 Business Technology Advisory Consulting Intern | 3 Locations | Posted 30+ Days Ago | [apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Southfield/XMLNAME-2027-Business-Technology-Advisory-Consulting-Intern_JR-03218) |
+| C | unspecified | Plante Moran | 2027 Digital Transformation Services Consulting Intern | Southfield, MI, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4460228221) |
 | C | unspecified | Plante Moran | 2027 Digital Transformation Services Consulting Intern | 2 Locations | Posted 30+ Days Ago | [apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Columbus/XMLNAME-2027-Digital-Transformation-Services-Consulting-Intern_JR-03214) |
 | C | unspecified | Plante Moran | 2027 Finance and Accounting Advisory Services Consulting Internship | 3 Locations | Posted 30+ Days Ago | [apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Southfield/XMLNAME-2027-Finance-and-Accounting-Advisory-Services-Consulting-Internship_JR-03095) |
 | C | unspecified | Plante Moran | 2027 Managed IT Consulting Intern | Denver Tech Center | Posted 30+ Days Ago | [apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Denver-Tech-Center/XMLNAME-2027-Managed-IT-Consulting-Intern_JR-03129) |
@@ -2803,12 +2806,11 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Plante Moran | 2027 Public Sector & Infrastructure Consulting Intern | 2 Locations | Posted 30+ Days Ago | [apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Chicago-Riverside-Plaza/XMLNAME-2027-Information-Technology-Consulting--Public-Sector---Intern_JR-03131) |
 | C | unspecified | Plante Moran | 2027 Realpoint Project Analyst Intern | Southfield, MI, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4461337899) |
 | C | unspecified | Plante Moran | 2027 Realpoint Project Analyst Intern | 3 Locations | Posted 30+ Days Ago | [apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Southfield/XMLNAME-2027-Realpoint-Project-Analyst-Intern_JR-03158) |
-| C | unspecified | Plante Moran | 2027 State and Local Tax (SALT) Intern | Cleveland, OH, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4242226393) |
-| C | unspecified | Plante Moran | 2027 State and Local Tax (SALT) Intern | Cincinnati, OH, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4242227257) |
 | C | unspecified | Plante Moran | 2027 State and Local Tax (SALT) Intern | 18 Locations | Posted 30+ Days Ago | [apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Chicago-Riverside-Plaza/XMLNAME-2027-State-and-Local-Tax--SALT--Intern_JR-00436) |
 | C | unspecified | Plante Moran | 2027 Tax Solutions Group Intern | 18 Locations | Posted 30+ Days Ago | [apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Chicago-Riverside-Plaza/XMLNAME-2027-Tax-Solutions-Group-Intern_JR-00438) |
 | C | unspecified | Plante Moran | 2027 Transaction Advisory Services Consulting Intern | Southfield | Posted 30+ Days Ago | [apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Southfield/XMLNAME-2027-Transaction-Advisory-Services-Consulting-Intern_JR-03201) |
 | C | unspecified | Plante Moran | 2027 Winter Outsourced Finance and Accounting Consultant Intern | Denver Tech Center | Posted 30+ Days Ago | [apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Denver-Tech-Center/XMLNAME-2027-Winter-Outsourced-Finance-and-Accounting-Consultant-Intern_JR-02220) |
+| C | unspecified | Plante Moran | 2028 Audit or Tax Intern | Cleveland, OH, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4479636457) |
 | C | unspecified | Plante Moran | 2028 Audit or Tax Intern | 20 Locations | Posted 30+ Days Ago | [apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Southfield/XMLNAME-2028-Audit-or-Tax-Intern_JR-01033-1) |
 | C | unspecified | Plante Moran | 2028 International Tax Services Intern | 18 Locations | Posted 30+ Days Ago | [apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Chicago-Riverside-Plaza/XMLNAME-2028-International-Tax-Services-Intern_JR-02305-1) |
 | C | unspecified | Plante Moran | 2028 National Tax Office & Transactional Specialist Intern | 18 Locations | Posted 30+ Days Ago | [apply](https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Chicago-Riverside-Plaza/XMLNAME-2028-National-Tax-Office---Transactional-Specialist-Intern_JR-02306-1) |
@@ -2887,7 +2889,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Relling | Business Operations Intern | San Francisco | 2026-10-03 | [apply](https://jobs.ashbyhq.com/Relling/d8a427a7-7426-45eb-9c23-61fa12e30b3b) |
 | C | unspecified | Rembrandt Foods | Operations Intern | Iowa Office-Rembrandt Plant | Posted 30+ Days Ago | [apply](https://rembrandtfoods.wd12.myworkdayjobs.com/Rembrandt_Foods/job/Iowa-Office-Rembrandt-Plant/Operations-Intern_JR100486) |
 | C | unspecified | Remilia Corporation | Creative Operations Intern | Orange County | 2026-02-07 | [apply](https://jobs.ashbyhq.com/remilia/020bff36-7df9-47ca-9e3a-b96c55211b90) |
-| C | unspecified | Republic Finance | Branch Operations Intern | Tucson, AZ, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503294018) |
 | C | unspecified | Research Innovations | Targeting & Fires Operations Subject Matter Expert - SkillBridge Internship | Remote | 2026-12-17 | [apply](https://jobs.lever.co/researchinnovations.com/0bfc5e93-f0ac-4be3-959c-1d1d31dc6714) |
 | C | unspecified | Resolution Life | Summer Actuarial Intern | PA-West Chester - Dunwoody Dr | Posted 30+ Days Ago | [apply](https://resolutionlife.wd5.myworkdayjobs.com/resolutionlife_jobs/job/PA-West-Chester---Dunwoody-Dr/Summer-Actuarial-Intern_JR748100) |
 | C | unspecified | Restaurant Brands International | Operations Leadership Development Program Internship - Miami, FL | 2 Locations | Posted 30+ Days Ago | [apply](https://rbi.wd3.myworkdayjobs.com/RBI_External_Career_Site/job/Corp---Miami-Corporate-Office/Operations-Leadership-Development-Program-Internship--Miami--FL_R3762) |
@@ -2905,6 +2906,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Rolls-Royce | Intern, Operations (Manufacturing) (FBSG) | Seletar (SG-SE) | Posted 13 Days Ago | [apply](https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Seletar-SG-SE/Intern--Operations--Manufacturing---FBSG-_JR6158179) |
 | C | unspecified | Rolls-Royce | Intern, Service Operations (Balikpapan) | Balikpapan | Posted 30+ Days Ago | [apply](https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Balikpapan/Intern--Service-Operations--Balikpapan-_JR6159620) |
 | C | unspecified | Roo | University/Student Veterinary Ambassador (Consultant Basis) | Remote | 2026-12-15 | [apply](https://job-boards.greenhouse.io/roo/jobs/4097765008) |
+| C | unspecified | Rooms To Go | Financial Analyst Intern | Seffner, FL, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4493086577) |
 | C | unspecified | Royal Bank of Canada | Global Markets Summer Associate Intern | New York, NY, USA | 2026-11-02 | [apply](https://simplify.jobs/jobs/click/4e0f9a3b-ded3-4acd-950e-dfae7da54f6c) |
 | C | unspecified | Ryan | Abandoned and Unclaimed Property Consulting Intern | Boston, MA, USA | 2026-09-29 | [apply](https://simplify.jobs/jobs/click/70724bb2-904c-4a4f-a78b-8d4b8a8e4ef4) |
 | C | unspecified | Ryan Companies | Investments Intern | 2 Locations | Posted 11 Days Ago | [apply](https://ryancompanies.wd5.myworkdayjobs.com/ryancompanies/job/Chicago/Investments-Intern_R-102105) |
@@ -2954,8 +2956,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Schroders | Legal Intern | New York, NY, USA | 2026-11-19 | [apply](https://simplify.jobs/jobs/click/093ea8ff-bcd3-4fde-8e28-87279bfce067) |
 | C | unspecified | Sculptor Capital Management | Real Estate Intern | New York, NY, USA | 2026-12-01 | [apply](https://simplify.jobs/jobs/click/179c09c3-52cb-4bbb-92c9-63b701666e8d) |
 | C | unspecified | SeaWorld Parks & Entertainment | Finance Intern - Accounting | Tampa, FL, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4502176478) |
-| C | unspecified | Senra Systems | Emerging Talent - Supply Chain Operations Intern 2027  | Cypress, California, United States | 2026-12-01 | [apply](https://job-boards.greenhouse.io/senrasystems/jobs/5498008008) |
-| C | unspecified | SentinelOne | Financial Planning & Analysis Intern | United States - Remote | 2026-12-15 | [apply](https://www.sentinelone.com/jobs/?gh_jid=8211062003) |
 | C | unspecified | Service Wire | Accounting Internship | Culloden, WV 25510 | 2026-09-26 | [apply](https://jobs.lever.co/servicewire/9cca509d-afbc-4645-8448-d352999c1431) |
 | C | unspecified | Service Wire | Cost Accounting Internship | Culloden, WV 25510 | 2026-11-10 | [apply](https://jobs.lever.co/servicewire/25b69bbe-a1f3-477e-9c2c-151468de3b41) |
 | C | unspecified | Seven Research | People Operations Associate - Intern | New York | 2026-11-02 | [apply](https://job-boards.greenhouse.io/sevenresearch/jobs/5460704008) |
@@ -2965,7 +2965,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Siegfried | Intern Commercial Excellence | Zofingen |  | [apply](https://siegfried.wd103.myworkdayjobs.com/external/job/Zofingen/Intern-Commercial-Excellence_R26_511) |
 | C | unspecified | Siemens Healthineers | Customer Finance Intern | Cary, NC, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4502970718) |
 | C | unspecified | Signet Jewelers | Internal Audit Intern (Hybrid) | Greater Cleveland | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4485011994) |
-| C | unspecified | Signet Jewelers | Tax Intern (Summer, Hybrid) | Greater Cleveland | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4485012923) |
 | C | unspecified | Sila | Intern - Finance | Alameda, CA | 2026-12-14 | [apply](https://job-boards.greenhouse.io/silananotechnologies/jobs/8454183) |
 | C | unspecified | Simmons & White | Marketing and Business Development Intern | New Orleans, LA, United States | 2015-08-21 | [apply](https://jobs.smartrecruiters.com/SimmonsWhite/84827951) |
 | C | unspecified | Simular | GTM Intern, Growth Operations | Palo Alto | 2026-07-29 | [apply](https://jobs.ashbyhq.com/simular/0597dd82-d5e7-4d3d-b434-7396a81c91d4) |
@@ -2990,10 +2989,10 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Star Mountain Capital | Portfolio Reporting Intern | Tampa, FL, USA; New York, NY, USA | 2026-12-15 | [apply](https://simplify.jobs/jobs/click/0c3a3c25-5168-4146-880f-4b667cbbb4ef) |
 | C | unspecified | State Street | Cyber Security Operations Center Analyst Intern | Quincy, MA, USA | 2026-12-16 | [apply](https://simplify.jobs/jobs/click/eb16c73b-a5c3-438f-bbd5-03cba535ab34) |
 | C | unspecified | State Street | Enterprise Risk Management Intern | Boston, MA, USA | 2026-12-14 | [apply](https://simplify.jobs/jobs/click/7e382853-683b-4007-8309-b050d49245ce) |
+| C | unspecified | State Street | Index Strategy Intern | Boston, MA, USA | 2026-12-19 | [apply](https://simplify.jobs/jobs/click/6e93a229-91cb-410d-b6ba-132cd0596d86) |
 | C | unspecified | State of Georgia | Director of Campus Operations | 83000-PO_0000001-830 BQ  Central Bill/Quote Return | Posted 30+ Days Ago | [apply](https://georgia.wd5.myworkdayjobs.com/TGC/job/83000-PO_0000001-830-BQ--Central-BillQuote-Return/Director-of-Campus-Operations_JR0000006643) |
 | C | unspecified | State of Georgia | LANIER TECHNICAL COLLEGE; COMMERCIAL TRUCK DRIVING ADJUNCT INSTRUCTOR - HALL COUNTY CAMPUS | 834 Lanier Technical College | Posted 7 Days Ago | [apply](https://georgia.wd5.myworkdayjobs.com/TGC/job/834-Lanier-Technical-College/LANIER-TECHNICAL-COLLEGE--COMMERCIAL-TRUCK-DRIVING-ADJUNCT-INSTRUCTOR---HALL-COUNTY-CAMPUS_JR0000008414) |
 | C | unspecified | State of Wisconsin Investment Board | Liquidity Optimization Intern | Madison, WI, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4477331429) |
-| C | unspecified | Stealth Startup | Business Analytics Intern | USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4501178364) |
 | C | unspecified | StepStone Group | Private Debt Senior Associate Intern | New York, NY, USA | 2026-10-30 | [apply](https://simplify.jobs/jobs/click/19c19ebf-3b98-44a4-9a00-166888e364da) |
 | C | unspecified | Stifel | Investment Team Intern | New York, NY, USA | 2026-12-01 | [apply](https://simplify.jobs/jobs/click/b8ea02cf-7179-4a68-aba5-c1bb0cafea35) |
 | C | unspecified | Stifel | Marketing & Growth Intern | New York, NY, USA | 2026-11-30 | [apply](https://simplify.jobs/jobs/click/86212d2e-09d2-462c-bd8f-75de6b313c0d) |
@@ -3032,16 +3031,14 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Tapestry | Global Supply Chain and Product Development Operations Intern | New York, NY, USA | 2026-11-13 | [apply](https://simplify.jobs/jobs/click/7a9f0494-3716-4558-acea-9c2405a0351c) |
 | C | unspecified | Tapestry | IT, Digital & Data Analytics Internship | New York, NY, USA | 2026-11-13 | [apply](https://simplify.jobs/jobs/click/59b3493d-95cd-4449-a8a1-fb4f5fcdbfcf) |
 | C | unspecified | Tapestry | Summer Finance Intern | New York, NY, USA | 2026-11-13 | [apply](https://simplify.jobs/jobs/click/f91f1950-f062-4cda-96c0-7f03ab399718) |
+| C | unspecified | Teachers' Retirement System of the State of Illinois | Intern - Investments | Chicago, IL, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503278708) |
 | C | unspecified | Technergetics | SkillBridge Project Management Internship | Remote | 2026-11-17 | [apply](https://job-boards.greenhouse.io/technergetics/jobs/4345298006) |
 | C | unspecified | Tenstorrent University Jobs | Business Operations & Program Management Intern | Austin, Texas, United States; Santa Clara, California, Unite | 2026-12-04 | [apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5271796007) |
 | C | unspecified | TerraPower | AI Analyst Intern | Bellevue, WA | 2026-12-17 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009) |
 | C | unspecified | TerraPower | Business Development and Strategy Intern | Bellevue, WA | 2026-12-17 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535635009) |
 | C | unspecified | TerraPower | Operations Readiness Intern  | Kemmerer, WY | 2026-12-17 | [apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535350009) |
-| C | unspecified | The Aerospace Corporation | 2027 Business Operations Intern | 2 Locations | Posted 8 Days Ago | [apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Business-Operations-Intern_R017423) |
-| C | unspecified | The Aerospace Corporation | 2027 Defensive Cyber Operations Grad Intern | El Segundo, CA | Posted 29 Days Ago | [apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Defensive-Cyber-Operations-Grad-Intern_R017106) |
-| C | unspecified | The Aerospace Corporation | 2027 Defensive Cyber Operations Undergrad Intern | El Segundo, CA | Posted 14 Days Ago | [apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Defensive-Cyber-Operations-Undergrad-Intern_R017011) |
-| C | unspecified | The Aerospace Corporation | 2027 Space Industry Market & Business Analyst Graduate Intern | El Segundo, CA, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4501187553) |
-| C | unspecified | The Aerospace Corporation | 2027 Space Industry Market & Business Analyst Graduate Intern | Chantilly, VA, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4501177940) |
+| C | unspecified | The Aerospace Corporation | 2027 Business Operations Intern | 2 Locations | Posted 11 Days Ago | [apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Business-Operations-Intern_R017423) |
+| C | unspecified | The Aerospace Corporation | 2027 Defensive Cyber Operations Grad Intern | El Segundo, CA | Posted 30+ Days Ago | [apply](https://aero.wd5.myworkdayjobs.com/External/job/El-Segundo-CA/XMLNAME-2027-Defensive-Cyber-Operations-Grad-Intern_R017106) |
 | C | unspecified | The Aparecio Foundation, NFP | Intern/Volunteer: Finance | Chicago, IL, United States | 2016-11-28 | [apply](https://jobs.smartrecruiters.com/TheAparecioFoundationNFP/102978329) |
 | C | unspecified | The Aparecio Foundation, NFP | Research Analyst / Business strategist intern | Chicago, IL, United States | 2016-11-18 | [apply](https://jobs.smartrecruiters.com/TheAparecioFoundationNFP/102509495) |
 | C | unspecified | The Aparecio Foundation, NFP | VOLUNTEER / Intern MENTOR PROGRAM DEVELOPMENT CONSULTANT | Chicago, IL, United States | 2017-09-04 | [apply](https://jobs.smartrecruiters.com/TheAparecioFoundationNFP/743999659123294) |
@@ -3081,7 +3078,6 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Tigo | Prepaid Commercial Execution Intern | La Libertad, El Salvador | Posted 6 Days Ago | [apply](https://tigo.wd103.myworkdayjobs.com/tigocareers/job/La-Libertad-El-Salvador/Prepaid-Intern_R135942) |
 | C | unspecified | TikTok | Product Solutions and Operations Project Intern | New York, NY, USA | 2026-10-30 | [apply](https://simplify.jobs/jobs/click/bdfb40be-6a70-4185-ac35-3f4083ba1579) |
 | C | unspecified | Together Group | Business Operations Intern | New York, NY, USA | 2026-11-16 | [apply](https://simplify.jobs/jobs/click/9db16c54-aaa1-4cf8-a239-5200b40f5ee8) |
-| C | unspecified | Tokio Marine HCC | Associate Business Systems Analyst Intern | Wakefield, MA, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4494735922) |
 | C | unspecified | Tokio Marine HCC | Operations Associate, CPLG (Internship) | California - Encino | Posted 5 Days Ago | [apply](https://tmhcc.wd108.myworkdayjobs.com/External/job/California---Encino/Operations-Associate--CPLG--Internship-_2026-1147) |
 | C | unspecified | Tokio Marine HCC | Student in Finance/ Studentische Aushilfe | 2 Locations | Posted 6 Days Ago | [apply](https://tmhcc.wd108.myworkdayjobs.com/External/job/Germany---Dusseldorf/Student-in-Finance--Studentische-Aushilfe_2026-1126) |
 | C | unspecified | Tokio Marine HCC | Underwriting Intern | Massachusetts - Wakefield - 2 | Posted 7 Days Ago | [apply](https://tmhcc.wd108.myworkdayjobs.com/External/job/Massachusetts---Wakefield---2/Underwriting-Intern_2026-1121) |
@@ -3117,29 +3113,33 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | TruStage | Finance/Accounting Intern (hybrid) | Wisconsin - Remote | Posted 14 Days Ago | [apply](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Wisconsin---Remote/Finance-Accounting-Intern--hybrid-_R-012151) |
 | C | unspecified | TruStage | Fixed Income Intern (hybrid) | Wisconsin - Remote | Posted 30+ Days Ago | [apply](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Wisconsin---Remote/Fixed-Income-Intern--hybrid-_R-012197) |
 | C | unspecified | TruStage | Legal Compliance Intern (Hybrid) | Madison, WI | Posted 7 Days Ago | [apply](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Madison-WI/Legal-Compliance-Intern--Hybrid-_R-012196) |
+| C | unspecified | Truckstop | Boise State University Fall Career Fair Applicants- Accounting, Finance, and Factoring | Boise, Idaho, United States | 2026-12-18 | [apply](https://truckstop.com/about/careers/openings/5260207007?gh_jid=5260207007) |
 | C | unspecified | Tucson Electric Power | Student Intern, Internal Audit & Risk Advisory Services -2 | AZ | Posted 30+ Days Ago | [apply](https://tep.wd1.myworkdayjobs.com/TEP/job/AZ/Student-Intern--Internal-Audit---Risk-Advisory-Services--2_JR392) |
 | C | unspecified | Tucson Electric Power | Student Intern, Plant Accounting | Tucson, AZ - Downtown | Posted Today | [apply](https://tep.wd1.myworkdayjobs.com/TEP/job/Tucson-AZ---Downtown/Student-Intern--Plant-Accounting_JR377) |
 | C | unspecified | Two Roads Consulting | Management Consultant - Campus | Dallas, TX | 2026-05-28 | [apply](https://job-boards.greenhouse.io/tworoadsconsulting/jobs/4079380005) |
 | C | unspecified | Tyson Foods | Corporate Finance Year-round Intern | Springdale, AR, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503275903) |
+| C | unspecified | Tyson Foods | Year-Round Accounting Intern - Dakota City, NE | Dakota City, NE, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504184138) |
 | C | unspecified | UBS | Senior Wealth Strategy Associate Intern | Washington, DC, USA; Los Angeles, CA, USA; Tampa, FL, USA | 2026-11-05 | [apply](https://simplify.jobs/jobs/click/f674cce4-6597-4502-a14c-6b87dfca992c) |
 | C | unspecified | UMB Bank | Capital Markets Sales Intern | Kansas City MO | Posted 30+ Days Ago | [apply](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Capital-Markets-Sales-Intern_R-9589) |
-| C | unspecified | UMB Bank | Commercial Banking Intern | Kansas City, MO, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4489643532) |
 | C | unspecified | UMB Bank | Commercial Banking Intern | 8 Locations | Posted 20 Days Ago | [apply](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Commercial-Banking-Intern_R-9752) |
-| C | unspecified | UMB Bank | Corporate Tax Intern | Kansas City, MO, USA | 2026-12-17 | [apply](https://www.linkedin.com/jobs/view/4487510461) |
+| C | unspecified | UMB Bank | Corporate Tax Intern | Kansas City MO | Posted 26 Days Ago | [apply](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Corporate-Tax-Intern_R-9689) |
 | C | unspecified | UMB Bank | Fund Accountant Intern | Milwaukee WI | Posted 30+ Days Ago | [apply](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Milwaukee-WI/Fund-Accountant-Intern_R-8264) |
 | C | unspecified | UMB Bank | Public Finance Intern | Kansas City MO | Posted 30+ Days Ago | [apply](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Public-Finance-Intern_R-9612) |
 | C | unspecified | UMB Bank | Risk Reporting and Analytics Intern | Kansas City MO | Posted Today | [apply](https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Risk-Reporting-and-Analytics-Intern_R-9856) |
 | C | unspecified | UOB | GenAI and Data Analytics Intern (Jan - Dec 2027) | Central Region (City Area) | Posted 4 Days Ago | [apply](https://uobgroup.wd3.myworkdayjobs.com/UOBExternal/job/Central-Region-City-Area/GenAI-and-Data-Analytics-Intern--Jan---Dec-2027-_JR102292) |
 | C | unspecified | UOB | Infrastructure & Project Finance Intern (Dec - June 2027) | Central Region (City Area) | Posted 30+ Days Ago | [apply](https://uobgroup.wd3.myworkdayjobs.com/UOBExternal/job/Central-Region-City-Area/Infrastructure---Project-Finance-Intern--Dec---June-2027-_JR98015) |
+| C | unspecified | Unanet | AI Data Strategy Intern | Remote | 2026-12-18 | [apply](https://job-boards.greenhouse.io/unanet/jobs/8234884003) |
 | C | unspecified | Unison | Marketing Operations Intern | Omaha, Nebraska, United States | 2026-12-03 | [apply](https://job-boards.greenhouse.io/unisonhomeownershipinvestors/jobs/8971766002) |
 | C | unspecified | University of Arkansas System | Administrative Analyst - Student Support | Little Rock | Posted 5 Days Ago | [apply](https://uasys.wd5.myworkdayjobs.com/UASYS/job/Little-Rock/Administrative-Analyst---Student-Support_R0094239) |
 | C | unspecified | University of Chicago | Operations Coordinator, Student Care Coordination | Chicago, IL | Posted 12 Days Ago | [apply](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Operations-Coordinator--Student-Care-Coordination_JR35934) |
 | C | unspecified | University of New Orleans | Business Analyst - Student Administration (Workday Student) | New Orleans, La | Posted 30+ Days Ago | [apply](https://ulsuno.wd1.myworkdayjobs.com/UniversityOfNewOrleans/job/New-Orleans-La/Business-Analyst---Student-Administration--Workday-Student-_R-002156) |
 | C | unspecified | University of New Orleans | University Compliance and Employee Relations Officer | New Orleans, La | Posted 20 Days Ago | [apply](https://ulsuno.wd1.myworkdayjobs.com/UniversityOfNewOrleans/job/New-Orleans-La/University-Compliance-and-Employee-Relations-Officer_R-002228) |
+| C | unspecified | University of Notre Dame | Undergraduate & Operations Coordinator | Notre Dame, IN, United States | 2026-12-18 | [apply](https://jobs.smartrecruiters.com/universityofnotredame/3743990017543586) |
 | C | unspecified | Valeo | External Suppliers flows analyst- Internship | Martos | Posted 30+ Days Ago | [apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Martos/External-Suppliers-flows-analyst--Internship_REQ2026082045) |
+| C | unspecified | Valeo | Finance Intern (Year-Round) | Reno, NV, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4494490589) |
 | C | unspecified | Valeo | Finance Intern (Year-Round) | Reno, NV | Posted 6 Days Ago | [apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Reno-NV/Finance-Intern--Year-Round-_REQ2026079150) |
 | C | unspecified | Valeo | Project Management Intern (Year-Round) | Auburn Hills, MI | Posted 24 Days Ago | [apply](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Auburn-Hills-MI/Project-Management-Intern--Year-Round-_REQ2026077255) |
-| C | unspecified | Valley Bank | Intern - Commercial Banking - Alabama | Birmingham, AL, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504160815) |
+| C | unspecified | Valley Bank | Intern - Accounting | Morristown, NJ, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504164636) |
 | C | unspecified | Valley Bank | Intern - Corporate Treasury / Liquidity | Morristown, NJ, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504164646) |
 | C | unspecified | Valley Bank | Intern - Financial Analysis - Structured Products | Paramus, NJ, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504179089) |
 | C | unspecified | Valley Bank | Intern - Internal Audit | Morristown, NJ, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504181044) |
@@ -3151,15 +3151,13 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | VanEck | Hard Assets Natural Resources Intern | New York, NY, USA | 2026-11-20 | [apply](https://simplify.jobs/jobs/click/5fc74809-b910-476a-ae45-ee15cf691a03) |
 | C | unspecified | VanEck | Index Operations Intern | New York, NY, USA | 2026-11-20 | [apply](https://simplify.jobs/jobs/click/61585bbe-b03d-4182-89bf-7e1bb17f22fe) |
 | C | unspecified | VanEck | Investing Intern | New York, NY, USA | 2026-11-20 | [apply](https://simplify.jobs/jobs/click/626c1d98-5082-4f1e-b4ff-c3fddc219398) |
-| C | unspecified | Vanderbilt Mortgage and Finance, Inc | Accounting - Treasury Internship | Maryville, TN, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4503217185) |
 | C | unspecified | Venbrook | Client Executive, Student Insurance | Woodland Hills | Posted 30+ Days Ago | [apply](https://venbrook.wd5.myworkdayjobs.com/Careers/job/Woodland-Hills/Client-Executive--Student-Insurance_) |
 | C | unspecified | Venbrook | Client Service Manager, Student Insurance | Woodland Hills | Posted 30+ Days Ago | [apply](https://venbrook.wd5.myworkdayjobs.com/Careers/job/Woodland-Hills/Client-Service-Manager--Student-Insurance_-2) |
 | C | unspecified | Verition Fund Management | AI Associate: Equity Long/Short Intern | Greenwich, CT, USA; San Francisco, CA, USA; Miami, FL, USA | 2026-10-28 | [apply](https://simplify.jobs/jobs/click/e5a8faa9-94ce-4640-afb8-aa0f3e4cd8d4) |
 | C | unspecified | Verition Fund Management | Investment Intern | Boston, MA, USA; Greenwich, CT, USA; Houston, TX, USA | 2026-10-07 | [apply](https://simplify.jobs/jobs/click/c65b0aab-21b7-4c83-a839-d00a00796abf) |
 | C | unspecified | Vertex | Corporate Development Intern |  | Posted 6 Days Ago | [apply](https://vertexinc.wd1.myworkdayjobs.com/VertexInc/job/Remote-USA/Corporate-Development-Intern_JR102784-1) |
 | C | unspecified | Vertex | Strategy Intern |  | Posted 6 Days Ago | [apply](https://vertexinc.wd1.myworkdayjobs.com/VertexInc/job/Remote-USA/Strategy-Intern_JR102780-1) |
-| C | unspecified | Vertex Inc. | Corporate Development Intern | USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4494750749) |
-| C | unspecified | Viamericas | Compliance Transaction Monitor Intern | Medellin, Antioquia | 2026-12-14 | [apply](https://jobs.lever.co/viamericas/e69cf156-f5d6-4687-aed1-3732ddd44afd) |
+| C | unspecified | Viamericas | Compliance Transaction Intern (Cuota SENA) | Medellin, Antioquia | 2026-12-14 | [apply](https://jobs.lever.co/viamericas/e69cf156-f5d6-4687-aed1-3732ddd44afd) |
 | C | unspecified | Vibrant ABA | Student Board Certified Behavior Analyst Intern | New York, NY, USA | 2026-08-08 | [apply](https://simplify.jobs/jobs/click/b6751fb7-ffe0-4b6e-97ed-99ae4c47455d) |
 | C | unspecified | Vistra | Internship - Internal Audit SOX Compliance-1 | Irving, Texas | Posted 12 Days Ago | [apply](https://vst.wd5.myworkdayjobs.com/vistra_careers/job/Irving-Texas/Internship---Internal-Audit-SOX-Compliance-1_40017009) |
 | C | unspecified | Vistra | Performance Excellence Operations Intern | Irving, Texas | Posted Today | [apply](https://vst.wd5.myworkdayjobs.com/vistra_careers/job/Irving-Texas/Performance-Excellence-Operations-Intern_40017071) |
@@ -3167,10 +3165,8 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Vontier | Internal Audit & Accounting Intern (Enrolled in a Master's degree Program) | Raleigh, NC, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4504131235) |
 | C | unspecified | Voya Financial | Derivatives Accounting Intern | New York, NY, USA; Atlanta, GA, USA | 2026-11-30 | [apply](https://simplify.jobs/jobs/click/21cf06b9-69f4-4233-8e45-6990680e738a) |
 | C | unspecified | Voya Financial | Financial Analyst Intern | Hartford, CT, USA; New York, NY, USA; Atlanta, GA, USA | 2026-12-02 | [apply](https://simplify.jobs/jobs/click/a6904bbc-db06-4a8b-96f7-e6bd026fd538) |
-| C | unspecified | Voya Financial | Financial Reporting Intern | Atlanta, GA, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4494162858) |
 | C | unspecified | Voya Financial | Financial Reporting Intern | Atlanta, GA | Posted Today | [apply](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/Atlanta-GA/Financial-Reporting-Intern_JR0033476) |
 | C | unspecified | Voya Financial | Insurance Solutions Intern | New York, NY, USA | 2026-11-09 | [apply](https://simplify.jobs/jobs/click/88a9d2bc-528b-49c2-9910-e2afe11e99fb) |
-| C | unspecified | Voya Financial | Internal Audit Intern | Hartford, CT, USA | 2026-12-16 | [apply](https://www.linkedin.com/jobs/view/4494165849) |
 | C | unspecified | Voya Financial | Internal Audit Intern | Hartford, CT | Posted Today | [apply](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/Hartford-CT/Internal-Audit-Intern_JR0033470) |
 | C | unspecified | Voya Financial | Investor Relations Intern | New York, NY, USA | 2026-12-03 | [apply](https://simplify.jobs/jobs/click/2c468dc9-3c5b-4108-a077-123750f642af) |
 | C | unspecified | Voya Financial | Renewable Energy Infrastructure Debt Intern | New York, NY, USA | 2026-11-06 | [apply](https://simplify.jobs/jobs/click/1788568d-d917-4abb-bf81-03571244c7f6) |
@@ -3182,6 +3178,7 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Voya Financial | Summer Student - Risk Analytics and Reporting | Atlanta, GA | Posted Today | [apply](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/Atlanta-GA/Summer-Student---Risk-Analytics-and-Reporting_JR0033364) |
 | C | unspecified | Voya Financial | Summer Student Intern | New York, NY, USA | 2026-11-09 | [apply](https://simplify.jobs/jobs/click/288d1a9c-e417-41a9-b497-62a625d6cd7a) |
 | C | unspecified | Voya Financial | Treasury and Capital Management Intern | New York, NY, USA | 2026-12-08 | [apply](https://simplify.jobs/jobs/click/36ba8232-2636-41f9-9d8b-d7e7228f88aa) |
+| C | unspecified | Voya Investment Management | Summer Student - Investment Analytics | Atlanta, GA, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4488078048) |
 | C | unspecified | WPP Media | Intern, Media Operations | Beirut, Lebanon | 2026-12-14 | [apply](https://job-boards.greenhouse.io/wppmedia/jobs/5493389008) |
 | C | unspecified | WTW | Corporate Risk and Broking New Grad Intern | New York, NY, USA | 2026-09-17 | [apply](https://simplify.jobs/jobs/click/0fa6f2e5-4f08-471c-b2e8-8d8a567989f5) |
 | C | unspecified | WTW | Early Careers: ADML Insurance & Financial Consulting Intern | Boston, MA, USA; New York, NY, USA | 2026-10-13 | [apply](https://simplify.jobs/jobs/click/77451b64-197b-4d08-9177-e1e59e544a31) |
@@ -3221,15 +3218,18 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | Wentworth Institute of Technology | Student Financial Services Counselor | Boston, MA, US | Posted 30+ Days Ago | [apply](https://wit.wd1.myworkdayjobs.com/WIT/job/Boston-MA-US/Student-Financial-Services-Counselor_JR5522) |
 | C | unspecified | West Monroe | Utilities Consulting Intern | New York, NY, USA | 2026-11-13 | [apply](https://simplify.jobs/jobs/click/1d4d259b-59aa-4afd-ba3d-999f2e7f3430) |
 | C | unspecified | Western Digital | Undergraduate Finance Rotational Program | San Jose, CA, United States | 2026-12-15 | [apply](https://jobs.smartrecruiters.com/westerndigital/744000167321162) |
+| C | unspecified | Weyerhaeuser | Portfolio Strategy & Investments Intern | Atlanta, GA, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4503938575) |
 | C | unspecified | Wheels | Temporary Operations Internship - Now Accepting Applications for Fall! | Schaumburg, IL | Posted 30+ Days Ago | [apply](https://wheels.wd5.myworkdayjobs.com/Wheels_Careers/job/Schaumburg-IL/Seasonal-Clerk--Temporary---Summer-_R5375) |
 | C | unspecified | Williams College | Assistant Director of Student Financial Aid Operations | Williamstown, MA (Main Campus) | Posted 13 Days Ago | [apply](https://williamscollege.wd5.myworkdayjobs.com/External_Career_Site/job/Williamstown-MA-Main-Campus/Assistant-Director-of-Student-Financial-Aid-Operations_JR10000001613) |
 | C | unspecified | Winland Foods | Finance Intern | USA-IL Oak Brook | Posted 30+ Days Ago | [apply](https://winlandfoods.wd1.myworkdayjobs.com/External/job/USA-IL-Oak-Brook/Finance-Intern_R28805) |
-| C | unspecified | Winsupply | Accounting Intern | Moraine, OH, United States | 2026-09-02 | [apply](https://jobs.smartrecruiters.com/Winsupply1/3743990015014837) |
+| C | unspecified | Winsupply | Accounting Intern | Moraine, OH, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4462195678) |
 | C | unspecified | Withum | Audit Intern | Boston, MA, USA; Seattle, WA, USA; Rochester, NY, USA | 2026-08-17 | [apply](https://simplify.jobs/jobs/click/475f2468-cc2b-413b-a632-719022b29d3e) |
 | C | unspecified | Withum | Tax Intern | Boston, MA, USA; Seattle, WA, USA; Orlando, FL, USA | 2026-08-17 | [apply](https://simplify.jobs/jobs/click/4a8a5e1d-2fac-47ad-812f-e297dcbe15b2) |
 | C | unspecified | Xepelin | Trainee/Intern Banking New Product | Santiago | 2026-12-04 | [apply](https://jobs.lever.co/xepelin/2480c348-6d6f-44ad-b53e-ca19b6020579) |
 | C | unspecified | Xometry | Marketing Analytics Intern | North Bethesda, MD | 2026-12-08 | [apply](https://job-boards.greenhouse.io/xometry/jobs/5317432007) |
 | C | unspecified | Xometry | SEC Reporting & Technical Accounting Intern | North Bethesda, MD | 2026-12-08 | [apply](https://job-boards.greenhouse.io/xometry/jobs/5317427007) |
+| C | unspecified | Xtalks | Tax Intern | Portsmouth, NH, USA | 2026-12-19 | [apply](https://www.linkedin.com/jobs/view/4504340263) |
+| C | unspecified | Yellowstone Club | Accounting Intern Winter '26 - '27 | Bozeman, MT, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4462488756) |
 | C | unspecified | Zekelman Industries | Asset Management, Intern | Austin, TX | Posted 30+ Days Ago | [apply](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Austin-TX/Asset-Management--Intern_JR002817) |
 | C | unspecified | Zekelman Industries | Intern, Finance and Analytics | Cambridge, OH | Posted 30+ Days Ago | [apply](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Cambridge-OH/Intern--Finance-and-Analytics_JR002784) |
 | C | unspecified | Zekelman Industries | Intern, Production Analytics | Wheatland, PA - Council Ave | Posted 30+ Days Ago | [apply](https://zekelman.wd12.myworkdayjobs.com/Careers/job/Wheatland-PA---Council-Ave/Intern--Production-Analytics_JR002898) |
@@ -3263,4 +3263,5 @@ Req# 2359 | Brookfield, WI, USA | 2026-12-17 | [apply](https://www.linkedin.com/
 | C | unspecified | iHeartMedia | Go-To-Market Strategy Intern | New York, NY, USA | 2026-12-01 | [apply](https://simplify.jobs/jobs/click/03eb4f5d-a8f8-4b42-b27f-17ba09a5de9b) |
 | C | unspecified | iHeartMedia | Podcast Pre/Post Sale Operations Intern | New York, NY, USA | 2026-12-01 | [apply](https://simplify.jobs/jobs/click/46377c0b-0ff4-462c-9331-d494b3ab6d4e) |
 | C | unspecified | iHeartMedia | Podcast Sales & Strategy Intern | New York, NY, USA | 2026-12-01 | [apply](https://simplify.jobs/jobs/click/701229c5-c2f7-4beb-80b5-8207a7d3e6eb) |
+| C | unspecified | imogene + willie | Accounting & Finance Intern | Nashville, TN, USA | 2026-12-18 | [apply](https://www.linkedin.com/jobs/view/4502962597) |
 | C | unspecified | nVent | Business Intelligence & Data Analytics Intern- 1 year | Prejmer, RO | Posted 30+ Days Ago | [apply](https://nvent.wd5.myworkdayjobs.com/nVent/job/Prejmer-RO/Business-Intelligence---Data-Analytics-Intern--1-year_R23586) |
