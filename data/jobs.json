@@ -204,6 +204,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Ace Hardware Corporation",
+  "title": "Accounting 2027 Summer Internship (Full Time/Paid/12 weeks)",
+  "location": "Oak Brook, IL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504857361",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "accounting",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Addepar",
   "title": "Product Analyst (Navigator) Intern - Summer 2027",
   "location": "New York, NY",
@@ -269,23 +286,6 @@
    "internlist:nyc"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "Aegon Asset Management",
-  "title": "Aegon AM Full Time Internship \u2013 Real Assets (Aug. 2027 - Jan. 2028)",
-  "location": "Cedar Rapids, IA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4504479893",
-  "posted": "2026-12-22",
-  "deadline": "",
-  "term": "fall",
-  "rank": "A",
-  "hw": "maybe",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -612,6 +612,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Ally",
+  "title": "Summer 2027 Internship - Finance (CLT)",
+  "location": "Detroit, MI, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504615191",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "AlphaSights",
   "title": "Talent Operations Intern",
   "location": "New York, NY, USA",
@@ -776,6 +793,7 @@
   "hw": "maybe",
   "tier": "",
   "sources": [
+   "jobspy:indeed",
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-22",
@@ -915,6 +933,23 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Amrize",
+  "title": "Corporate Financial Planning & Analysis Intern (Summer 2027)",
+  "location": "Chicago, IL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4492643919",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "financial",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-23",
   "last_seen": "2026-12-22"
  },
  {
@@ -1089,6 +1124,40 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Arcadis",
+  "title": "Environmental Geologist/Scientist Intern",
+  "location": "Cary, NC, USA",
+  "url": "https://www.linkedin.com/jobs/view/4463478522",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "ArchKey",
+  "title": "Accounting Intern",
+  "location": "Clinton, MD, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505444650",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "accounting",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Archer",
   "title": "Banking Analyst (Capital Markets) Summer Internship Program 2028 New York City",
   "location": "New York, NY, USA",
@@ -1124,14 +1193,65 @@
  },
  {
   "company": "Archer",
-  "title": "Public Finance Analyst Summer Internship Program 2028 New York",
+  "title": "Banking Associate Summer Internship Program 2027 New York",
   "location": "New York, NY, USA",
-  "url": "https://www.linkedin.com/jobs/view/4504437016",
+  "url": "https://www.linkedin.com/jobs/view/4504436027",
   "posted": "2026-12-22",
   "deadline": "",
   "term": "summer",
   "rank": "A",
-  "hw": "analyst,finance",
+  "hw": "banking",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Archer",
+  "title": "Banking Associate Summer Internship Program 2027 San Francisco",
+  "location": "San Francisco, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4487378989",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "banking",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-07",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Archer",
+  "title": "Credit Research Analyst Summer Internship Program 2028 New York",
+  "location": "New York, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504426386",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "analyst,credit",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Archer",
+  "title": "Equity Research Analyst Summer Internship Program 2028 New York",
+  "location": "New York, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504428351",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "analyst,equity research",
   "tier": "",
   "sources": [
    "jobspy:linkedin"
@@ -1191,6 +1311,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Arup",
+  "title": "Technical Advisory Intern (Summer 2027)",
+  "location": "New York, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505113277",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "advisory",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Associated Bank",
   "title": "2027 Corporate Intern - Risk (BSA/AML)",
   "location": "Milwaukee 111 Kilbourn",
@@ -1239,6 +1376,23 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Atlassian",
+  "title": "Financial Data Analyst Intern, 2027 Summer U.S.",
+  "location": "San Francisco, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503152023",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "fall",
+  "rank": "A",
+  "hw": "data analyst,financial",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -1650,6 +1804,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "BBG Inc.",
+  "title": "Commercial Real Estate Valuation Intern \u2013 Summer 2027 (Jacksonville, FL)",
+  "location": "Jacksonville, FL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504061822",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "commercial,valuation",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "BDO USA",
   "title": "Assurance Intern, Risk Advisory Services - Summer 2027 (Dallas)",
   "location": "Dallas, TX, USA",
@@ -1766,6 +1937,57 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-18",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "BNSF Railway",
+  "title": "Accounting Summer Intern (Fort Worth, TX) 2027",
+  "location": "Dallas-Fort Worth Metroplex",
+  "url": "https://www.linkedin.com/jobs/view/4462318844",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "accounting",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-08",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "BNSF Railway",
+  "title": "Corporate Audit Services (IT Audit) Summer Intern 2027",
+  "location": "Dallas-Fort Worth Metroplex",
+  "url": "https://www.linkedin.com/jobs/view/4462313866",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "audit",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-09",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "BOK Financial",
+  "title": "2027 Intern Wealth Management (Oklahoma City) - Accelerated Career Track (81882)",
+  "location": "Oklahoma City, OK, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505120007",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "wealth management",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -1954,6 +2176,23 @@
    "internlist:boston"
   ],
   "first_seen": "2026-12-02",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Baird",
+  "title": "Internship \u2013 Private Wealth Management (Durango, CO Summer 2027)",
+  "location": "Durango, CO, USA",
+  "url": "https://www.linkedin.com/jobs/view/4480299442",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "private wealth",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-10",
   "last_seen": "2026-12-22"
  },
  {
@@ -2536,6 +2775,57 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "BioSpace",
+  "title": "Accounting Intern",
+  "location": "Bridgewater, NJ, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505156153",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "fall",
+  "rank": "A",
+  "hw": "accounting",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "BioSpace",
+  "title": "Grad Co-op - Operations - New Albany, OH (Spring Semester 2027)",
+  "location": "New Albany, OH, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504398396",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "spring",
+  "rank": "A",
+  "hw": "operations",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "BioSpace",
+  "title": "Intern, Financial Planning & Analysis",
+  "location": "San Rafael, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504398398",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "fall",
+  "rank": "A",
+  "hw": "financial",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Biogen",
   "title": "Intern, Internal Audit",
   "location": "Cambridge, MA",
@@ -2652,23 +2942,6 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "Bolton",
-  "title": "Health & Welfare Financial Intern",
-  "location": "Towson, MD, USA",
-  "url": "https://www.linkedin.com/jobs/view/4497991756",
-  "posted": "2026-12-21",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "financial",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-10",
   "last_seen": "2026-12-22"
  },
  {
@@ -3052,7 +3325,7 @@
   "url": "https://www.linkedin.com/jobs/view/4495411375",
   "posted": "2026-12-21",
   "deadline": "",
-  "term": "summer",
+  "term": "fall",
   "rank": "A",
   "hw": "wealth management",
   "tier": "",
@@ -3404,19 +3677,19 @@
  },
  {
   "company": "CAPTRUST",
-  "title": "2027 Raleigh Summer Internship",
-  "location": "Raleigh, NC, USA",
-  "url": "https://www.linkedin.com/jobs/view/4504877596",
-  "posted": "2026-12-21",
+  "title": "Spring 2027 Institutional Client Service Intern",
+  "location": "Phoenix, AZ, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503198674",
+  "posted": "2026-12-22",
   "deadline": "",
-  "term": "summer",
+  "term": "spring",
   "rank": "A",
   "hw": "maybe",
   "tier": "",
   "sources": [
    "jobspy:linkedin"
   ],
-  "first_seen": "2026-12-21",
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -3434,6 +3707,23 @@
    "jobspy:linkedin"
   ],
   "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "CELSIUS",
+  "title": "Finance Intern",
+  "location": "Boca Raton, FL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504813308",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-21",
   "last_seen": "2026-12-22"
  },
  {
@@ -3468,6 +3758,40 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "CIBC",
+  "title": "2028 Investment Banking Summer Analyst Intern",
+  "location": "New York, NY, USA",
+  "url": "https://simplify.jobs/jobs/click/112309dd-cdaf-4169-9fe1-f6469f83377b",
+  "posted": "2026-12-18",
+  "deadline": "2027-01-15",
+  "term": "summer",
+  "rank": "A",
+  "hw": "analyst,investment banking",
+  "tier": "",
+  "sources": [
+   "internlist:nyc"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "CIBC",
+  "title": "Investment Banking Summer Analyst Intern",
+  "location": "New York, NY, USA",
+  "url": "https://simplify.jobs/jobs/click/927c6688-0ccf-4636-81b7-dcdec1abba94",
+  "posted": "2026-12-18",
+  "deadline": "2027-01-15",
+  "term": "summer",
+  "rank": "A",
+  "hw": "analyst,investment banking",
+  "tier": "",
+  "sources": [
+   "internlist:nyc"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -3740,6 +4064,23 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "CTS Corporation",
+  "title": "Intern, FP&A",
+  "location": "Lisle, IL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503126044",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "fp&a",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-21",
   "last_seen": "2026-12-22"
  },
  {
@@ -4185,6 +4526,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Carrier",
+  "title": "General Finance Intern - Summer",
+  "location": "Palm Beach Gardens, FL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504486396",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Cboe Global Markets",
   "title": "Enterprise Strategy & Corporate Development Intern",
   "location": "2 Locations",
@@ -4591,6 +4949,23 @@
    "internlist:nyc"
   ],
   "first_seen": "2026-11-05",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "ChaseSource, LP",
+  "title": "Investment Analyst Intern",
+  "location": "Austin, Texas Metropolitan Area",
+  "url": "https://www.linkedin.com/jobs/view/4504059855",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "analyst,investment",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-21",
   "last_seen": "2026-12-22"
  },
  {
@@ -5326,6 +5701,23 @@
  },
  {
   "company": "Corient",
+  "title": "Portfolio Implementation Intern (Summer 2027)",
+  "location": "Dallas, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4435644007",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "portfolio",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Corient",
   "title": "Wealth Management Intern",
   "location": "New York, NY, USA",
   "url": "https://simplify.jobs/jobs/click/fda428c6-c16a-456f-8223-638b3c677d62",
@@ -5337,6 +5729,23 @@
   "tier": "",
   "sources": [
    "internlist:nyc"
+  ],
+  "first_seen": "2026-11-17",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Corient",
+  "title": "Wealth Management Intern (Summer 2027, Columbus)",
+  "location": "Columbus, OH, USA",
+  "url": "https://www.linkedin.com/jobs/view/4459264145",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "fall",
+  "rank": "A",
+  "hw": "wealth management",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
   ],
   "first_seen": "2026-11-17",
   "last_seen": "2026-12-22"
@@ -5954,6 +6363,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Dorman Products",
+  "title": "Internal Audit Intern",
+  "location": "Colmar, PA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4479161746",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "audit",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-09",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "DriveTime",
   "title": "Analyst Intern (Summer 2027)",
   "location": "2 Locations",
@@ -6002,6 +6428,58 @@
    "careerops-lever"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "DwyerOmega",
+  "title": "Accounting & Finance Intern - Spring 2027 Start",
+  "location": "Simi Valley, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4488898094",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "spring",
+  "rank": "A",
+  "hw": "accounting,finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "EQT Corporation",
+  "title": "Finance Intern",
+  "location": "Canonsburg, PA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505414461",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "finance",
+  "tier": "",
+  "sources": [
+   "careerops-greenhouse",
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "EQT Corporation",
+  "title": "Midstream Services Intern",
+  "location": "Canonsburg, PA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505404881",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -6125,19 +6603,19 @@
  },
  {
   "company": "Elevance Health",
-  "title": "Underwriting Intern - Summer 2027",
-  "location": "Atlanta, GA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4490942919",
+  "title": "Tax Intern - Summer 2027",
+  "location": "Indianapolis, IN, USA",
+  "url": "https://www.linkedin.com/jobs/view/4501432245",
   "posted": "2026-12-22",
   "deadline": "",
   "term": "summer",
   "rank": "A",
-  "hw": "underwriting",
+  "hw": "tax",
   "tier": "",
   "sources": [
    "jobspy:linkedin"
   ],
-  "first_seen": "2026-11-17",
+  "first_seen": "2026-12-15",
   "last_seen": "2026-12-22"
  },
  {
@@ -8047,6 +8525,23 @@
  },
  {
   "company": "GlobalFoundries",
+  "title": "Corporate Accounting Analyst Intern (Summer 2027)",
+  "location": "Richardson, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504077540",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "accounting,analyst",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "GlobalFoundries",
   "title": "Finance Project Management & Financial Systems Analyst Intern (Summer 2027)",
   "location": "2 Locations",
   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Finance-Project-Management-Analyst-Intern--Summer-2027-_JR-2604486",
@@ -8145,6 +8640,40 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Globe Life",
+  "title": "Internal Audit Intern - 2027 Summer Internship",
+  "location": "McKinney, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504851993",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "audit",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Globe Life",
+  "title": "Investment Intern - 2027 Spring Internship",
+  "location": "USA",
+  "url": "https://www.linkedin.com/jobs/view/4504867251",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "spring",
+  "rank": "A",
+  "hw": "investment",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-21",
   "last_seen": "2026-12-22"
  },
  {
@@ -8673,6 +9202,23 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "HR&A Advisors",
+  "title": "2027 Summer Analyst Internship, Housing Affordability",
+  "location": "New York, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4494978384",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "analyst",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-21",
   "last_seen": "2026-12-22"
  },
  {
@@ -9392,16 +9938,34 @@
  {
   "company": "Hourglass Cosmetics",
   "title": "Summer Intern, Finance & Accounting (West Hollywood or El Segundo Based)",
-  "location": "West Hollywood, CA or El Segundo, CA (Hybrid)",
-  "url": "https://www.hourglasscosmetics.com/pages/careers?gh_jid=8996334002",
-  "posted": "2026-12-21",
+  "location": "West Hollywood, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505161085",
+  "posted": "2026-12-22",
   "deadline": "",
   "term": "summer",
   "rank": "A",
   "hw": "accounting,finance",
   "tier": "",
   "sources": [
-   "careerops-greenhouse"
+   "careerops-greenhouse",
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Howmet Aerospace",
+  "title": "Finance Intern - Summer 2027",
+  "location": "La Porte, IN, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503145691",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
   ],
   "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
@@ -9727,6 +10291,23 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-30",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "ITW",
+  "title": "Strategic Market Analyst Graduate Intern - Summer 2027",
+  "location": "Glenview, IL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505127087",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "analyst,strategic",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -10444,6 +11025,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Jabil",
+  "title": "Strategic Partnerships Intern",
+  "location": "Austin, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503162164",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "strategic",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Jackie Robinson Training Center",
   "title": "JRTC Intern, Marketing, Retail & Athletic Operations",
   "location": "Vero Beach, Florida",
@@ -10509,6 +11107,23 @@
    "careerops-greenhouse"
   ],
   "first_seen": "2026-12-05",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Jenner & Block",
+  "title": "Controllership Intern",
+  "location": "Chicago, IL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505100061",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "controllership",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -10597,6 +11212,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Johnson Controls",
+  "title": "Accounting & Finance Intern",
+  "location": "Milwaukee, WI, USA",
+  "url": "https://www.linkedin.com/jobs/view/4461114387",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "accounting,finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-08",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Jomboy Media",
   "title": "Business Intelligence Intern - Spring 2027",
   "location": "New York, New York, United States",
@@ -10645,6 +11277,23 @@
    "careerops-greenhouse"
   ],
   "first_seen": "2026-12-02",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "JustBacked",
+  "title": "Accounting Internship (Summer 2027)",
+  "location": "Redondo Beach, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4502850693",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "accounting",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-21",
   "last_seen": "2026-12-22"
  },
  {
@@ -10990,6 +11639,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Kimray, Inc",
+  "title": "Accounting Intern - Summer 2027",
+  "location": "Oklahoma City, OK, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503126388",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "accounting",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "KoBold Metals",
   "title": "2027 KoBold Zambia Graduate Internship Programme",
   "location": "Lusaka",
@@ -11007,23 +11673,6 @@
   "last_seen": "2026-12-22"
  },
  {
-  "company": "Koch",
-  "title": "Summer 2028 Koch Real Estate Investment Analyst Internship",
-  "location": "Dallas, TX, USA",
-  "url": "https://www.linkedin.com/jobs/view/4494565252",
-  "posted": "2026-12-22",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "analyst,investment",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-12-22"
- },
- {
   "company": "Kokosing",
   "title": "Support Operations & Equipment Group Co-op Summer 2027",
   "location": "Fredericktown Office",
@@ -11038,6 +11687,23 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Kreischer Miller",
+  "title": "Summer 2028 Tax Intern",
+  "location": "Horsham, PA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4451245963",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "tax",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-09",
   "last_seen": "2026-12-22"
  },
  {
@@ -11772,6 +12438,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Lockton",
+  "title": "Summer 2027 Market Strategy and Engagement Internship",
+  "location": "Kansas City, MO, USA",
+  "url": "https://www.linkedin.com/jobs/view/4472243592",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "strategy",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-07",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Louis Dreyfus Company",
   "title": "Industrial Operations Intern",
   "location": "Upper Sandusky, OH, United States",
@@ -12075,6 +12758,23 @@
    "internlist:nyc"
   ],
   "first_seen": "2026-11-05",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "MaineHealth",
+  "title": "Intern- Business Transformation",
+  "location": "Westbrook, ME, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504062832",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -12709,6 +13409,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Maryland-National Capital Park and Planning Commission",
+  "title": "Montgomery County Planning Summer Internships",
+  "location": "Wheaton-Glenmont, MD, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503523310",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Match Group",
   "title": "Technical Program Management Intern",
   "location": "Los Angeles, California",
@@ -13219,6 +13936,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "NVIDIA",
+  "title": "Product Management Space Compute MBA Intern - Summer 2027",
+  "location": "Santa Clara, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4489434164",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-10",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "National Information Solutions Cooperative (NISC)",
   "title": "Intern - Customer Care & Billing Support (Energy)",
   "location": "Lake Saint Louis, MO",
@@ -13389,6 +14123,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Nestl\u00e9 Nespresso SA",
+  "title": "2027 Nespresso Finance Internal Controls Internship",
+  "location": "New York, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504856223",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Netsmart",
   "title": "Business Development Representative Intern  (Summer 2027 Internship)",
   "location": "Overland Park, KS",
@@ -13471,6 +14222,23 @@
    "internlist:nyc"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "New York Power Authority",
+  "title": "Stakeholder Engagement and Strategic Partnerships Intern",
+  "location": "White Plains, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4488770717",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "strategic",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-08",
   "last_seen": "2026-12-22"
  },
  {
@@ -13645,6 +14413,23 @@
  },
  {
   "company": "Northwestern Mutual",
+  "title": "College Financial Representative Internship (Summer 2027)",
+  "location": "St Louis, MO, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504878875",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "financial",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Northwestern Mutual",
   "title": "Public Investments Quantitative Analyst Intern, Summer 2027",
   "location": "Milwaukee, WI Corporate",
   "url": "https://northwesternmutual.wd5.myworkdayjobs.com/CORPORATE-CAREERS/job/Milwaukee-WI-Corporate/Public-Investments-Quantitative-Analyst-Intern--Summer-2027_JR-45807",
@@ -13709,6 +14494,23 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Novalyft Media",
+  "title": "Internal Audit Intern",
+  "location": "Andover, MA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503531792",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "audit",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -13828,6 +14630,23 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Oak Ridge Institute for Science and Education",
+  "title": "2027 DOE Scholars - Summer Internships - ARPA-E Technology-to-Market",
+  "location": "Washington DC-Baltimore Area",
+  "url": "https://www.linkedin.com/jobs/view/4504015896",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -14188,6 +15007,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "PACCAR Financial Corp.",
+  "title": "Pricing & Sales Analytics Intern - Summer 2027",
+  "location": "Bellevue, WA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504813840",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "analytics,pricing",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "PFM",
   "title": "Intern, Municipal Finance",
   "location": "Various",
@@ -14308,23 +15144,6 @@
  },
  {
   "company": "PJT Partners",
-  "title": "Strategic Investor Relations Analyst Intern",
-  "location": "New York, NY, USA",
-  "url": "https://simplify.jobs/jobs/click/faee9155-899b-4984-ae7a-a74d09d4b4fa",
-  "posted": "2026-08-13",
-  "deadline": "",
-  "term": "spring",
-  "rank": "A",
-  "hw": "analyst,investor relations,strategic",
-  "tier": "",
-  "sources": [
-   "internlist:nyc"
-  ],
-  "first_seen": "2026-11-28",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "PJT Partners",
   "title": "Summer Analyst Intern",
   "location": "New York, NY, USA",
   "url": "https://simplify.jobs/jobs/click/5eb766d4-0a25-4f60-9d94-686727f37bd4",
@@ -14372,6 +15191,23 @@
    "phenom"
   ],
   "first_seen": "2026-12-08",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "PODS",
+  "title": "Intern - Tax Department",
+  "location": "Clearwater, FL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505446466",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "tax",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -14426,20 +15262,20 @@
   "last_seen": "2026-12-22"
  },
  {
-  "company": "Packsize",
-  "title": "Accounts Receivable and Treasury Intern - Salt Lake City, UT",
-  "location": "Salt Lake City, UT, USA",
-  "url": "https://www.linkedin.com/jobs/view/4494594534",
-  "posted": "2026-12-22",
+  "company": "PURIS",
+  "title": "Accounting Intern",
+  "location": "Minneapolis, MN, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504895307",
+  "posted": "2026-12-21",
   "deadline": "",
-  "term": "spring",
+  "term": "summer",
   "rank": "A",
-  "hw": "treasury",
+  "hw": "accounting",
   "tier": "",
   "sources": [
    "jobspy:linkedin"
   ],
-  "first_seen": "2026-12-02",
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -14474,6 +15310,23 @@
    "internlist:boston"
   ],
   "first_seen": "2026-12-15",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Parsons Corporation",
+  "title": "SOX Intern Summer 2027 (6 months)",
+  "location": "Virginia, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505155420",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -14579,6 +15432,40 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "PepsiCo",
+  "title": "2027 Summer Intern: Global Procurement - MBA",
+  "location": "Purchase, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4459971996",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-06",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Perform Properties",
+  "title": "Asset Management Intern",
+  "location": "New York, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504828903",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "asset management",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Permian Resources",
   "title": "Summer 2027 Accounting Internship",
   "location": "Midland, Texas",
@@ -14644,6 +15531,23 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Petco",
+  "title": "Intern, Accounting \u2013 Inventory Accounting",
+  "location": "San Antonio, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4472277496",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "accounting",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-09",
   "last_seen": "2026-12-22"
  },
  {
@@ -14836,6 +15740,23 @@
  {
   "company": "Piper Sandler",
   "title": "Campus Recruiting \u2013 2027 Public Finance Special District Group Summer Quantitative Associate",
+  "location": "Denver, CO, USA",
+  "url": "https://www.linkedin.com/jobs/view/4459993894",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Piper Sandler",
+  "title": "Campus Recruiting \u2013 2027 Public Finance Special District Group Summer Quantitative Associate",
   "location": "Denver, CO",
   "url": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Denver-CO/Campus-Recruiting---2027-Public-Finance-Special-District-Group-Summer-Quantitative-Associate_R-100683",
   "posted": "Posted 30+ Days Ago",
@@ -14848,23 +15769,6 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "Piper Sandler",
-  "title": "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Atlanta, GA",
-  "location": "Atlanta, GA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4494841253",
-  "posted": "2026-12-22",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "analyst,investment banking",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-01",
   "last_seen": "2026-12-22"
  },
  {
@@ -14886,9 +15790,9 @@
  },
  {
   "company": "Piper Sandler",
-  "title": "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Charlotte, NC",
-  "location": "Charlotte, NC, USA",
-  "url": "https://www.linkedin.com/jobs/view/4494834635",
+  "title": "Campus Recruiting \u2013 2028 Investment Banking Summer Analyst \u2013 Private Funds Group",
+  "location": "New York, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4494821270",
   "posted": "2026-12-22",
   "deadline": "",
   "term": "summer",
@@ -14898,7 +15802,7 @@
   "sources": [
    "jobspy:linkedin"
   ],
-  "first_seen": "2026-12-01",
+  "first_seen": "2026-12-02",
   "last_seen": "2026-12-22"
  },
  {
@@ -15771,6 +16675,23 @@
  {
   "company": "RaceTrac",
   "title": "Payment Analytics Intern",
+  "location": "Atlanta, GA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4494570639",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "analytics",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "RaceTrac",
+  "title": "Payment Analytics Intern",
   "location": "200 Galleria Parkway SE Suite 900 Atlanta, GA 30339",
   "url": "https://racetrac.wd5.myworkdayjobs.com/SSC/job/200-Galleria-Parkway-SE-Suite-900-Atlanta-GA-30339/Payment-Analytics-Intern_R10021043",
   "posted": "Posted Today",
@@ -15788,8 +16709,59 @@
  {
   "company": "Raymond James",
   "title": "2028 Investment Banking Summer Analyst Program Multiple Locations",
-  "location": "Atlanta, GA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4503105467",
+  "location": "St. Petersburg, FL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503103533",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "analyst,investment banking",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Raymond James",
+  "title": "2028 Investment Banking Summer Analyst Program Multiple Locations",
+  "location": "Chicago, IL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503106285",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "analyst,investment banking",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Raymond James",
+  "title": "2028 Investment Banking Summer Analyst Program Multiple Locations",
+  "location": "Colrain, MA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4502899682",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "analyst,investment banking",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Raymond James",
+  "title": "2028 Investment Banking Summer Analyst Program Multiple Locations",
+  "location": "Tysons Corner, VA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503105475",
   "posted": "2026-12-21",
   "deadline": "",
   "term": "summer",
@@ -15807,6 +16779,23 @@
   "title": "2028 Investment Banking Summer Analyst Program Multiple Locations",
   "location": "Nashville Metropolitan Area",
   "url": "https://www.linkedin.com/jobs/view/4503100580",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "analyst,investment banking",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Raymond James",
+  "title": "2028 Investment Banking Summer Analyst Program Multiple Locations",
+  "location": "Atlanta, GA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503105467",
   "posted": "2026-12-21",
   "deadline": "",
   "term": "summer",
@@ -16005,6 +16994,23 @@
    "careerops-smartrecruiters"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Resurgent Capital Services",
+  "title": "Intern, Summer 2027",
+  "location": "Greenville, SC, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504867912",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -16436,16 +17442,17 @@
  {
   "company": "Robinhood",
   "title": "Finance and Strategy Intern (Summer 2027)",
-  "location": "Menlo Park, CA; New York, NY",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830",
-  "posted": "2026-12-01",
+  "location": "Menlo Park, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4494835219",
+  "posted": "2026-12-22",
   "deadline": "",
   "term": "summer",
   "rank": "A",
   "hw": "finance,strategy",
   "tier": "",
   "sources": [
-   "careerops-greenhouse"
+   "careerops-greenhouse",
+   "jobspy:linkedin"
   ],
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-22"
@@ -16703,6 +17710,23 @@
    "careerops-greenhouse"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Rocky Mountain Steel Mills",
+  "title": "Internship Opportunities 2027",
+  "location": "Pueblo, CO, USA",
+  "url": "https://www.linkedin.com/jobs/view/4480185990",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -17488,6 +18512,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "STERIS",
+  "title": "Intern, Asset Management",
+  "location": "Birmingham, AL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4488461592",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "asset management",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-07",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Saab, Inc.",
   "title": "Co-Op, Program Management (Summer 2027)",
   "location": "Quincy, MA",
@@ -17556,6 +18597,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Sallie Mae",
+  "title": "Lines of Defense Summer Internship",
+  "location": "Arlington, VA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4496387523",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Samsung Electronics",
   "title": "Business Intelligence & Data Analytics Intern",
   "location": "6625 Excellence Way, Plano, TX, USA",
@@ -17590,10 +18648,44 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Sanofi",
+  "title": "2027 Summer Intern Commercial Graduate Program Associate Specialty Care Cambridge MA",
+  "location": "Cambridge, MA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505445295",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "commercial",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Santander",
   "title": "2027 Capital Risk Summer Intern",
   "location": "Miami, FL, USA",
   "url": "https://www.linkedin.com/jobs/view/4505125525",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "risk",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Santander",
+  "title": "2027 Risk Model Development Summer Intern",
+  "location": "Boston, MA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505118678",
   "posted": "2026-12-22",
   "deadline": "",
   "term": "summer",
@@ -17869,7 +18961,7 @@
   "url": "https://www.linkedin.com/jobs/view/4504040450",
   "posted": "2026-12-21",
   "deadline": "",
-  "term": "summer",
+  "term": "fall",
   "rank": "A",
   "hw": "analyst,investment banking",
   "tier": "",
@@ -17929,6 +19021,23 @@
    "careerops-greenhouse"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Self-Help Credit Union",
+  "title": "Credit Union Branch Operations Intern",
+  "location": "Apopka, FL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504473487",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "credit,operations",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -18136,6 +19245,41 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Shore United Bank",
+  "title": "Summer Internship - Internal Audit",
+  "location": "Annapolis, MD, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505492200",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "audit",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Shore United Bank",
+  "title": "Summer Internship - Loan Administration",
+  "location": "Easton, MD, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505482426",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:indeed",
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Sierra Nevada Company",
   "title": "Program Finance Systems Analyst Intern (Summer 2027)",
   "location": "Lone Tree, CO",
@@ -18235,6 +19379,23 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Simon-Kucher",
+  "title": "Summer 2027 Intern - Americas Division (MBA)",
+  "location": "Houston, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4478285828",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-10",
   "last_seen": "2026-12-22"
  },
  {
@@ -19105,6 +20266,40 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "State of Indiana",
+  "title": "Governor's Summer Intern - INDOT - Finance",
+  "location": "Indianapolis, IN, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505105024",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "State of Ohio",
+  "title": "College Intern \u2013 Risk Assessment (Summer 2027)",
+  "location": "Columbus, OH, USA",
+  "url": "https://www.linkedin.com/jobs/view/4502905490",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "risk",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "State of Wisconsin Investment Board",
   "title": "Fixed Income Credit Intern",
   "location": "Madison Wisconsin",
@@ -19153,6 +20348,23 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Stellantis",
+  "title": "Finance Student Program - Corporate",
+  "location": "Auburn Hills, MI, USA",
+  "url": "https://www.linkedin.com/jobs/view/4454382098",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-07",
   "last_seen": "2026-12-22"
  },
  {
@@ -19362,6 +20574,23 @@
  },
  {
   "company": "Susquehanna International Group",
+  "title": "Operations Internship: Summer 2027",
+  "location": "Bala-Cynwyd, PA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4422753878",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "operations",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-09",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Susquehanna International Group",
   "title": "Quantitative Systematic Trading Intern",
   "location": "Philadelphia, PA, USA; New York, NY, USA",
   "url": "https://simplify.jobs/jobs/click/8febf19c-cdf5-437d-bf7b-f5d9d35987ea",
@@ -19375,6 +20604,23 @@
    "internlist:nyc"
   ],
   "first_seen": "2026-11-05",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Susquehanna International Group",
+  "title": "Tax Internship: Summer 2027",
+  "location": "Bala-Cynwyd, PA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4431516780",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "tax",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-07",
   "last_seen": "2026-12-22"
  },
  {
@@ -19992,18 +21238,19 @@
  {
   "company": "Tactile Medical",
   "title": "Finance Intern",
-  "location": "Minneapolis, Minnesota",
-  "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4526676009",
-  "posted": "2026-12-01",
+  "location": "Minneapolis, MN, USA",
+  "url": "https://www.linkedin.com/jobs/view/4494592466",
+  "posted": "2026-12-22",
   "deadline": "",
   "term": "summer",
   "rank": "A",
   "hw": "finance",
   "tier": "",
   "sources": [
-   "careerops-greenhouse"
+   "careerops-greenhouse",
+   "jobspy:linkedin"
   ],
-  "first_seen": "2026-11-30",
+  "first_seen": "2026-12-01",
   "last_seen": "2026-12-22"
  },
  {
@@ -21044,6 +22291,40 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Travel + Leisure Co.",
+  "title": "Accounting Intern",
+  "location": "Orlando, FL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505468705",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "accounting",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Travel + Leisure Co.",
+  "title": "Finance Intern",
+  "location": "Orlando, FL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505465633",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Travelers",
   "title": "Actuarial Leadership Development Program (ALDP) Intern",
   "location": "2 Locations",
@@ -21211,6 +22492,57 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "TruStage",
+  "title": "Information Technology - Technology Compliance Internship (Hybrid - Madison WI)",
+  "location": "Madison, WI, USA",
+  "url": "https://www.linkedin.com/jobs/view/4494818351",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "compliance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Turner Construction Company",
+  "title": "Spring 2027 Finance Intern - Atlanta",
+  "location": "Atlanta, GA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504071453",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "spring",
+  "rank": "A",
+  "hw": "finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Turner Construction Company",
+  "title": "Summer 2027 Finance Intern - Cincinnati",
+  "location": "Cincinnati, OH, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504608510",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -22116,6 +23448,40 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Voya Investment Management",
+  "title": "Summer Intern \u2013 Renewable Energy Infrastructure Debt",
+  "location": "New York, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4488401299",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-06",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Voya Investment Management",
+  "title": "Summer Student - Intermediary Distribution",
+  "location": "Atlanta, GA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4488191624",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-09",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Voyager Technologies",
   "title": "2027 Accounting / Finance Intern ",
   "location": "Long Beach",
@@ -22866,9 +24232,26 @@
  },
  {
   "company": "Wells Fargo",
-  "title": "2028 Investment Banking Summer Internship \u2013 Early Careers (California)",
-  "location": "Los Angeles, CA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4496725164",
+  "title": "2028 Investment Banking Summer Internship \u2013 Early Careers",
+  "location": "New York, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4496709809",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "investment banking",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Wells Fargo",
+  "title": "2028 Investment Banking Summer Internship \u2013 Early Careers",
+  "location": "Charlotte, NC, USA",
+  "url": "https://www.linkedin.com/jobs/view/4496710722",
   "posted": "2026-12-22",
   "deadline": "",
   "term": "summer",
@@ -23105,8 +24488,8 @@
  {
   "company": "William Blair",
   "title": "2028 Investment Banking Summer Analyst",
-  "location": "Atlanta, GA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4494558526",
+  "location": "Charlotte, NC, USA",
+  "url": "https://www.linkedin.com/jobs/view/4494549837",
   "posted": "2026-12-22",
   "deadline": "",
   "term": "summer",
@@ -23116,7 +24499,7 @@
   "sources": [
    "jobspy:linkedin"
   ],
-  "first_seen": "2026-12-01",
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -23152,6 +24535,108 @@
    "internlist:nyc"
   ],
   "first_seen": "2026-12-02",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "William Blair",
+  "title": "2028 Investment Banking Summer Analyst, Enterprise Value Debt Advisory",
+  "location": "New York, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4494550717",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "advisory,analyst,investment banking",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "William Blair",
+  "title": "2028 Investment Banking Summer Analyst, Enterprise Value Debt Advisory",
+  "location": "San Francisco, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4494550716",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "advisory,analyst,investment banking",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "William Blair",
+  "title": "2028 Investment Banking Summer Analyst, Equity Capital Markets",
+  "location": "Chicago, IL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4494557553",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "analyst,capital markets,investment banking",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "William Blair",
+  "title": "2028 Investment Banking Summer Analyst, Equity Capital Markets",
+  "location": "New York, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4494556557",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "analyst,capital markets,investment banking",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "William Blair",
+  "title": "2028 Investment Banking Summer Analyst, Fund Placement",
+  "location": "New York, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4494562340",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "analyst,investment banking",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "William Blair",
+  "title": "2028 Investment Banking Summer Analyst, Life Sciences",
+  "location": "Chicago, IL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4494568016",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "analyst,investment banking",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-30",
   "last_seen": "2026-12-22"
  },
  {
@@ -23223,23 +24708,6 @@
   "last_seen": "2026-12-22"
  },
  {
-  "company": "Willis Re",
-  "title": "Intern - Capital Advisory Intern",
-  "location": "New York, USA",
-  "url": "https://www.linkedin.com/jobs/view/4505124121",
-  "posted": "2026-12-22",
-  "deadline": "",
-  "term": "summer",
-  "rank": "A",
-  "hw": "advisory",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22"
- },
- {
   "company": "Wilshire Advisors LLC",
   "title": "Internship: Investment Solutions (Summer 2027)",
   "location": "Santa Monica, CA, United States",
@@ -23254,6 +24722,40 @@
    "careerops-smartrecruiters"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Wilton Re",
+  "title": "Accounting/ Finance Intern - 2027 Summer Intern",
+  "location": "Norwalk, CT, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503607395",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "accounting,finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Wilton Re",
+  "title": "Internal Audit Intern - 2027 Summer Intern",
+  "location": "Norwalk, CT, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503395923",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "audit",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -23376,6 +24878,40 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Withum",
+  "title": "Audit Summer Internship 2027",
+  "location": "Princeton, NJ, USA",
+  "url": "https://www.linkedin.com/jobs/view/4454242022",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "audit",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Withum",
+  "title": "Tax Summer Internship 2027",
+  "location": "Irvine, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4454241044",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "tax",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Xometry",
   "title": "Corporate Development Intern",
   "location": "North Bethesda, MD",
@@ -23492,6 +25028,23 @@
    "internlist:boston"
   ],
   "first_seen": "2026-11-05",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Zurn Elkay Water Solutions",
+  "title": "Intern Finance (Summer 2027)",
+  "location": "Paso Robles, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4470711961",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "summer",
+  "rank": "A",
+  "hw": "finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-08",
   "last_seen": "2026-12-22"
  },
  {
@@ -23781,6 +25334,23 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-05",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "AZCO",
+  "title": "Payroll Co-Op - AZCO (Appleton)",
+  "location": "Appleton, WI, USA",
+  "url": "https://www.linkedin.com/jobs/view/4454827212",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "payroll",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-09",
   "last_seen": "2026-12-22"
  },
  {
@@ -25596,6 +27166,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Risepoint",
+  "title": "Marketing & Operations Strategy Co-Op",
+  "location": "USA",
+  "url": "https://www.linkedin.com/jobs/view/4460763455",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "coop-unspecified",
+  "rank": "B",
+  "hw": "operations,strategy",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-07",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Rolls-Royce",
   "title": "Finance and Controlling \u2013 Co-op",
   "location": "Mankato",
@@ -26003,23 +27590,6 @@
    "internlist:coop"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "Susquehanna International Group",
-  "title": "Trading Operations Co-op with Drexel University",
-  "location": "Bala-Cynwyd, PA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4477337372",
-  "posted": "2026-12-20",
-  "deadline": "",
-  "term": "coop-unspecified",
-  "rank": "B",
-  "hw": "operations,trading",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-11-06",
   "last_seen": "2026-12-22"
  },
  {
@@ -26892,6 +28462,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Aether Field",
+  "title": "Technical Sales & Consulting Intern",
+  "location": "Denver, CO, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503536510",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "consulting",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Aflac",
   "title": "Global Investments Intern",
   "location": "New York, NY, USA",
@@ -27215,6 +28802,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Altria",
+  "title": "Accelerated Business Solutions Internship - Strategy, Innovation & Business Transformation",
+  "location": "Richmond, VA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4489248990",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "strategy",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "AmTrust Financial",
   "title": "Risk Solutions FP&A Intern",
   "location": "New York, NY, USA",
@@ -27314,6 +28918,23 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "American Eagle Financial Credit Union",
+  "title": "Intern, Digital Banking Services",
+  "location": "East Hartford, CT, USA",
+  "url": "https://www.linkedin.com/jobs/view/4496153296",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "banking",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-07",
   "last_seen": "2026-12-22"
  },
  {
@@ -28662,6 +30283,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "BDO USA",
+  "title": "Tax Intern, State and Local Tax - Summer 2028 (Dallas)",
+  "location": "Dallas, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4470192087",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "tax",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-07",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "BDR Thermea Group",
   "title": "HR Intern - Talent & Leadership Development",
   "location": "Apeldoorn - HQ",
@@ -29529,6 +31167,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Barracuda",
+  "title": "Tax Intern",
+  "location": "Campbell, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503900425",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "tax",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Barry-Wehmiller",
   "title": "Marketing Analytics Intern",
   "location": "Green Bay, WI",
@@ -29798,6 +31453,23 @@
    "internlist:boston"
   ],
   "first_seen": "2026-12-16",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Bolton",
+  "title": "Health & Welfare Financial Intern",
+  "location": "Towson, MD, USA",
+  "url": "https://www.linkedin.com/jobs/view/4497991756",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "financial",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-10",
   "last_seen": "2026-12-22"
  },
  {
@@ -30294,6 +31966,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "CELSIUS",
+  "title": "Accounting Internship",
+  "location": "Boca Raton, FL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504815278",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "accounting",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "CLA (CliftonLarsonAllen LLP)",
   "title": "Tax/Audit Intern - Winter 2028 - Nashville, TN",
   "location": "Nashville, TN",
@@ -30617,23 +32306,6 @@
   "last_seen": "2026-12-22"
  },
  {
-  "company": "Cboe",
-  "title": "Quant & Data Analytics Intern",
-  "location": "Chicago, IL, USA; Kansas City, MO, USA; New York, NY, USA",
-  "url": "https://simplify.jobs/jobs/click/82983d30-e0d9-4a6c-b404-3761e8773222",
-  "posted": "2026-10-02",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "analytics",
-  "tier": "",
-  "sources": [
-   "internlist:nyc"
-  ],
-  "first_seen": "2026-11-05",
-  "last_seen": "2026-12-22"
- },
- {
   "company": "Center for Internet Security",
   "title": "Marketing Operations Intern - Remote",
   "location": "Remote",
@@ -30804,6 +32476,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Chamberlain Advisors",
+  "title": "Military SkillBridge Internship- Finance and M&A Advisory",
+  "location": "Chicago, IL, USA",
+  "url": "https://www.linkedin.com/jobs/view/3822192239",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "advisory,finance,m&a",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-08",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Charles River Associates",
   "title": "Bachelor's/Master's Accounting/Business/Finance Consulting Analyst/Associate Intern",
   "location": "Boston, MA, USA",
@@ -30818,6 +32507,23 @@
    "internlist:boston"
   ],
   "first_seen": "2026-11-05",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "ChaseSource, LP",
+  "title": "Investment Accounting Intern",
+  "location": "Austin, Texas Metropolitan Area",
+  "url": "https://www.linkedin.com/jobs/view/4504490709",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "accounting,investment",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -31127,6 +32833,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "City of Johns Creek, Georgia",
+  "title": "Finance Department Intern",
+  "location": "Johns Creek, GA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505157027",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Clasp",
   "title": "Director of Product, Clasp Student Finance",
   "location": "Remote",
@@ -31158,6 +32881,23 @@
    "internlist:nyc"
   ],
   "first_seen": "2026-11-05",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Cleveland Clinic",
+  "title": "Finance Intern",
+  "location": "Cleveland, OH, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504498947",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -32049,8 +33789,25 @@
  {
   "company": "Crowe",
   "title": "Audit Intern Winter 2028",
-  "location": "Sacramento, CA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4450875344",
+  "location": "Grand Rapids, MI, USA",
+  "url": "https://www.linkedin.com/jobs/view/4450878324",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "audit",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-08",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Crowe",
+  "title": "Audit Intern Winter 2028",
+  "location": "Atlanta, GA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4450871495",
   "posted": "2026-12-22",
   "deadline": "",
   "term": "unspecified",
@@ -32112,6 +33869,23 @@
    "internlist:nyc"
   ],
   "first_seen": "2026-11-05",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Crowe",
+  "title": "Risk Intern",
+  "location": "Atlanta, GA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4454810358",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "risk",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -33089,24 +34863,6 @@
  {
   "company": "EQT Corporation",
   "title": "Finance Intern",
-  "location": "Canonsburg, PA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4505414461",
-  "posted": "2026-12-22",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "finance",
-  "tier": "",
-  "sources": [
-   "careerops-greenhouse",
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "EQT Corporation",
-  "title": "Finance Intern",
   "location": "Houston, TX, USA",
   "url": "https://www.linkedin.com/jobs/view/4505419405",
   "posted": "2026-12-22",
@@ -33377,20 +35133,37 @@
   "last_seen": "2026-12-22"
  },
  {
-  "company": "Enervexa PowerLabs",
-  "title": "Transfer Pricing Intern",
-  "location": "Pittsburgh, PA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4503129299",
-  "posted": "2026-12-22",
+  "company": "Energy Transfer",
+  "title": "Intern - Accounting Dallas",
+  "location": "Dallas, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504370914",
+  "posted": "2026-12-19",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
-  "hw": "pricing",
+  "hw": "accounting",
   "tier": "",
   "sources": [
    "jobspy:linkedin"
   ],
-  "first_seen": "2026-12-22",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Energy Transfer",
+  "title": "Intern Business Development (NGL)- PA",
+  "location": "Newtown Square, PA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504377733",
+  "posted": "2026-12-19",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "business development",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-20",
   "last_seen": "2026-12-22"
  },
  {
@@ -35428,6 +37201,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Freudenberg Performance Materials",
+  "title": "Finance/Accounting Intern",
+  "location": "Durham, NC, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505448499",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "accounting,finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Full Sail University",
   "title": "Change of Enrollment Financial Aid Student Advisor",
   "location": "Full Sail",
@@ -36380,6 +38170,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Greenheck Group",
+  "title": "Finance & Accounting Intern",
+  "location": "Schofield, WI, USA",
+  "url": "https://www.linkedin.com/jobs/view/4494560959",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "accounting,finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Groundswell",
   "title": "Technical Consultant (Campus Recruiting / Entry Level)",
   "location": "McLean, VA",
@@ -36618,6 +38425,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Hadrian",
+  "title": "Strategy & Operations Intern",
+  "location": "Los Angeles, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503559135",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "operations,strategy",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Harrison Street",
   "title": "General Campus Analyst Application",
   "location": "Chicago,  IL",
@@ -36717,6 +38541,23 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Heidelberg Materials North America",
+  "title": "Strategy & Development Intern",
+  "location": "Irving, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504608882",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "strategy",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -37637,6 +39478,23 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Ingredion Incorporated",
+  "title": "AI Solutions & Value MBA Intern",
+  "location": "Bridgewater, NJ, USA",
+  "url": "https://www.linkedin.com/jobs/view/4463621379",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-09",
   "last_seen": "2026-12-22"
  },
  {
@@ -38815,6 +40673,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Kenworth Truck Co.",
+  "title": "Accounting Intern",
+  "location": "Chillicothe, OH, USA",
+  "url": "https://www.linkedin.com/jobs/view/4488896045",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "accounting",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-09",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Keystone AI",
   "title": "Summer Consultant Intern",
   "location": "Boston, MA, USA; Seattle, WA, USA; Washington, DC, USA",
@@ -38901,6 +40776,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Koch",
+  "title": "Summer 2028 Koch Real Estate Investment Analyst Internship",
+  "location": "Dallas, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4494565252",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "analyst,investment",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Koppers",
   "title": "Financial Data Analyst Intern",
   "location": "Peachtree City, GA",
@@ -38932,6 +40824,40 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Kroll",
+  "title": "Intern, Real Estate Advisory",
+  "location": "Boston, MA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4477718300",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "advisory",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-09",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Kroll",
+  "title": "Intern, Valuation Services",
+  "location": "Boston, MA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4494581591",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "valuation",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-30",
   "last_seen": "2026-12-22"
  },
  {
@@ -38971,8 +40897,8 @@
  {
   "company": "Kroll",
   "title": "Junior Intern, Mergers & Acquisitions",
-  "location": "New York, NY, USA",
-  "url": "https://www.linkedin.com/jobs/view/4494586355",
+  "location": "Chicago, IL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4494571930",
   "posted": "2026-12-22",
   "deadline": "",
   "term": "unspecified",
@@ -38988,8 +40914,8 @@
  {
   "company": "Kroll",
   "title": "Junior Intern, Mergers & Acquisitions",
-  "location": "Chicago, IL, USA",
-  "url": "https://www.linkedin.com/jobs/view/4494571930",
+  "location": "New York, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4494586355",
   "posted": "2026-12-22",
   "deadline": "",
   "term": "unspecified",
@@ -40210,6 +42136,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Lotus Feet Consulting LLP",
+  "title": "Winter Finance And Accounts Intern",
+  "location": "Delhi, MI, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504453896",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Lucid Motors",
   "title": "Accounting Intern",
   "location": "Amsterdam, NH",
@@ -40601,6 +42544,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "MSIG",
+  "title": "Internal Audit Intern",
+  "location": "Warren, NJ, USA",
+  "url": "https://www.linkedin.com/jobs/view/4480896723",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "audit",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-09",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "MSIG North America",
   "title": "Financial Planning & Analysis (FP&A) Analyst Intern",
   "location": "NJ-Warren",
@@ -40890,6 +42850,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "MaineHealth",
+  "title": "Intern- Strategy, Planning and Business Development",
+  "location": "Westbrook, ME, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504079176",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "business development,strategy",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Mango",
   "title": "INTERN COMMERCIAL CONTROLLER - HOME",
   "location": "",
@@ -40972,6 +42949,23 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-30",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "MannKind Corporation",
+  "title": "Business Development Intern",
+  "location": "Westlake Village, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505482304",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "business development",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -41159,6 +43153,40 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Matthews International",
+  "title": "Intern",
+  "location": "Pittsburgh, PA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504099140",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Mauldin & Jenkins",
+  "title": "Accounting Intern - Raleigh, NC",
+  "location": "Raleigh, NC, USA",
+  "url": "https://www.linkedin.com/jobs/view/3558768004",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "accounting",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-09",
   "last_seen": "2026-12-22"
  },
  {
@@ -42080,6 +44108,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "NASA Jet Propulsion Laboratory",
+  "title": "Financial Strategy, Planning & Analysis Intern",
+  "location": "Pasadena, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504894474",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "financial,strategy",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "NEW Cooperative",
   "title": "Operations Intern",
   "location": "Afton, Iowa, United States; Algona, Iowa, United States; Anita, Iowa, United States; Anthon, Iowa, United States; Arispe, Iowa, United States; Badger, Iowa, United States; Barnum, Iowa, United States; Belmond, Iowa, United States; Blairsburg, Iowa, United States; Blencoe, Iowa, United States; Bode, Iowa, United States; Bouton, Iowa, United States; Britt, Iowa, United States; Buffalo Center, Iowa, United States; Cainsville, Missouri, United States; Chariton, Iowa, United States; Churdan, Iowa, United States; Clare, Iowa, United States; Clearfield, Iowa, United States; Coon Rapids, Iowa, United States; Correctionville, Iowa, United States; Creston, Iowa, United States; Davis City, Iowa, United States; Dickens, Iowa, United States; Dows, Iowa, United States; Duncombe, Iowa, United States; Emmetsburg, Iowa, United States; Essex, Iowa, United States; Everly, Iowa, United States; Farragut, Iowa, United States; Fort Dodge, Iowa, United States; Fostoria, Iowa, United States; Garner, Iowa, United States; Glidden, Iowa, United States; Greenville, Iowa, United States; Gruver, Iowa, United States; Hamburg, Iowa, United States; Harcourt, Iowa, United States; Hornick, Iowa, United States; Humboldt, Iowa, United States; Humeston, Iowa, United States; Jefferson, Iowa, United States; Klemme, Iowa, United States; Knierim, Iowa, United States; Knoke, Iowa, United States; Lacona, Iowa, United States; Lamoni, Iowa, United States; Lanesboro, Iowa, United States; Lenox, Iowa, United States; Lidderdale, Iowa, United States; Lohrville, Iowa, United States; Lu Verne, Iowa, United States; Macksburg, Iowa, United States; Mallard, Iowa, United States; Mapleton, Iowa, United States; Meservey, Iowa, United States; Milford, Iowa, United States; Moorland, Iowa, United States; Mount Ayr, Iowa, United States; Onawa, Iowa, United States; Osceola, Iowa, United States; Otho, Iowa, United States; Palmer, Iowa, United States; Pierson, Iowa, United States; Pomeroy, Iowa, United States; Rands, Iowa, United States; Red Oak, Iowa, United States; Rowan, Iowa, United States; Shenandoah, Iowa, United States; Sloan, Iowa, United States; Spencer, Iowa, United States; Superior, Iowa, United States; Ute, Iowa, United States; Ventura, Iowa, United States; Villisca, Iowa, United States; Vincent, Iowa, United States; Washta, Iowa, United States; West Bend, Iowa, United States; Whittemore, Iowa, United States",
@@ -42196,6 +44241,40 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Nassau Financial Group",
+  "title": "Intern - Portfolio Risk Analytics",
+  "location": "Hartford, CT, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504488142",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "analytics,portfolio,risk",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Nassau Financial Group",
+  "title": "Intern - Portfolio Risk Analytics",
+  "location": "New York, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504477518",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "analytics,portfolio,risk",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -42335,23 +44414,6 @@
   "last_seen": "2026-12-22"
  },
  {
-  "company": "Nestle",
-  "title": "B2B Commercial Development Intern",
-  "location": "New York, NY, USA",
-  "url": "https://simplify.jobs/jobs/click/d30f4694-90e1-4014-bd58-d10472b6ea99",
-  "posted": "2026-12-08",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "commercial",
-  "tier": "",
-  "sources": [
-   "internlist:nyc"
-  ],
-  "first_seen": "2026-12-12",
-  "last_seen": "2026-12-22"
- },
- {
   "company": "New Jersey Institute of Technology",
   "title": "Manager of Student Financial Aid Systems",
   "location": "Parking Deck",
@@ -42468,6 +44530,23 @@
    "internlist:nyc"
   ],
   "first_seen": "2026-12-04",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "New York Power Authority",
+  "title": "Accounting & Controllership Intern",
+  "location": "White Plains, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4488769925",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "accounting,controllership",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-08",
   "last_seen": "2026-12-22"
  },
  {
@@ -42845,6 +44924,74 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "OPCO Skilled Management",
+  "title": "Accounting Intern (Remote)",
+  "location": "Albuquerque, NM, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503637880",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "accounting",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "OPCO Skilled Management",
+  "title": "Accounting Intern (Remote)",
+  "location": "Kansas City, MO, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503660022",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "accounting",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "OPCO Skilled Management",
+  "title": "Accounting Intern (Remote)",
+  "location": "Lubbock, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503658047",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "accounting",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "OPCO Skilled Management",
+  "title": "Accounting Intern (Remote)",
+  "location": "Dallas, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503653221",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "accounting",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "ORIX",
   "title": "Analyst Intern",
   "location": "New York, NY, USA",
@@ -42859,6 +45006,23 @@
    "internlist:nyc"
   ],
   "first_seen": "2026-12-17",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "ORIX Corporation USA",
+  "title": "Intern, Internal Audit (2027 February to May)",
+  "location": "Dallas, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4479614538",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "audit",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-08",
   "last_seen": "2026-12-22"
  },
  {
@@ -43355,6 +45519,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "PKF O'Connor Davies",
+  "title": "Summer Audit Intern (2027) - Newburgh, NY",
+  "location": "Newburgh, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4472209512",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "audit",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-08",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "PNC",
   "title": "Technology Undergraduate Intern",
   "location": "Pittsburgh, Pennsylvania, United States of America",
@@ -43474,6 +45655,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Packsize",
+  "title": "Accounts Receivable and Treasury Intern - Salt Lake City, UT",
+  "location": "Salt Lake City, UT, USA",
+  "url": "https://www.linkedin.com/jobs/view/4494594534",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "treasury",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Palace Entertainment",
   "title": "Dutch Wonderland Workforce Operations Intern (2027)",
   "location": "Dutch Wonderland, 2249 Lincoln Hwy East, Lancaster,  PA 17602, United States of America",
@@ -43542,6 +45740,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Paradies Lagard\u00e8re",
+  "title": "Accounting Intern",
+  "location": "Atlanta Metropolitan Area",
+  "url": "https://www.linkedin.com/jobs/view/4477720867",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "accounting",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Parspec",
   "title": "Intern, Enterprise Growth & Strategic Accounts",
   "location": "Hybrid - San Mateo, California",
@@ -43573,23 +45788,6 @@
    "careerops-greenhouse"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-22"
- },
- {
-  "company": "Perform Properties",
-  "title": "Asset Management Intern",
-  "location": "New York, NY, USA",
-  "url": "https://www.linkedin.com/jobs/view/4504828903",
-  "posted": "2026-12-21",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "asset management",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-12-21",
   "last_seen": "2026-12-22"
  },
  {
@@ -43782,6 +45980,23 @@
  {
   "company": "Plante Moran",
   "title": "2027 Digital Transformation Services Consulting Intern",
+  "location": "Columbus, OH, USA",
+  "url": "https://www.linkedin.com/jobs/view/4461903954",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "consulting",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-07",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Plante Moran",
+  "title": "2027 Digital Transformation Services Consulting Intern",
   "location": "2 Locations",
   "url": "https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Columbus/XMLNAME-2027-Digital-Transformation-Services-Consulting-Intern_JR-03214",
   "posted": "Posted 30+ Days Ago",
@@ -43794,6 +46009,23 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Plante Moran",
+  "title": "2027 Finance and Accounting Advisory Services Consulting Internship",
+  "location": "Southfield, MI, USA",
+  "url": "https://www.linkedin.com/jobs/view/4461349025",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "accounting,advisory,consulting,finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-06",
   "last_seen": "2026-12-22"
  },
  {
@@ -44020,6 +46252,23 @@
  {
   "company": "Plante Moran",
   "title": "2028 National Tax Office - Federal Tax Consulting Intern",
+  "location": "Cleveland, OH, USA",
+  "url": "https://www.linkedin.com/jobs/view/4463650339",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "consulting,tax",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Plante Moran",
+  "title": "2028 National Tax Office - Federal Tax Consulting Intern",
   "location": "14 Locations",
   "url": "https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Southfield/XMLNAME-2028-National-Tax-Office---Federal-Tax-Consulting-Intern_JR-03334-1",
   "posted": "Posted 30+ Days Ago",
@@ -44037,6 +46286,40 @@
  {
   "company": "Plante Moran",
   "title": "2028 National Tax Office - M&A Tax Consulting Intern",
+  "location": "Cincinnati, OH, USA",
+  "url": "https://www.linkedin.com/jobs/view/4463657096",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "consulting,m&a,tax",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-08",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Plante Moran",
+  "title": "2028 National Tax Office - M&A Tax Consulting Intern",
+  "location": "Cleveland, OH, USA",
+  "url": "https://www.linkedin.com/jobs/view/4463641955",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "consulting,m&a,tax",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-10",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Plante Moran",
+  "title": "2028 National Tax Office - M&A Tax Consulting Intern",
   "location": "13 Locations",
   "url": "https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Southfield/XMLNAME-2028-National-Tax-Office---M-A-Tax-Consulting-Intern_JR-03336-1",
   "posted": "Posted 30+ Days Ago",
@@ -44049,6 +46332,23 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Plante Moran",
+  "title": "2028 State and Local Tax (SALT) Intern",
+  "location": "Columbus, OH, USA",
+  "url": "https://www.linkedin.com/jobs/view/4461916723",
+  "posted": "2026-12-20",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "tax",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-07",
   "last_seen": "2026-12-22"
  },
  {
@@ -44083,6 +46383,23 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Plante Moran",
+  "title": "2028 Tax Solutions Group Intern",
+  "location": "Columbus, OH, USA",
+  "url": "https://www.linkedin.com/jobs/view/4461919601",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "tax",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-29",
   "last_seen": "2026-12-22"
  },
  {
@@ -44666,8 +46983,8 @@
  {
   "company": "Rabobank",
   "title": "Financial Analyst Intern",
-  "location": "Twin Falls, ID, USA",
-  "url": "https://www.linkedin.com/jobs/view/4462492229",
+  "location": "Jonesboro, AR, USA",
+  "url": "https://www.linkedin.com/jobs/view/4462485762",
   "posted": "2026-12-20",
   "deadline": "",
   "term": "unspecified",
@@ -44683,8 +47000,8 @@
  {
   "company": "Rabobank",
   "title": "Financial Analyst Intern",
-  "location": "Jonesboro, AR, USA",
-  "url": "https://www.linkedin.com/jobs/view/4462485762",
+  "location": "Twin Falls, ID, USA",
+  "url": "https://www.linkedin.com/jobs/view/4462492229",
   "posted": "2026-12-20",
   "deadline": "",
   "term": "unspecified",
@@ -45991,6 +48308,40 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Samsung Electronics America",
+  "title": "Business Strategy & Intelligence Intern",
+  "location": "Plano, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4488834240",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "strategy",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-09",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Samsung Electronics America",
+  "title": "Strategy Intern for National Retail and Strategic Accounts",
+  "location": "Plano, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4488834211",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "strategic,strategy",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-09",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Santander",
   "title": "Legal Summer Associate Intern",
   "location": "Boston, MA, USA",
@@ -46910,23 +49261,6 @@
   "last_seen": "2026-12-22"
  },
  {
-  "company": "Stellantis",
-  "title": "Finance Student Program - Corporate",
-  "location": "Auburn Hills, MI, USA",
-  "url": "https://www.linkedin.com/jobs/view/4454382098",
-  "posted": "2026-12-20",
-  "deadline": "",
-  "term": "unspecified",
-  "rank": "C",
-  "hw": "finance",
-  "tier": "",
-  "sources": [
-   "jobspy:linkedin"
-  ],
-  "first_seen": "2026-11-07",
-  "last_seen": "2026-12-22"
- },
- {
   "company": "StepStone Group",
   "title": "Private Debt Senior Associate Intern",
   "location": "New York, NY, USA",
@@ -47029,6 +49363,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Stratagem One",
+  "title": "Accounting Intern",
+  "location": "San Francisco, CA, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503515950",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "accounting",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Strongpoint Partners",
   "title": "Accounting Intern",
   "location": "Chicago, IL",
@@ -47077,6 +49428,23 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Sunoco LP",
+  "title": "Intern - Finance",
+  "location": "Dallas, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503389100",
+  "posted": "2026-12-19",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -47522,6 +49890,40 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Tata Consultancy Services",
+  "title": "Automotive Strategy & Business Analytics Intern",
+  "location": "Troy, MI, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504495848",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "business analytics,strategy",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Taylor Morrison",
+  "title": "Finance Intern",
+  "location": "Scottsdale, AZ, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505121181",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Technergetics",
   "title": "SkillBridge Project Management Internship",
   "location": "Remote",
@@ -47842,6 +50244,23 @@
    "careerops-workday"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "The IRONMAN Group",
+  "title": "Accounting Intern",
+  "location": "Tampa, FL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4472058876",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "accounting",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-09",
   "last_seen": "2026-12-22"
  },
  {
@@ -48865,6 +51284,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "True Rx Health Strategists",
+  "title": "Finance Intern",
+  "location": "Washington, IN, USA",
+  "url": "https://www.linkedin.com/jobs/view/4491737461",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Tucson Electric Power",
   "title": "Student Intern, Internal Audit & Risk Advisory Services -2",
   "location": "AZ",
@@ -48899,6 +51335,40 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Turner Construction Company",
+  "title": "2027 Intern - Operational Finance - Huntsville, AL",
+  "location": "Huntsville, AL, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504611259",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Turner Construction Company",
+  "title": "2027 Intern - Operational Finance - Nashville, TN",
+  "location": "Nashville, TN, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504618058",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Two Roads Consulting",
   "title": "Management Consultant - Campus",
   "location": "Dallas, TX",
@@ -48913,6 +51383,23 @@
    "careerops-greenhouse"
   ],
   "first_seen": "2026-11-28",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "UBS",
+  "title": "Intern",
+  "location": "Austin, CO, USA",
+  "url": "https://www.linkedin.com/jobs/view/4496232661",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "maybe",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-11-30",
   "last_seen": "2026-12-22"
  },
  {
@@ -49563,6 +52050,40 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "VoltEdge Pro Systems",
+  "title": "Accounting Intern:",
+  "location": "Houston, TX, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503127024",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "accounting",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "VoltEdge Pro Systems",
+  "title": "Finance Internship",
+  "location": "Madison, WI, USA",
+  "url": "https://www.linkedin.com/jobs/view/4503518400",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "finance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Voya Financial",
   "title": "Derivatives Accounting Intern",
   "location": "New York, NY, USA; Atlanta, GA, USA",
@@ -49686,6 +52207,23 @@
   "title": "Summer Student - Derivatives Accounting",
   "location": "Atlanta, GA, USA",
   "url": "https://www.linkedin.com/jobs/view/4496384020",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "accounting",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Voya Financial",
+  "title": "Summer Student - Derivatives Accounting",
+  "location": "New York, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4496378431",
   "posted": "2026-12-22",
   "deadline": "",
   "term": "unspecified",
@@ -49853,19 +52391,19 @@
  },
  {
   "company": "Voya Investment Management",
-  "title": "Summer Student - Real Estate",
-  "location": "Atlanta, GA, USA",
-  "url": "https://www.linkedin.com/jobs/view/4488442654",
-  "posted": "2026-12-20",
+  "title": "Summer Student - Insurance Solutions",
+  "location": "New York, NY, USA",
+  "url": "https://www.linkedin.com/jobs/view/4489169022",
+  "posted": "2026-12-22",
   "deadline": "",
   "term": "unspecified",
   "rank": "C",
-  "hw": "maybe",
+  "hw": "insurance",
   "tier": "",
   "sources": [
    "jobspy:linkedin"
   ],
-  "first_seen": "2026-11-06",
+  "first_seen": "2026-11-10",
   "last_seen": "2026-12-22"
  },
  {
@@ -49918,6 +52456,23 @@
    "internlist:nyc"
   ],
   "first_seen": "2026-11-05",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "WTW",
+  "title": "Early Careers: Captive and Insurance Management Solutions Internship- 2027",
+  "location": "Burlington, VT, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504836167",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "insurance",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
@@ -50586,6 +53141,23 @@
   "last_seen": "2026-12-22"
  },
  {
+  "company": "Willis Re",
+  "title": "Intern - Capital Advisory Intern",
+  "location": "New York, USA",
+  "url": "https://www.linkedin.com/jobs/view/4505124121",
+  "posted": "2026-12-22",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "advisory",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
   "company": "Winland Foods",
   "title": "Finance Intern",
   "location": "USA-IL Oak Brook",
@@ -50653,6 +53225,23 @@
    "internlist:nyc"
   ],
   "first_seen": "2026-11-05",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "company": "Wolverine Construction",
+  "title": "Strategy/Operations Intern",
+  "location": "Grand Rapids, MI, USA",
+  "url": "https://www.linkedin.com/jobs/view/4504018616",
+  "posted": "2026-12-21",
+  "deadline": "",
+  "term": "unspecified",
+  "rank": "C",
+  "hw": "operations,strategy",
+  "tier": "",
+  "sources": [
+   "jobspy:linkedin"
+  ],
+  "first_seen": "2026-12-22",
   "last_seen": "2026-12-22"
  },
  {
