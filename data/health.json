@@ -2,7 +2,7 @@
  "JPMorgan Chase": {
   "best": 1344,
   "zero_runs": 0,
-  "fail_runs": 3,
+  "fail_runs": 4,
   "err": "HTTPError: HTTP Error 302: Moved Temporarily",
   "last_n": 0
  },
@@ -11,14 +11,14 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 158
+  "last_n": 157
  },
  "John Hancock / Manulife": {
   "best": 126,
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 108
+  "last_n": 109
  },
  "Liberty Mutual": {
   "best": 33,
@@ -32,7 +32,7 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 53
+  "last_n": 51
  },
  "Northwestern Mutual": {
   "best": 69,
@@ -60,7 +60,7 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 200
+  "last_n": 202
  },
  "Wolf & Company": {
   "best": 1,
@@ -95,7 +95,7 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 140
+  "last_n": 142
  },
  "Wayfair": {
   "best": 1,
