@@ -1,195 +1,218 @@
 fetching ATS boards…
   JPMorgan Chase               oracle_hcm     FAILED HTTPError: HTTP Error 302: Moved Temporarily
-  State Street                 phenom           156 jobs  1.2s
-  John Hancock / Manulife      phenom           109 jobs  2.0s
-  Liberty Mutual               eightfold         33 jobs  2.0s
+  State Street                 phenom           158 jobs  1.6s
+  John Hancock / Manulife      phenom           108 jobs  1.8s
+  Liberty Mutual               eightfold         33 jobs  2.5s
   PNC                          phenom            53 jobs  1.0s
   Northwestern Mutual          smartrecruiters    69 jobs  0.5s
   The Hanover                  greenhouse         1 jobs  0.1s
   Mastercard                   phenom           140 jobs  1.6s
-  Point72                      greenhouse       197 jobs  0.1s
+  Point72                      greenhouse       200 jobs  0.1s
   Wolf & Company               smartrecruiters     1 jobs  0.3s
-  Boston Consulting Group      eightfold        110 jobs  3.8s
-  Charles River Associates     greenhouse        90 jobs  0.1s
+  Boston Consulting Group      eightfold        110 jobs  3.6s
+  Charles River Associates     greenhouse        90 jobs  0.2s
   Cornerstone Research         greenhouse         2 jobs  0.1s
-  TJX                          phenom           140 jobs  1.2s
-  Wayfair                      smartrecruiters     1 jobs  0.4s
+  TJX                          phenom           140 jobs  1.1s
+  Wayfair                      smartrecruiters     1 jobs  0.3s
   HubSpot                      greenhouse        33 jobs  0.1s
   General Electric             phenom            80 jobs  1.4s
-  Procter & Gamble             phenom           187 jobs  1.8s
+  Procter & Gamble             phenom           187 jobs  2.2s
 fetching GitHub lists…
 fetching internlist.org (Simplify) lists…
-  internlist:coop             2227 jobs  14.5s
-  internlist:boston            497 jobs  3.5s
-  internlist:nyc              2279 jobs  13.1s
+  internlist:coop             2245 jobs  8.9s
+  internlist:boston            495 jobs  2.9s
+  internlist:nyc              2277 jobs  11.8s
 LinkedIn/Indeed sweep…
-WARNING:jobspy.linkedin:job 4496776266: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504882881: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504436027: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4505125525: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504857618: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4505496125: response status code 429 (blocked: use a proxy)
-ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
-  jobspy 'finance intern summer 2027': 78 new
-WARNING:jobspy.linkedin:job 4497038379: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4496720455: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504436027: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4496709809: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4506108515: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4463652260: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4480564586: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4505998414: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4489641722: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4496762955: response status code 429 (blocked: use a proxy)
-  jobspy 'corporate finance intern 2027': 42 new
-WARNING:jobspy.linkedin:job 4463664437: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4487988055: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503126044: response status code 429 (blocked: use a proxy)
-ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
-  jobspy 'FP&A intern': 11 new
-WARNING:jobspy.linkedin:job 4496915025: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4487439556: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504026369: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4497031678: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504436027: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494828009: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504867251: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4505414461: response status code 429 (blocked: use a proxy)
-  jobspy 'financial analyst intern 2027': 22 new
-WARNING:jobspy.linkedin:job 4506129688: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494893646: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4481821262: response status code 429 (blocked: use a proxy)
-  jobspy 'accounting intern summer 2027': 53 new
-WARNING:jobspy.linkedin:job 4377506771: response status code 429 (blocked: use a proxy)
-ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
-  jobspy 'audit intern 2027': 28 new
-WARNING:jobspy.linkedin:job 4505970092: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4505956869: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503900425: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504945892: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4505446466: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4496716276: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4487832582: response status code 429 (blocked: use a proxy)
-ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
-  jobspy 'tax intern summer 2027': 45 new
-WARNING:jobspy.linkedin:job 4473030435: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494842015: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494833470: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494864905: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4506105260: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4505125525: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4498786777: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503548772: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4505482426: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503578254: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503152023: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503836988: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494594534: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504877596: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504473487: response status code 429 (blocked: use a proxy)
-  jobspy 'treasury intern': 71 new
-WARNING:jobspy.linkedin:job 4496687165: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4497005565: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4502899682: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504040450: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494817367: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4497018117: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494828009: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4505447124: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4496775346: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4496775344: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4496568185: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503882366: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4505109514: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4406717649: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504857618: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4505409742: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494887985: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 3822192239: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4489170166: response status code 429 (blocked: use a proxy)
-ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
-  jobspy 'investment banking summer analyst 2027': 15 new
-ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
-  jobspy 'equity research intern': 24 new
-WARNING:jobspy.linkedin:job 4435644007: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504886800: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504857618: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504059855: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4495411375: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504887711: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4489647753: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4460624879: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503198674: response status code 429 (blocked: use a proxy)
-ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
-  jobspy 'asset management intern 2027': 45 new
-WARNING:jobspy.linkedin:job 4459264145: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4435644007: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4496544547: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4495411375: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4489169022: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4496714729: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4497038379: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4505150129: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4505136709: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4497007511: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494821270: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4489170166: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4497208970: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4463647839: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504436027: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503105475: response status code 429 (blocked: use a proxy)
-  jobspy 'wealth management intern 2027': 45 new
 WARNING:jobspy.linkedin:job 4496915025: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4504493203: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504436027: response status code 429 (blocked: use a proxy)
-  jobspy 'private equity intern': 5 new
-WARNING:jobspy.linkedin:job 4497591182: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504694924: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503847505: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504099213: response status code 429 (blocked: use a proxy)
-  jobspy 'business analyst intern 2027': 66 new
-WARNING:jobspy.linkedin:job 4488834240: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4506105260: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4495441337: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4494559545: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4495438465: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4488672438: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4494892733: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4494833470: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505998414: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4503898589: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4481797577: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505109514: response status code 429 (blocked: use a proxy)
+  jobspy 'finance intern summer 2027': 80 new
+WARNING:jobspy.linkedin:job 4487439556: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4497038379: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4495441337: response status code 429 (blocked: use a proxy)
 ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
-  jobspy 'strategy intern 2027': 32 new
-WARNING:jobspy.linkedin:job 4505453228: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4478285828: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4505606304: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503536510: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4463478522: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4503559135: response status code 429 (blocked: use a proxy)
-  jobspy 'consulting intern summer 2027': 45 new
-WARNING:jobspy.linkedin:job 4497606264: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4472094514: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504054563: response status code 429 (blocked: use a proxy)
+  jobspy 'corporate finance intern 2027': 21 new
+WARNING:jobspy.linkedin:job 4504894474: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4488659631: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4497866157: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505422705: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4504950163: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4494837168: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4498786777: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504498947: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494581591: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494586355: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494594534: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494833720: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504436027: response status code 429 (blocked: use a proxy)
-  jobspy 'finance co-op fall 2027': 23 new
-WARNING:jobspy.linkedin:job 4503547596: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504633189: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504054563: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4505977008: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4504097334: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4454245023: response status code 429 (blocked: use a proxy)
-  jobspy 'accounting co-op fall 2027': 17 new
-WARNING:jobspy.linkedin:job 4472094514: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4506138245: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505161085: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505414461: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505965815: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4473014903: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4497858332: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4504486396: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505121181: response status code 429 (blocked: use a proxy)
 ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
-  jobspy 'business co-op 2027': 54 new
-WARNING:jobspy.linkedin:job 4489144977: response status code 429 (blocked: use a proxy)
+  jobspy 'FP&A intern': 40 new
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  jobspy 'financial analyst intern 2027': 13 new
+WARNING:jobspy.linkedin:job 4500307823: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4503864043: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4451245963: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4454239091: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4497801402: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505446466: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4481245937: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4504077540: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505105024: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4496779302: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4496539098: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4504945892: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4488896045: response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  jobspy 'accounting intern summer 2027': 46 new
+WARNING:jobspy.linkedin:job 4377503817: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4496641920: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4488621845: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4503564485: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4503569496: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505973120: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4496387523: response status code 429 (blocked: use a proxy)
+  jobspy 'audit intern 2027': 49 new
+WARNING:jobspy.linkedin:job 4454218980: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4451245963: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4501432245: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4496779302: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505956869: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4463647839: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4504921918: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4497809762: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4377582434: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4450874369: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4487878781: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505611996: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4497801402: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4489026785: response status code 429 (blocked: use a proxy)
+  jobspy 'tax intern summer 2027': 44 new
+WARNING:jobspy.linkedin:job 4504423572: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505108640: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4503582075: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4504437016: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4504431219: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4506118966: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505404881: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4504905624: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505482716: response status code 429 (blocked: use a proxy)
+  jobspy 'treasury intern': 69 new
+WARNING:jobspy.linkedin:job 4496725164: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4496679442: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4496687165: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4494828009: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4496766938: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4496775346: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4496781136: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4406717649: response status code 429 (blocked: use a proxy)
+  jobspy 'investment banking summer analyst 2027': 20 new
+WARNING:jobspy.linkedin:job 4504996978: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4504857618: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4496762955: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4497207979: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4495411375: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4494581591: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4490006777: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4489163371: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4504624174: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4504479893: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4504877596: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4494557553: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4496766938: response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  jobspy 'equity research intern': 41 new
+WARNING:jobspy.linkedin:job 4480254817: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4489170166: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4504877596: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4406717649: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4494565252: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4497243531: response status code 429 (blocked: use a proxy)
+  jobspy 'asset management intern 2027': 51 new
+WARNING:jobspy.linkedin:job 4480267235: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4478952221: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4496642291: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4488383868: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4471581155: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4480299442: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4496568185: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505150129: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4487439556: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4504436027: response status code 429 (blocked: use a proxy)
+  jobspy 'wealth management intern 2027': 43 new
+WARNING:jobspy.linkedin:job 4496714729: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4494551731: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505124121: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4504979919: response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  jobspy 'private equity intern': 8 new
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  jobspy 'business analyst intern 2027': 30 new
+WARNING:jobspy.linkedin:job 4504079176: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505150129: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4492654912: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4473549631: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505927362: response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  jobspy 'strategy intern 2027': 47 new
+WARNING:jobspy.linkedin:job 4488834211: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4504916883: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4496474699: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4488601263: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505975524: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4506181897: response status code 429 (blocked: use a proxy)
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  jobspy 'consulting intern summer 2027': 38 new
+ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
+  jobspy 'finance co-op fall 2027': 0 new
+WARNING:jobspy.linkedin:job 4504230093: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505977008: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4497042722: response status code 429 (blocked: use a proxy)
 WARNING:jobspy.linkedin:job 4496384020: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4494841253: response status code 429 (blocked: use a proxy)
-WARNING:jobspy.linkedin:job 4497007511: response status code 429 (blocked: use a proxy)
-  jobspy 'finance co-op Boston': 9 new
+WARNING:jobspy.linkedin:job 4505965502: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4487878781: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4489162714: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4497846794: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4377503817: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4489983379: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4472267790: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4450892111: response status code 429 (blocked: use a proxy)
+  jobspy 'accounting co-op fall 2027': 24 new
+WARNING:jobspy.linkedin:job 4492654912: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4504094423: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505927362: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505412921: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4473509431: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4506138245: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4505475707: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4487423564: response status code 429 (blocked: use a proxy)
+  jobspy 'business co-op 2027': 61 new
+WARNING:jobspy.linkedin:job 4505102333: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4497858332: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4503548772: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4504429898: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4504611259: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4494837168: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4489162714: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4481821262: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4504931068: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4480485782: response status code 429 (blocked: use a proxy)
+WARNING:jobspy.linkedin:job 4487988055: response status code 429 (blocked: use a proxy)
+  jobspy 'finance co-op Boston': 10 new
 ERROR:jobspy.linkedin:response status code 429 (blocked: use a proxy)
   jobspy 'summer analyst Boston': 7 new
-career-ops registry cache (2026-12-23): 2251 postings
-openings: 84 | sheet.csv: 3198 {'FINANCE': 1537, 'BUSINESS': 1247, 'MAYBE': 247, 'OTHER': 167} {'APPLY NOW': 422, 'APPLY': 1106, 'SOON': 14, 'WATCH': 1656} | watchlist: 7 | events: 0
+career-ops registry cache (2026-12-24): 2251 postings
+openings: 82 | sheet.csv: 3221 {'FINANCE': 1558, 'BUSINESS': 1242, 'MAYBE': 256, 'OTHER': 165} {'APPLY NOW': 443, 'APPLY': 1094, 'SOON': 15, 'WATCH': 1669} | watchlist: 7 | events: 0
 
-raw=9393 kept=3198 new=31 rejected=5766
-rank: {'A': 1528, 'B': 145, 'C': 1525}  reject reasons: {'no finance/business keyword': 2335, 'excluded title': 1740, 'not intern': 1329, 'non-US': 233, 'grad/mba only': 94, 'quant/tech only': 35}
+raw=9416 kept=3221 new=36 rejected=5745
+rank: {'A': 1537, 'B': 145, 'C': 1539}  reject reasons: {'no finance/business keyword': 2310, 'excluded title': 1750, 'not intern': 1317, 'non-US': 232, 'grad/mba only': 96, 'quant/tech only': 40}
