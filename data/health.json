@@ -2,9 +2,9 @@
  "JPMorgan Chase": {
   "best": 1344,
   "zero_runs": 0,
-  "fail_runs": 0,
-  "err": "",
-  "last_n": 1337
+  "fail_runs": 1,
+  "err": "HTTPError: HTTP Error 302: Moved Temporarily",
+  "last_n": 0
  },
  "State Street": {
   "best": 217,
@@ -18,7 +18,7 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 110
+  "last_n": 109
  },
  "Liberty Mutual": {
   "best": 33,
