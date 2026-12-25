@@ -2,7 +2,7 @@
  "JPMorgan Chase": {
   "best": 1344,
   "zero_runs": 0,
-  "fail_runs": 4,
+  "fail_runs": 5,
   "err": "HTTPError: HTTP Error 302: Moved Temporarily",
   "last_n": 0
  },
@@ -123,6 +123,6 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 187
+  "last_n": 185
  }
 }
