@@ -2,23 +2,23 @@
  "JPMorgan Chase": {
   "best": 1344,
   "zero_runs": 0,
-  "fail_runs": 3,
-  "err": "HTTPError: HTTP Error 302: Moved Temporarily",
-  "last_n": 0
+  "fail_runs": 0,
+  "err": "",
+  "last_n": 1338
  },
  "State Street": {
   "best": 217,
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 151
+  "last_n": 149
  },
  "John Hancock / Manulife": {
   "best": 126,
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 106
+  "last_n": 104
  },
  "Liberty Mutual": {
   "best": 33,
@@ -116,13 +116,13 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 79
+  "last_n": 80
  },
  "Procter & Gamble": {
   "best": 269,
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 184
+  "last_n": 179
  }
 }
