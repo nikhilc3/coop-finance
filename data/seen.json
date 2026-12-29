@@ -5575,7 +5575,7 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-11-05",
-"title": "Summer Intern, Real Estate",
+"title": "Summer Intern, Management & Budget",
 "company": "The Port Authority of New York and New Jersey",
 "desc": ""
 },
@@ -39883,7 +39883,7 @@
 },
 "https://job-boards.greenhouse.io/genscript/jobs/5292736007": {
 "first_seen": "2026-11-28",
-"title": "Payroll Tax Intern",
+"title": "HR Operations Intern",
 "company": "GenScript",
 "desc": ""
 },
@@ -40753,7 +40753,7 @@
 },
 "https://www.equipmentshare.com/careers/openings": {
 "first_seen": "2026-11-28",
-"title": "Intern: Human Resources Rotational",
+"title": "Intern: Accounting",
 "company": "EquipmentShare",
 "desc": ""
 },
@@ -62727,6 +62727,288 @@
 "first_seen": "2026-12-29",
 "title": "Accounting Intern",
 "company": "Ignite Accounting LLC",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/c52b003a-c9e4-4cae-a7b4-f7392ce90339": {
+"first_seen": "2026-12-29",
+"title": "Revenue & Recovery Intern",
+"company": "Port Authority NY NJ",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4506214868": {
+"first_seen": "2026-12-29",
+"title": "Energy Consulting Intern - Strategic Advisory Services (Summer 2027)",
+"company": "Sargent & Lundy",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507071180": {
+"first_seen": "2026-12-29",
+"title": "Finance Intern",
+"company": "Baylor Scott & White Health",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507087051": {
+"first_seen": "2026-12-29",
+"title": "Government Contract Audit Advisory Summer 2027 Internship \u2013 Tysons, VA",
+"company": "CohnReznick",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507073553": {
+"first_seen": "2026-12-29",
+"title": "CFO Advisory\u00a0Summer 2027 Internship \u2013 New York, NY",
+"company": "CohnReznick",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4505306700": {
+"first_seen": "2026-12-29",
+"title": "Staff Accountant Intern",
+"company": "Massachusetts Port Authority",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507084276": {
+"first_seen": "2026-12-29",
+"title": "Audit Winter 2028 Internship - Atlanta, GA",
+"company": "CohnReznick",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507067562": {
+"first_seen": "2026-12-29",
+"title": "US Corporate Audit Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
+"company": "BMO U.S.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507085216": {
+"first_seen": "2026-12-29",
+"title": "Tax Winter 2028 Internship - Atlanta, GA",
+"company": "CohnReznick",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507076455": {
+"first_seen": "2026-12-29",
+"title": "Government and Public Sector Advisory Summer 2027 Internship \u2013 Austin, Texas",
+"company": "CohnReznick",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4505305744": {
+"first_seen": "2026-12-29",
+"title": "Financial Associate Intern",
+"company": "Massachusetts Port Authority",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507069459": {
+"first_seen": "2026-12-29",
+"title": "Risk Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
+"company": "BMO U.S.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507073203": {
+"first_seen": "2026-12-29",
+"title": "Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks",
+"company": "BMO U.S.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4506223311": {
+"first_seen": "2026-12-29",
+"title": "Equity Research Intern",
+"company": "ROTH Capital Partners",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4506228840": {
+"first_seen": "2026-12-29",
+"title": "Investment Analyst Intern",
+"company": "W.K. Kellogg Foundation",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507077395": {
+"first_seen": "2026-12-29",
+"title": "Valuation Advisory Services - VAS Summer 2027 Internship \u2013 Chicago, IL, New York, NY & Bethesda, MD",
+"company": "CohnReznick",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507080326": {
+"first_seen": "2026-12-29",
+"title": "Project Finance Consulting Advisory Services - PFC Summer 2027 Internship \u2013 Charlotte, NC",
+"company": "CohnReznick",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4505306682": {
+"first_seen": "2026-12-29",
+"title": "Business Analyst Internship",
+"company": "Corevanta Labs",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507084207": {
+"first_seen": "2026-12-29",
+"title": "Early Career Intern - Corporate Strategy",
+"company": "Invesco",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4506229323": {
+"first_seen": "2026-12-29",
+"title": "Grid Interconnection Consulting Intern (Summer 2027)",
+"company": "Sargent & Lundy",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4505316322": {
+"first_seen": "2026-12-29",
+"title": "Staff Accountant Co-Op",
+"company": "Massachusetts Port Authority",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507076100": {
+"first_seen": "2026-12-29",
+"title": "Finance Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
+"company": "BMO U.S.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507083319": {
+"first_seen": "2026-12-29",
+"title": "Finance Intern",
+"company": "BD",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507079374": {
+"first_seen": "2026-12-29",
+"title": "Transaction Advisory Services - TAS Summer 2027 Internship \u2013 New York, NY",
+"company": "CohnReznick",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507038501": {
+"first_seen": "2026-12-29",
+"title": "2028 Staff Accountant Intern",
+"company": "ACCA Careers",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507026794": {
+"first_seen": "2026-12-29",
+"title": "2028 Staff Accountant Intern",
+"company": "ACCA Careers",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4505571114": {
+"first_seen": "2026-12-29",
+"title": "Business Development Intern \u2014 Spring 2027",
+"company": "Complication",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507076872": {
+"first_seen": "2026-12-29",
+"title": "Spring 2027 Operations Co-op Assignment",
+"company": "Precision Castparts",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507058940": {
+"first_seen": "2026-12-29",
+"title": "Enterprise Risk Management, Summer 2027 (Co-op/Internship) - 10 Weeks",
+"company": "BMO U.S.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507066683": {
+"first_seen": "2026-12-29",
+"title": "Risk Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks",
+"company": "BMO U.S.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4506219178": {
+"first_seen": "2026-12-29",
+"title": "2027 Summer Internship Program - Finance and Business Analytics Intern",
+"company": "CareSource",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4505302814": {
+"first_seen": "2026-12-29",
+"title": "Finance Intern",
+"company": "Stratagem One",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/comstock/jobs/4570598009": {
+"first_seen": "2026-12-29",
+"title": "Asset Management Internship (Real Estate)",
+"company": "Comstock",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/comstock/jobs/4570638009": {
+"first_seen": "2026-12-29",
+"title": "Commercial Real Estate Internship",
+"company": "Comstock",
+"desc": ""
+},
+"https://sofi.com/careers/job/8244022003": {
+"first_seen": "2026-12-29",
+"title": "Director, Student Lending Credit Risk",
+"company": "SoFi",
+"desc": ""
+},
+"https://jobs.lever.co/cologix/1964746c-d49b-4271-ae09-f401d25d2073": {
+"first_seen": "2026-12-29",
+"title": "Summer Internship - Business Development",
+"company": "Cologix",
+"desc": ""
+},
+"https://jobs.lever.co/cologix/c94dd807-4b22-47bc-af89-5c1403ff4fb5": {
+"first_seen": "2026-12-29",
+"title": "Summer Internship - IT Project Management / Analyst",
+"company": "Cologix",
+"desc": ""
+},
+"https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade": {
+"first_seen": "2026-12-29",
+"title": "Summer Internship: Business Intelligence & Data Analytics",
+"company": "Cologix",
+"desc": ""
+},
+"https://jobs.lever.co/singerlewak/af6349b9-30b1-455d-a015-33789508be6b": {
+"first_seen": "2026-12-29",
+"title": "Tax Intern",
+"company": "SingerLewak",
+"desc": ""
+},
+"https://jobs.smartrecruiters.com/expeditors/744000169182789": {
+"first_seen": "2026-12-29",
+"title": "Business Operations Intern",
+"company": "Expeditors",
+"desc": ""
+},
+"https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017651726": {
+"first_seen": "2026-12-29",
+"title": " Summer Finance Internship",
+"company": "The Nielsen Company",
+"desc": ""
+},
+"https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Corporate-Development-Intern--M-A-_R2610080": {
+"first_seen": "2026-12-29",
+"title": "Corporate Development Intern (M&A)",
+"company": "Analog Devices",
+"desc": ""
+},
+"https://arienscompany.wd5.myworkdayjobs.com/External/job/WI---Brillion/Credit-Intern_R-04349": {
+"first_seen": "2026-12-29",
+"title": "Credit Intern",
+"company": "AriensCo",
+"desc": ""
+},
+"https://arienscompany.wd5.myworkdayjobs.com/External/job/Ariens-BW-Office-Building-The-Foundry/Business-Analyst-Intern_R-04361": {
+"first_seen": "2026-12-29",
+"title": "Business Analyst Intern",
+"company": "AriensCo",
+"desc": ""
+},
+"https://arienscompany.wd5.myworkdayjobs.com/External/job/WI---Brillion/Manufacturing-Operations-Intern_R-04357": {
+"first_seen": "2026-12-29",
+"title": "Manufacturing Operations Intern",
+"company": "AriensCo",
+"desc": ""
+},
+"https://arienscompany.wd5.myworkdayjobs.com/External/job/WI---Brillion/Strategic-Sourcing-Supply-Chain-Intern_R-04362": {
+"first_seen": "2026-12-29",
+"title": "Strategic Sourcing/Supply Chain Intern",
+"company": "AriensCo",
+"desc": ""
+},
+"https://auroragov.wd1.myworkdayjobs.com/Careers/job/Aurora-Municipal-Center/Legal-Intern-Litigation-Operations-Public-Safety-Teams_JR109590": {
+"first_seen": "2026-12-29",
+"title": "Legal Intern-Litigation/Operations/Public Safety Teams",
+"company": "City of Aurora",
 "desc": ""
 }
 }
