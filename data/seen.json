@@ -4147,7 +4147,7 @@
 },
 "https://simplify.jobs/jobs/click/645b9630-4f05-4f5c-a82f-f5b1388f70cf": {
 "first_seen": "2026-11-05",
-"title": "Summer Associate Intern",
+"title": "Investment Banking Associate Intern",
 "company": "Financial Technology Partners",
 "desc": ""
 },
@@ -5203,7 +5203,7 @@
 },
 "https://simplify.jobs/jobs/click/06eb72f2-a12f-47bb-92a8-dff4d7dada56": {
 "first_seen": "2026-11-05",
-"title": "Pharmacy Intern",
+"title": "Pharmacist Intern",
 "company": "Walgreens",
 "desc": ""
 },
@@ -5215,7 +5215,7 @@
 },
 "https://simplify.jobs/jobs/click/14233cdb-f959-40d1-854a-75884ae5f2ec": {
 "first_seen": "2026-11-05",
-"title": "Pharmacy Intern New Grad",
+"title": "Pharmacist Intern",
 "company": "Walgreens",
 "desc": ""
 },
@@ -5575,8 +5575,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-11-05",
-"title": "Finance Intern (Summer 2027)",
-"company": "Aya Healthcare",
+"title": "Summer Finance Intern",
+"company": "KAAPA Ethanol Holdings, LLC",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4461271713": {
@@ -16177,7 +16177,7 @@
 },
 "https://simplify.jobs/jobs/click/50924060-cc61-43dc-a773-6d0f14a6e289": {
 "first_seen": "2026-11-13",
-"title": "Pharmacy Grad Intern",
+"title": "Pharmacy Intern Grad",
 "company": "Walgreens",
 "desc": ""
 },
@@ -19117,7 +19117,7 @@
 },
 "https://simplify.jobs/jobs/click/837fb471-afcb-4524-b369-682d6afa50df": {
 "first_seen": "2026-11-16",
-"title": "Mergers and Acquisitions Intern",
+"title": "Mergers & Acquisitions Intern",
 "company": "Kroll",
 "desc": ""
 },
@@ -63177,6 +63177,90 @@
 "first_seen": "2026-12-30",
 "title": "Strategic Growth & Marketing Internship",
 "company": "Charter Next Generation",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/9e509bd5-74a2-45d9-88eb-477957c223c2": {
+"first_seen": "2026-12-30",
+"title": "Co-op",
+"company": "Pratt Industries",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/e7e36826-b533-46d4-9a35-c7fa8ff44a29": {
+"first_seen": "2026-12-30",
+"title": "Analyst Intern",
+"company": "Bank of Montreal",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4506506950": {
+"first_seen": "2026-12-30",
+"title": "Financial Analyst Intern, Law Firm Economics \u2014 Spring 2027",
+"company": "Complication",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4506275084": {
+"first_seen": "2026-12-30",
+"title": "Finance Intern (Summer 2027)",
+"company": "Aya Healthcare",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507320651": {
+"first_seen": "2026-12-30",
+"title": "Finance Analyst Intern",
+"company": "Ashley Furniture Industries",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4474244615": {
+"first_seen": "2026-12-30",
+"title": "Finance Intern - Summer 2027",
+"company": "Mohawk Industries",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507332133": {
+"first_seen": "2026-12-30",
+"title": "Corporate Accounting Intern",
+"company": "Clayton",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4506275760": {
+"first_seen": "2026-12-30",
+"title": "Corporate Accounting Intern",
+"company": "Clayton Home Building Group",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4505093035": {
+"first_seen": "2026-12-30",
+"title": "Accounting Internship'",
+"company": "VoltEdge Pro Systems",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4506240793": {
+"first_seen": "2026-12-30",
+"title": "Accounting and Financial Reporting Intern",
+"company": "ChaseSource, LP",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4456891872": {
+"first_seen": "2026-12-30",
+"title": "2028 International Tax Services Intern",
+"company": "Plante Moran",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4474240639": {
+"first_seen": "2026-12-30",
+"title": "Nashville Commercial Real Estate Investment Sales Intern",
+"company": "Marcus & Millichap",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4489746806": {
+"first_seen": "2026-12-30",
+"title": "Lighting Consulting Intern (Summer 2027)",
+"company": "Arup",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507305336": {
+"first_seen": "2026-12-30",
+"title": "2028 Staff Accountant Intern",
+"company": "Novogradac",
 "desc": ""
 }
 }
