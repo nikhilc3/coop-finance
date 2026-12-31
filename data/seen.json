@@ -5575,8 +5575,8 @@
 },
 "https://www.indeed.com/viewjob": {
 "first_seen": "2026-11-05",
-"title": "Intern, Finance & Accounting",
-"company": "BetaNXT",
+"title": "Finance Intern",
+"company": "State of New York - Insurance Fund, State",
 "desc": ""
 },
 "https://www.linkedin.com/jobs/view/4461271713": {
@@ -40423,7 +40423,7 @@
 },
 "https://www.nba.com/clippers/company/careers/openpositionlaclippers": {
 "first_seen": "2026-11-28",
-"title": "2027 Business Operations Intern",
+"title": "2027 Business Operations Intern - Sustainability",
 "company": "LA Clippers",
 "desc": ""
 },
@@ -59515,7 +59515,7 @@
 },
 "https://simplify.jobs/jobs/click/b8ac1c06-0001-4496-a983-6e86e93a01f8": {
 "first_seen": "2026-12-23",
-"title": "Seasonal Intern",
+"title": "Intern",
 "company": "Goldman Sachs",
 "desc": ""
 },
@@ -60829,13 +60829,13 @@
 },
 "https://simplify.jobs/jobs/click/93468eea-89d1-47ca-8735-9daab27c9272": {
 "first_seen": "2026-12-26",
-"title": "Operations Intern Co-op",
+"title": "Operations Intern/Co-op",
 "company": "SetPoint Medical",
 "desc": ""
 },
 "https://simplify.jobs/jobs/click/aa2ee606-7ef4-41ad-bea3-6bca1247d1c0": {
 "first_seen": "2026-12-26",
-"title": "Quality Design Assurance Intern Co-op",
+"title": "Quality Design Assurance Intern/Co-op",
 "company": "SetPoint Medical",
 "desc": ""
 },
@@ -63741,6 +63741,234 @@
 "first_seen": "2026-12-31",
 "title": "2027 Campus Recruiting - Investment Banking Summer Associate - San Francisco",
 "company": "Piper Sandler",
+"desc": ""
+},
+"https://simplify.jobs/jobs/click/b9df80b7-7545-47fd-9854-77d9f0a0cb10": {
+"first_seen": "2026-12-31",
+"title": "Seasonal Intern",
+"company": "Goldman Sachs",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4500431506": {
+"first_seen": "2026-12-31",
+"title": "Intern - Finance (Summer 2027)",
+"company": "Strategic Education, Inc",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4505738848": {
+"first_seen": "2026-12-31",
+"title": "Remote ` Finance Intern",
+"company": "PathQuest",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4484733822": {
+"first_seen": "2026-12-31",
+"title": "O&R Analyst Aide Temp - Summer Interns (Business Majors)",
+"company": "Orange and Rockland Utilities, Inc.",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4505749869": {
+"first_seen": "2026-12-31",
+"title": "Internal Audit/ Internship",
+"company": "Lewoint",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4483696857": {
+"first_seen": "2026-12-31",
+"title": "Internship- Business Risk & Controls",
+"company": "Park National Bank",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507585639": {
+"first_seen": "2026-12-31",
+"title": "Staff Accountant Intern",
+"company": "ACCA Careers",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507586655": {
+"first_seen": "2026-12-31",
+"title": "2028 Staff Accountant Intern",
+"company": "ACCA Careers",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4506572350": {
+"first_seen": "2026-12-31",
+"title": "Audit & Tax Intern - Busy Season 2028",
+"company": "Meaden & Moore",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4506723505": {
+"first_seen": "2026-12-31",
+"title": "Intern- Commercial Banking Eastern Region",
+"company": "Orrstown Bank",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499377827": {
+"first_seen": "2026-12-31",
+"title": "Economic Research Unit Summer Intern",
+"company": "New York State Department of Financial Services",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4506753313": {
+"first_seen": "2026-12-31",
+"title": "Investment Management Operations Summer Intern",
+"company": "AllianceBernstein",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4506738541": {
+"first_seen": "2026-12-31",
+"title": "Intern",
+"company": "UBS",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499083770": {
+"first_seen": "2026-12-31",
+"title": "Wealth Management Intern (Summer 2027, Chicago)",
+"company": "Corient",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4506749213": {
+"first_seen": "2026-12-31",
+"title": "Consulting Master's Intern",
+"company": "Kaiser Permanente",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507544444": {
+"first_seen": "2026-12-31",
+"title": "Internship, Program Manager, Supply Chain (Summer 2027)",
+"company": "Tesla",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4506240072": {
+"first_seen": "2026-12-31",
+"title": "Strategy Internship - Summer 2027",
+"company": "Little League International",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507570116": {
+"first_seen": "2026-12-31",
+"title": "2028 Staff Accountant Intern",
+"company": "Novogradac",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4506714882": {
+"first_seen": "2026-12-31",
+"title": "Spring 2027 Finance Intern - Atlanta",
+"company": "Turner Construction Company",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4507826211": {
+"first_seen": "2026-12-31",
+"title": "Investment Accounting Finance Intern",
+"company": "New York State Insurance Fund (NYSIF)",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4506717762": {
+"first_seen": "2026-12-31",
+"title": "Intern - Operational Finance",
+"company": "Turner Construction Company",
+"desc": ""
+},
+"https://www.linkedin.com/jobs/view/4499631748": {
+"first_seen": "2026-12-31",
+"title": "Internship - Finance Data & Analytics (Year-Round, Immediate Start)",
+"company": "Baird",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307862004": {
+"first_seen": "2026-12-31",
+"title": "Finance & Accounting Operations Intern ",
+"company": "Dalio Family Office",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307977004": {
+"first_seen": "2026-12-31",
+"title": "Global Real Estate Operations Intern",
+"company": "Dalio Family Office",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/marinomanagementllc/jobs/6308074004": {
+"first_seen": "2026-12-31",
+"title": "Global Strategic Planning Intern - Summer 2027",
+"company": "Dalio Family Office",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307405004": {
+"first_seen": "2026-12-31",
+"title": "Operations & Projects Summer Intern ",
+"company": "Dalio Family Office",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307423004": {
+"first_seen": "2026-12-31",
+"title": "Philanthropies Programs and Operations Intern - Summer 2027",
+"company": "Dalio Family Office",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/marinomanagementllc/jobs/6308069004": {
+"first_seen": "2026-12-31",
+"title": "Tax Operations Intern - Summer 2027",
+"company": "Dalio Family Office",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/rocketlab/jobs/8246878003": {
+"first_seen": "2026-12-31",
+"title": "Spacecraft Operations Intern Summer 2027",
+"company": "Rocket Lab",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/rocketlab/jobs/8246867003": {
+"first_seen": "2026-12-31",
+"title": "Spacecraft Operations Intern Summer 2027",
+"company": "Rocket Lab",
+"desc": ""
+},
+"https://job-boards.greenhouse.io/washingtonyuyingpubliccharterschool/jobs/5520624008": {
+"first_seen": "2026-12-31",
+"title": "Data Analyst Internship",
+"company": "Washington Yu Ying Public Charter School",
+"desc": ""
+},
+"https://jobs.smartrecruiters.com/intuitive/744000169536417": {
+"first_seen": "2026-12-31",
+"title": "Strategic Funding & Patient Access Intern",
+"company": "Intuitive",
+"desc": ""
+},
+"https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Graduate-Intern---R-D-Execution--Operations---Strategy--R-D-EOS--summer-2027-_R-260018": {
+"first_seen": "2026-12-31",
+"title": "Graduate Intern \u2013 R&D Execution, Operations & Strategy (R&D EOS)(summer 2027)",
+"company": "Amgen",
+"desc": ""
+},
+"https://amgen.wd1.myworkdayjobs.com/Careers/job/US---Rhode-Island---West-Greenwich/Grad-Co-op---Operations-OGP-MIT-LGO_R-265101": {
+"first_seen": "2026-12-31",
+"title": "Grad Co-op \u2013 Operations OGP MIT-LGO",
+"company": "Amgen",
+"desc": ""
+},
+"https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Grad-Co-op---Oncology-Patient-Navigation---Case-Management-Strategy_R-265224": {
+"first_seen": "2026-12-31",
+"title": "Grad Co-op \u2013 Oncology Patient Navigation & Case Management Strategy",
+"company": "Amgen",
+"desc": ""
+},
+"https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---Operations---Global-Supply-Chain---Remote--Summer-2027-_R-265223": {
+"first_seen": "2026-12-31",
+"title": "Undergrad Intern - Operations - Global Supply Chain - Remote (Summer 2027)",
+"company": "Amgen",
+"desc": ""
+},
+"https://bakertilly.wd5.myworkdayjobs.com/BTCareers/job/IND-HR-Gurugram/Baker-Tilly-One---Intern---Internal-Audit_JR109535": {
+"first_seen": "2026-12-31",
+"title": "Baker Tilly One - Intern - Internal Audit",
+"company": "Baker Tilly Advisory Group, LP and its affiliated entities",
+"desc": ""
+},
+"https://bcbsaz.wd1.myworkdayjobs.com/BCBSAZCareers/job/AZ-Blue-Phoenix-AZ-85021/Actuarial-Intern---Hybrid_R6378": {
+"first_seen": "2026-12-31",
+"title": "Actuarial Intern - Hybrid",
+"company": "Blue Cross Blue Shield of Arizona",
 "desc": ""
 }
 }
