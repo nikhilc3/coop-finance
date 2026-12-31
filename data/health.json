@@ -4,14 +4,14 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 1342
+  "last_n": 1341
  },
  "State Street": {
   "best": 217,
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 148
+  "last_n": 129
  },
  "John Hancock / Manulife": {
   "best": 126,
@@ -84,18 +84,18 @@
   "last_n": 91
  },
  "Cornerstone Research": {
-  "best": 5,
+  "best": 7,
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 2
+  "last_n": 7
  },
  "TJX": {
   "best": 156,
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 138
+  "last_n": 139
  },
  "Wayfair": {
   "best": 1,
@@ -109,7 +109,7 @@
   "zero_runs": 0,
   "fail_runs": 0,
   "err": "",
-  "last_n": 33
+  "last_n": 32
  },
  "General Electric": {
   "best": 122,
